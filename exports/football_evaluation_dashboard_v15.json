@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T14:45:12+00:00",
+  "generated_at": "2026-11-28T22:23:59+00:00",
   "version": "v15",
-  "total_rows": 1047,
-  "training_ready_rows": 1047,
+  "total_rows": 1049,
+  "training_ready_rows": 1049,
   "wins": 284,
-  "losses": 763,
-  "hit_rate": 0.271251193887297,
-  "brier_score": 0.19537374712346917,
-  "log_loss": 0.5797654810999056,
-  "average_clv_probability": 0.007989750845810521,
-  "average_consensus_safety": 0.8414030563514813,
+  "losses": 765,
+  "hit_rate": 0.27073403241182076,
+  "brier_score": 0.19519595712050541,
+  "log_loss": 0.5793939881388982,
+  "average_clv_probability": 0.00807402309930445,
+  "average_consensus_safety": 0.8414337464251677,
   "by_league": [
     {
       "league": "MLS",
@@ -112,6 +112,16 @@
       "average_clv_probability": 0.011971903959345345
     },
     {
+      "league": "Turkish Super Lig",
+      "samples": 32,
+      "wins": 12,
+      "losses": 20,
+      "hit_rate": 0.375,
+      "brier_score": 0.22415733272577176,
+      "log_loss": 0.6402943912883307,
+      "average_clv_probability": 0.01680656667119916
+    },
+    {
       "league": "Danish Superliga",
       "samples": 31,
       "wins": 7,
@@ -120,16 +130,6 @@
       "brier_score": 0.1670734615126397,
       "log_loss": 0.5195754832967373,
       "average_clv_probability": -0.006963935634885189
-    },
-    {
-      "league": "Turkish Super Lig",
-      "samples": 31,
-      "wins": 12,
-      "losses": 19,
-      "hit_rate": 0.3870967741935484,
-      "brier_score": 0.2282878968786911,
-      "log_loss": 0.648978510627161,
-      "average_clv_probability": 0.015635619955494055
     },
     {
       "league": "2. Bundesliga",
@@ -172,6 +172,16 @@
       "average_clv_probability": -0.00922654102004517
     },
     {
+      "league": "Premier League",
+      "samples": 25,
+      "wins": 4,
+      "losses": 21,
+      "hit_rate": 0.16,
+      "brier_score": 0.16341558468292378,
+      "log_loss": 0.5137067484402141,
+      "average_clv_probability": 0.03940096674119603
+    },
+    {
       "league": "Ligue 1",
       "samples": 24,
       "wins": 3,
@@ -180,16 +190,6 @@
       "brier_score": 0.14384364127257251,
       "log_loss": 0.47092057933836595,
       "average_clv_probability": 0.020739783218511935
-    },
-    {
-      "league": "Premier League",
-      "samples": 24,
-      "wins": 4,
-      "losses": 20,
-      "hit_rate": 0.16666666666666666,
-      "brier_score": 0.16571890333001624,
-      "log_loss": 0.5184966898619551,
-      "average_clv_probability": 0.04011595696454862
     },
     {
       "league": "Swiss Super League",
@@ -365,13 +365,13 @@
     },
     {
       "bookmaker": "1xBet",
-      "samples": 201,
+      "samples": 202,
       "wins": 57,
-      "losses": 144,
-      "hit_rate": 0.2835820895522388,
-      "brier_score": 0.2055197311364076,
-      "log_loss": 0.6018001280908781,
-      "average_clv_probability": 0.01269002638443268
+      "losses": 145,
+      "hit_rate": 0.28217821782178215,
+      "brier_score": 0.20503763314638923,
+      "log_loss": 0.6007949202999254,
+      "average_clv_probability": 0.012770968545418282
     },
     {
       "bookmaker": "Pinnacle",
@@ -454,6 +454,16 @@
       "average_clv_probability": 0.021974535074407733
     },
     {
+      "bookmaker": "Nordic Bet",
+      "samples": 25,
+      "wins": 5,
+      "losses": 20,
+      "hit_rate": 0.2,
+      "brier_score": 0.18701392404602465,
+      "log_loss": 0.5622825286495827,
+      "average_clv_probability": 0.015758464555235975
+    },
+    {
       "bookmaker": "Betsson",
       "samples": 24,
       "wins": 7,
@@ -462,16 +472,6 @@
       "brier_score": 0.19147826922374026,
       "log_loss": 0.5714434691563949,
       "average_clv_probability": -0.00111991336784917
-    },
-    {
-      "bookmaker": "Nordic Bet",
-      "samples": 24,
-      "wins": 5,
-      "losses": 19,
-      "hit_rate": 0.20833333333333334,
-      "brier_score": 0.190801594048556,
-      "log_loss": 0.5702490218522909,
-      "average_clv_probability": 0.013905951806747974
     },
     {
       "bookmaker": "GTbets",
@@ -597,12 +597,12 @@
   "by_confidence": [
     {
       "bucket": "missing",
-      "samples": 1047,
+      "samples": 1049,
       "wins": 284,
-      "losses": 763,
-      "hit_rate": 0.271251193887297,
-      "brier_score": 0.19537374712346917,
-      "log_loss": 0.5797654810999056
+      "losses": 765,
+      "hit_rate": 0.27073403241182076,
+      "brier_score": 0.19519595712050541,
+      "log_loss": 0.5793939881388982
     }
   ],
   "by_consensus_safety": [
@@ -626,12 +626,12 @@
     },
     {
       "bucket": "0.85-0.94",
-      "samples": 581,
+      "samples": 583,
       "wins": 161,
-      "losses": 420,
-      "hit_rate": 0.27710843373493976,
-      "brier_score": 0.2014460724599957,
-      "log_loss": 0.5926684052524909
+      "losses": 422,
+      "hit_rate": 0.27615780445969124,
+      "brier_score": 0.20110534113275386,
+      "log_loss": 0.5919557089156092
     },
     {
       "bucket": "0.95+",
@@ -700,12 +700,12 @@
     },
     {
       "bucket": "<0.40",
-      "samples": 1020,
+      "samples": 1022,
       "wins": 267,
-      "losses": 753,
-      "hit_rate": 0.26176470588235295,
-      "brier_score": 0.19537301530152928,
-      "log_loss": 0.5798802322773555
+      "losses": 755,
+      "hit_rate": 0.26125244618395305,
+      "brier_score": 0.195190529734538,
+      "log_loss": 0.5794987003610623
     }
   ],
   "metrics_reliable": true

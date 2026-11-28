@@ -1,13 +1,13 @@
 {
-  "total_bets": 3039,
+  "total_bets": 3041,
   "wins": 1283,
-  "losses": 1756,
-  "winrate": 42.22,
-  "yield": 5.29,
-  "profit": 111.93,
-  "stake_sum": 2114.1,
-  "open_bets": 16,
-  "settled_bets": 3039,
+  "losses": 1758,
+  "winrate": 42.19,
+  "yield": 5.26,
+  "profit": 111.17,
+  "stake_sum": 2114.86,
+  "open_bets": 18,
+  "settled_bets": 3041,
   "by_sport": {
     "baseball": {
       "total": 1532,
@@ -27,15 +27,6 @@
       "stake_sum": 65.0,
       "yield": 11.26
     },
-    "football": {
-      "total": 983,
-      "wins": 270,
-      "losses": 713,
-      "winrate": 27.47,
-      "profit": 5.15,
-      "stake_sum": 240.57,
-      "yield": 2.14
-    },
     "nfl": {
       "total": 25,
       "wins": 15,
@@ -44,6 +35,15 @@
       "profit": 5.14,
       "stake_sum": 32.05,
       "yield": 16.04
+    },
+    "football": {
+      "total": 985,
+      "wins": 270,
+      "losses": 715,
+      "winrate": 27.41,
+      "profit": 4.39,
+      "stake_sum": 241.33,
+      "yield": 1.82
     },
     "tennis": {
       "total": 111,
@@ -146,15 +146,6 @@
       "stake_sum": 6.03,
       "yield": 50.56
     },
-    "Matchbook": {
-      "total": 195,
-      "wins": 77,
-      "losses": 118,
-      "winrate": 39.49,
-      "profit": 2.68,
-      "stake_sum": 114.66,
-      "yield": 2.34
-    },
     "William Hill": {
       "total": 22,
       "wins": 10,
@@ -163,6 +154,15 @@
       "profit": 2.6,
       "stake_sum": 16.12,
       "yield": 16.13
+    },
+    "Matchbook": {
+      "total": 196,
+      "wins": 77,
+      "losses": 119,
+      "winrate": 39.29,
+      "profit": 2.36,
+      "stake_sum": 114.98,
+      "yield": 2.05
     },
     "GTbets": {
       "total": 159,
@@ -273,13 +273,13 @@
       "yield": -2.98
     },
     "Nordic Bet": {
-      "total": 26,
+      "total": 27,
       "wins": 6,
-      "losses": 20,
-      "winrate": 23.08,
-      "profit": -5.31,
-      "stake_sum": 12.14,
-      "yield": -43.7
+      "losses": 21,
+      "winrate": 22.22,
+      "profit": -5.75,
+      "stake_sum": 12.58,
+      "yield": -45.67
     },
     "Unibet (NL)": {
       "total": 43,
@@ -364,15 +364,6 @@
       "stake_sum": 32.67,
       "yield": 11.43
     },
-    "Turkish Super Lig": {
-      "total": 28,
-      "wins": 11,
-      "losses": 17,
-      "winrate": 39.29,
-      "profit": 2.88,
-      "stake_sum": 8.36,
-      "yield": 34.49
-    },
     "tennis_atp_shanghai_masters": {
       "total": 20,
       "wins": 6,
@@ -399,6 +390,15 @@
       "profit": 2.53,
       "stake_sum": 10.8,
       "yield": 23.41
+    },
+    "Turkish Super Lig": {
+      "total": 29,
+      "wins": 11,
+      "losses": 18,
+      "winrate": 37.93,
+      "profit": 2.44,
+      "stake_sum": 8.8,
+      "yield": 27.77
     },
     "basketball_ncaab": {
       "total": 11,
@@ -742,15 +742,6 @@
       "stake_sum": 6.57,
       "yield": -28.47
     },
-    "Premier League": {
-      "total": 20,
-      "wins": 3,
-      "losses": 17,
-      "winrate": 15.0,
-      "profit": -2.09,
-      "stake_sum": 4.07,
-      "yield": -51.23
-    },
     "tennis_atp_china_open": {
       "total": 9,
       "wins": 1,
@@ -768,6 +759,15 @@
       "profit": -2.29,
       "stake_sum": 3.07,
       "yield": -74.74
+    },
+    "Premier League": {
+      "total": 21,
+      "wins": 3,
+      "losses": 18,
+      "winrate": 14.29,
+      "profit": -2.41,
+      "stake_sum": 4.39,
+      "yield": -54.79
     },
     "J-League": {
       "total": 27,
@@ -815,5 +815,5 @@
       "yield": -81.89
     }
   },
-  "last_update": "2026-11-28T14:45:16.784223+00:00"
+  "last_update": "2026-11-28T22:24:05.086759+00:00"
 }
