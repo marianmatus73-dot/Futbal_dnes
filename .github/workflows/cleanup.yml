@@ -61,7 +61,7 @@ jobs:
           name: history-cleanup-backup
           path: backups/history_cleanup_*/
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 7
 
       - name: Commit cleaned history
         run: |

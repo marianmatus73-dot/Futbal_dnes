@@ -60,6 +60,7 @@ jobs:
             exports/*settlement*.json
             exports/history_*.csv
             exports/history_*.csv.gz
+          retention-days: 3
 
       - name: Persist settlement history
         if: success()
