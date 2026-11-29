@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T22:24:05.317568+00:00",
+  "generated_at": "2026-11-29T14:46:42.707960+00:00",
   "principle": "Odporúčania sa nikdy neaplikujú automaticky.",
   "sport_modes": [
     {
@@ -23,15 +23,15 @@
       "sport": "basketball",
       "mode": "LIVE",
       "metrics": {
-        "settled": 106,
-        "stake": 65.0,
-        "profit": 7.3163,
-        "yield_pct": 11.256,
+        "settled": 109,
+        "stake": 66.37,
+        "profit": 7.5633,
+        "yield_pct": 11.396,
         "average_clv_pct": null,
         "clv_samples": 0,
-        "brier_score": 0.214502,
-        "calibration_error": 0.086836,
-        "probability_samples": 106,
+        "brier_score": 0.216365,
+        "calibration_error": 0.098848,
+        "probability_samples": 109,
         "max_drawdown": 6.5341
       }
     },
@@ -39,15 +39,15 @@
       "sport": "football",
       "mode": "LIVE",
       "metrics": {
-        "settled": 985,
-        "stake": 241.33,
-        "profit": 4.3925,
-        "yield_pct": 1.82,
+        "settled": 986,
+        "stake": 241.65,
+        "profit": 4.0725,
+        "yield_pct": 1.685,
         "average_clv_pct": 3.649,
         "clv_samples": 583,
-        "brier_score": 0.195402,
-        "calibration_error": 0.026611,
-        "probability_samples": 985,
+        "brier_score": 0.195297,
+        "calibration_error": 0.026891,
+        "probability_samples": 986,
         "max_drawdown": 23.1572
       }
     },
@@ -55,15 +55,15 @@
       "sport": "hockey",
       "mode": "SHADOW",
       "metrics": {
-        "settled": 262,
-        "stake": 95.6,
-        "profit": -2.1103,
-        "yield_pct": -2.207,
+        "settled": 267,
+        "stake": 97.48,
+        "profit": -2.8968,
+        "yield_pct": -2.972,
         "average_clv_pct": null,
         "clv_samples": 0,
-        "brier_score": 0.2232,
-        "calibration_error": 0.024164,
-        "probability_samples": 262,
+        "brier_score": 0.222179,
+        "calibration_error": 0.027106,
+        "probability_samples": 267,
         "max_drawdown": 17.735
       }
     },
@@ -105,15 +105,15 @@
       "market": "1X2",
       "mode": "LIVE",
       "metrics": {
-        "settled": 985,
-        "stake": 241.33,
-        "profit": 4.3925,
-        "yield_pct": 1.82,
+        "settled": 986,
+        "stake": 241.65,
+        "profit": 4.0725,
+        "yield_pct": 1.685,
         "average_clv_pct": 3.649,
         "clv_samples": 583,
-        "brier_score": 0.195402,
-        "calibration_error": 0.026611,
-        "probability_samples": 985,
+        "brier_score": 0.195297,
+        "calibration_error": 0.026891,
+        "probability_samples": 986,
         "max_drawdown": 23.1572
       }
     },
@@ -448,6 +448,22 @@
       }
     },
     {
+      "league": "Premier League",
+      "mode": "SHADOW",
+      "metrics": {
+        "settled": 22,
+        "stake": 4.71,
+        "profit": -2.7252,
+        "yield_pct": -57.86,
+        "average_clv_pct": 4.578,
+        "clv_samples": 21,
+        "brier_score": 0.150276,
+        "calibration_error": 0.162055,
+        "probability_samples": 22,
+        "max_drawdown": 2.7252
+      }
+    },
+    {
       "league": "Eredivisie",
       "mode": "SHADOW",
       "metrics": {
@@ -477,22 +493,6 @@
         "calibration_error": 0.123613,
         "probability_samples": 21,
         "max_drawdown": 1.211
-      }
-    },
-    {
-      "league": "Premier League",
-      "mode": "SHADOW",
-      "metrics": {
-        "settled": 21,
-        "stake": 4.39,
-        "profit": -2.4052,
-        "yield_pct": -54.788,
-        "average_clv_pct": 4.578,
-        "clv_samples": 21,
-        "brier_score": 0.153059,
-        "calibration_error": 0.155341,
-        "probability_samples": 21,
-        "max_drawdown": 2.4052
       }
     },
     {
@@ -703,7 +703,7 @@
       "segment": "basketball",
       "status": "READY",
       "auto_apply": false,
-      "samples": 106,
+      "samples": 109,
       "minimum_samples": 100,
       "recommendations": [
         "Prekalibrovať pravdepodobnosti na časovo oddelenej vzorke."
@@ -713,7 +713,7 @@
       "segment": "football",
       "status": "READY",
       "auto_apply": false,
-      "samples": 985,
+      "samples": 986,
       "minimum_samples": 100,
       "recommendations": [
         "Ponechať prahy bez zmeny."
@@ -723,7 +723,7 @@
       "segment": "hockey",
       "status": "READY",
       "auto_apply": false,
-      "samples": 262,
+      "samples": 267,
       "minimum_samples": 100,
       "recommendations": [
         "Sprísniť minimálny edge o 1 percentuálny bod."
@@ -753,7 +753,7 @@
       "segment": "football/1X2",
       "status": "READY",
       "auto_apply": false,
-      "samples": 985,
+      "samples": 986,
       "minimum_samples": 50,
       "recommendations": [
         "Ponechať prahy bez zmeny."
@@ -819,22 +819,22 @@
     {
       "sport": "basketball",
       "champion": {
-        "settled": 106,
-        "stake": 65.0,
-        "profit": 7.3163,
-        "yield_pct": 11.256,
+        "settled": 109,
+        "stake": 66.37,
+        "profit": 7.5633,
+        "yield_pct": 11.396,
         "average_clv_pct": null,
         "clv_samples": 0,
-        "brier_score": 0.214502,
-        "calibration_error": 0.086836,
-        "probability_samples": 106,
+        "brier_score": 0.216365,
+        "calibration_error": 0.098848,
+        "probability_samples": 109,
         "max_drawdown": 6.5341
       },
       "challenger": {
         "name": "MBE-Lab independent challenger",
         "data_source": "MBE-Lab",
         "mode": "SHADOW",
-        "evaluated_samples": 106,
+        "evaluated_samples": 109,
         "minimum_samples": 75,
         "comparison_rule": "rovnaký zápas, trh a časové okno; iba uzavreté výsledky"
       },
@@ -844,22 +844,22 @@
     {
       "sport": "football",
       "champion": {
-        "settled": 985,
-        "stake": 241.33,
-        "profit": 4.3925,
-        "yield_pct": 1.82,
+        "settled": 986,
+        "stake": 241.65,
+        "profit": 4.0725,
+        "yield_pct": 1.685,
         "average_clv_pct": 3.649,
         "clv_samples": 583,
-        "brier_score": 0.195402,
-        "calibration_error": 0.026611,
-        "probability_samples": 985,
+        "brier_score": 0.195297,
+        "calibration_error": 0.026891,
+        "probability_samples": 986,
         "max_drawdown": 23.1572
       },
       "challenger": {
         "name": "MBE-Lab independent challenger",
         "data_source": "MBE-Lab",
         "mode": "SHADOW",
-        "evaluated_samples": 985,
+        "evaluated_samples": 986,
         "minimum_samples": 75,
         "comparison_rule": "rovnaký zápas, trh a časové okno; iba uzavreté výsledky"
       },
@@ -869,22 +869,22 @@
     {
       "sport": "hockey",
       "champion": {
-        "settled": 262,
-        "stake": 95.6,
-        "profit": -2.1103,
-        "yield_pct": -2.207,
+        "settled": 267,
+        "stake": 97.48,
+        "profit": -2.8968,
+        "yield_pct": -2.972,
         "average_clv_pct": null,
         "clv_samples": 0,
-        "brier_score": 0.2232,
-        "calibration_error": 0.024164,
-        "probability_samples": 262,
+        "brier_score": 0.222179,
+        "calibration_error": 0.027106,
+        "probability_samples": 267,
         "max_drawdown": 17.735
       },
       "challenger": {
         "name": "MBE-Lab independent challenger",
         "data_source": "MBE-Lab",
         "mode": "SHADOW",
-        "evaluated_samples": 262,
+        "evaluated_samples": 267,
         "minimum_samples": 75,
         "comparison_rule": "rovnaký zápas, trh a časové okno; iba uzavreté výsledky"
       },
@@ -949,7 +949,7 @@
       "status": "GOOD",
       "odds_feed": true,
       "stable_event_ids": true,
-      "settlement_samples": 997
+      "settlement_samples": 998
     },
     {
       "sport": "tennis",
@@ -965,7 +965,7 @@
       "status": "GOOD",
       "odds_feed": true,
       "stable_event_ids": true,
-      "settlement_samples": 106
+      "settlement_samples": 109
     },
     {
       "sport": "hockey",
@@ -973,7 +973,7 @@
       "status": "GOOD",
       "odds_feed": true,
       "stable_event_ids": true,
-      "settlement_samples": 262
+      "settlement_samples": 267
     },
     {
       "sport": "baseball",
