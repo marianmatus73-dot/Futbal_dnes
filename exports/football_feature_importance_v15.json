@@ -1,6 +1,6 @@
 {
   "version": "v15",
-  "training_samples": 1050,
+  "training_samples": 1051,
   "features_used": [
     "consensus_safety",
     "raw_edge",
@@ -16,56 +16,56 @@
     {
       "feature": "Consensus safety",
       "column": "consensus_safety",
-      "samples": 1050,
+      "samples": 1051,
       "wins": 284,
-      "losses": 766,
-      "winrate": 0.2705,
-      "average_value": 0.8415
+      "losses": 767,
+      "winrate": 0.2702,
+      "average_value": 0.8414
     },
     {
       "feature": "Raw edge",
       "column": "raw_edge",
-      "samples": 1050,
+      "samples": 1051,
       "wins": 284,
-      "losses": 766,
-      "winrate": 0.2705,
+      "losses": 767,
+      "winrate": 0.2702,
       "average_value": 0.1178
     },
     {
       "feature": "ELO separation",
       "column": "elo_difference",
-      "samples": 1050,
+      "samples": 1051,
       "wins": 284,
-      "losses": 766,
-      "winrate": 0.2705,
-      "average_value": -13.4547
+      "losses": 767,
+      "winrate": 0.2702,
+      "average_value": -13.4521
     },
     {
       "feature": "Form separation",
       "column": "form_difference",
-      "samples": 1050,
+      "samples": 1051,
       "wins": 284,
-      "losses": 766,
-      "winrate": 0.2705,
-      "average_value": -0.0341
+      "losses": 767,
+      "winrate": 0.2702,
+      "average_value": -0.0344
     },
     {
       "feature": "Competition importance",
       "column": "competition_importance",
-      "samples": 1050,
+      "samples": 1051,
       "wins": 284,
-      "losses": 766,
-      "winrate": 0.2705,
-      "average_value": 0.6962
+      "losses": 767,
+      "winrate": 0.2702,
+      "average_value": 0.6961
     },
     {
       "feature": "Context reliability",
       "column": "context_reliability",
-      "samples": 1050,
+      "samples": 1051,
       "wins": 284,
-      "losses": 766,
-      "winrate": 0.2705,
-      "average_value": 0.5222
+      "losses": 767,
+      "winrate": 0.2702,
+      "average_value": 0.5223
     }
   ],
   "warning": null,
