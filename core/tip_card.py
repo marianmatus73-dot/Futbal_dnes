@@ -22,6 +22,7 @@ LOW_ODDS_WATCH_SPORTS = {
     "hockey",
     "baseball",
     "nfl",
+    "handball",
 }
 
 
