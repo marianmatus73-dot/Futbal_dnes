@@ -228,6 +228,7 @@ jobs:
           path: |
             exports/
             bets.db
+          retention-days: 3
 
       - name: Commit exports
         if: success()
