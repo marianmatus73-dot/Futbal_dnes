@@ -381,11 +381,11 @@ function Sports({ data, selected, onSelect }: { data: AppData; selected: Sport; 
           ))}
         </View>
       )}
-      {selected !== "handball" ? <LowOddsWatch tips={lowOdds} sport={selected} /> : null}
+      <LowOddsWatch tips={lowOdds} sport={selected} />
       {selected === "handball" && (
         <View style={styles.graphCard}>
           <Text style={styles.graphTitle}>Hádzaná · sledovací režim</Text>
-          <Text style={styles.sectionSubtitle}>Nahrádza MMA. Zápasy sa zbierajú a vyhodnocujú, ale zatiaľ nejde o ostré tipy.</Text>
+          <Text style={styles.sectionSubtitle}>Nahrádza MMA. Zápasy aj nízkokurzové kandidáty sa zbierajú a vyhodnocujú; zatiaľ nejde o ostré tipy.</Text>
           {data.handballShadow ? (
             <View style={styles.summaryGrid}>
               <Summary label="Vyhodnotené zápasy" value={String(data.handballShadow.settled_events)} />

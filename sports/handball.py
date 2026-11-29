@@ -401,12 +401,12 @@ class HandballModule(SportModule):
                 ).split(",")
                 if value.strip()
             }
-            include_all_leagues = os.getenv("HANDBALL_API_INCLUDE_ALL_LEAGUES", "0") == "1"
-            lookahead = max(1, min(int(os.getenv("HANDBALL_LOOKAHEAD_DAYS", "7")), 10))
-            max_games = max(1, min(int(os.getenv("HANDBALL_API_MAX_GAMES", "30")), 50))
+            include_all_leagues = os.getenv("HANDBALL_API_INCLUDE_ALL_LEAGUES", "1") == "1"
+            lookahead = max(1, min(int(os.getenv("HANDBALL_LOOKAHEAD_DAYS", "10")), 14))
+            max_games = max(1, min(int(os.getenv("HANDBALL_API_MAX_GAMES", "50")), 50))
             per_league_limit = max(
                 1,
-                min(int(os.getenv("HANDBALL_API_MAX_GAMES_PER_LEAGUE", "5")), 10),
+                min(int(os.getenv("HANDBALL_API_MAX_GAMES_PER_LEAGUE", "8")), 10),
             )
             client = ApiSportsHandballClient(
                 api_sports_key,

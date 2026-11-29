@@ -86,7 +86,6 @@ DEFAULT_PRIORITY_LEAGUES = (
     "Extraliga",
 )
 
-
 def upcoming_days(days: int, now: datetime | None = None) -> list[date]:
     current = (now or datetime.now(timezone.utc)).date()
     return [current + timedelta(days=offset) for offset in range(max(1, days))]
