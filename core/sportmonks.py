@@ -302,7 +302,11 @@ class SportmonksClient:
         fixtures: list[dict[str, Any]] = []
         for page in range(1, max_pages + 1):
             base_includes = "participants;lineups;sidelined.sideline;metadata"
-            includes = f"{base_includes};xGFixture" if self.include_xg else base_includes
+            # Lineup XG is covered by the paid football add-on and gives the
+            # final pre-kickoff model a player-aware signal. Keep the existing
+            # fixture XG request as well; both fall back together below.
+            xg_includes = f"{base_includes};xGFixture;lineups.xGLineup"
+            includes = xg_includes if self.include_xg else base_includes
             try:
                 payload = self._get(
                     f"fixtures/date/{fixture_date.isoformat()}",
@@ -311,7 +315,11 @@ class SportmonksClient:
             except SportmonksError as exc:
                 # xG is a paid add-on. A valid free-plan token must still be able
                 # to collect the context fields that are included in its plan.
-                xg_denied = exc.status == 403 and "xgfixture" in exc.detail.lower()
+                detail_lower = exc.detail.lower()
+                xg_denied = (
+                    exc.status == 403
+                    and ("xgfixture" in detail_lower or "xglineup" in detail_lower)
+                )
                 if not self.include_xg or not xg_denied:
                     raise
                 self.xg_access_denied = True
