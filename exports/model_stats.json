@@ -1,13 +1,13 @@
 {
-  "total_bets": 3052,
+  "total_bets": 3056,
   "wins": 1285,
-  "losses": 1767,
-  "winrate": 42.1,
-  "yield": 5.1,
-  "profit": 108.13,
-  "stake_sum": 2120.61,
+  "losses": 1771,
+  "winrate": 42.05,
+  "yield": 5.02,
+  "profit": 106.5,
+  "stake_sum": 2122.24,
   "open_bets": 11,
-  "settled_bets": 3052,
+  "settled_bets": 3056,
   "by_sport": {
     "baseball": {
       "total": 1532,
@@ -27,15 +27,6 @@
       "stake_sum": 66.37,
       "yield": 11.4
     },
-    "football": {
-      "total": 987,
-      "wins": 270,
-      "losses": 717,
-      "winrate": 27.36,
-      "profit": 3.69,
-      "stake_sum": 242.03,
-      "yield": 1.53
-    },
     "tennis": {
       "total": 111,
       "wins": 27,
@@ -54,6 +45,15 @@
       "stake_sum": 33.85,
       "yield": 9.87
     },
+    "football": {
+      "total": 990,
+      "wins": 270,
+      "losses": 720,
+      "winrate": 27.27,
+      "profit": 2.57,
+      "stake_sum": 243.15,
+      "yield": 1.06
+    },
     "mma": {
       "total": 20,
       "wins": 5,
@@ -64,13 +64,13 @@
       "yield": -20.22
     },
     "hockey": {
-      "total": 267,
+      "total": 268,
       "wins": 93,
-      "losses": 174,
-      "winrate": 34.83,
-      "profit": -2.9,
-      "stake_sum": 97.48,
-      "yield": -2.97
+      "losses": 175,
+      "winrate": 34.7,
+      "profit": -3.41,
+      "stake_sum": 97.99,
+      "yield": -3.48
     }
   },
   "by_bookmaker": {
@@ -119,15 +119,6 @@
       "stake_sum": 33.83,
       "yield": 25.56
     },
-    "1xBet": {
-      "total": 481,
-      "wins": 188,
-      "losses": 293,
-      "winrate": 39.09,
-      "profit": 4.92,
-      "stake_sum": 283.95,
-      "yield": 1.73
-    },
     "Coolbet": {
       "total": 104,
       "wins": 31,
@@ -136,6 +127,15 @@
       "profit": 4.27,
       "stake_sum": 42.49,
       "yield": 10.05
+    },
+    "1xBet": {
+      "total": 483,
+      "wins": 188,
+      "losses": 295,
+      "winrate": 38.92,
+      "profit": 4.05,
+      "stake_sum": 284.82,
+      "yield": 1.42
     },
     "BetAnything": {
       "total": 9,
@@ -273,13 +273,13 @@
       "yield": -12.72
     },
     "Nordic Bet": {
-      "total": 28,
+      "total": 29,
       "wins": 6,
-      "losses": 22,
-      "winrate": 21.43,
-      "profit": -6.11,
-      "stake_sum": 12.94,
-      "yield": -47.18
+      "losses": 23,
+      "winrate": 20.69,
+      "profit": -6.47,
+      "stake_sum": 13.3,
+      "yield": -48.61
     },
     "Unibet (NL)": {
       "total": 43,
@@ -291,13 +291,13 @@
       "yield": -42.72
     },
     "Betfair": {
-      "total": 373,
+      "total": 374,
       "wins": 117,
-      "losses": 256,
-      "winrate": 31.37,
-      "profit": -7.19,
-      "stake_sum": 154.15,
-      "yield": -4.66
+      "losses": 257,
+      "winrate": 31.28,
+      "profit": -7.59,
+      "stake_sum": 154.55,
+      "yield": -4.91
     },
     "MyBookie.ag": {
       "total": 50,
@@ -329,13 +329,13 @@
       "yield": 32.87
     },
     "MLS": {
-      "total": 149,
+      "total": 150,
       "wins": 44,
-      "losses": 105,
-      "winrate": 29.53,
-      "profit": 4.83,
-      "stake_sum": 31.61,
-      "yield": 15.29
+      "losses": 106,
+      "winrate": 29.33,
+      "profit": 4.43,
+      "stake_sum": 32.01,
+      "yield": 13.85
     },
     "basketball_euroleague": {
       "total": 50,
@@ -354,15 +354,6 @@
       "profit": 3.34,
       "stake_sum": 33.85,
       "yield": 9.87
-    },
-    "icehockey_nhl": {
-      "total": 230,
-      "wins": 87,
-      "losses": 143,
-      "winrate": 37.83,
-      "profit": 2.95,
-      "stake_sum": 84.97,
-      "yield": 3.47
     },
     "tennis_atp_shanghai_masters": {
       "total": 20,
@@ -408,6 +399,15 @@
       "profit": 2.44,
       "stake_sum": 8.8,
       "yield": 27.77
+    },
+    "icehockey_nhl": {
+      "total": 231,
+      "wins": 87,
+      "losses": 144,
+      "winrate": 37.66,
+      "profit": 2.44,
+      "stake_sum": 85.48,
+      "yield": 2.86
     },
     "Segunda Division": {
       "total": 25,
@@ -472,15 +472,6 @@
       "stake_sum": 1.05,
       "yield": 143.92
     },
-    "Scottish Premiership": {
-      "total": 10,
-      "wins": 4,
-      "losses": 6,
-      "winrate": 40.0,
-      "profit": 1.51,
-      "stake_sum": 2.44,
-      "yield": 61.74
-    },
     "Austrian Bundesliga": {
       "total": 22,
       "wins": 7,
@@ -516,6 +507,15 @@
       "profit": 0.87,
       "stake_sum": 0.55,
       "yield": 158.73
+    },
+    "Scottish Premiership": {
+      "total": 12,
+      "wins": 4,
+      "losses": 8,
+      "winrate": 33.33,
+      "profit": 0.79,
+      "stake_sum": 3.16,
+      "yield": 24.89
     },
     "Primeira Liga": {
       "total": 18,
@@ -815,5 +815,5 @@
       "yield": -81.89
     }
   },
-  "last_update": "2026-12-02T00:41:59.907550+00:00"
+  "last_update": "2026-12-03T05:55:23.758114+00:00"
 }
