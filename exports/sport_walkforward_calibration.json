@@ -54,22 +54,22 @@
     "status": "READY"
   },
   "basketball": {
-    "samples": 109,
-    "train_samples": 76,
+    "samples": 110,
+    "train_samples": 77,
     "test_samples": 33,
     "split": "chronological_70_30",
-    "raw_brier": 0.2139,
-    "calibrated_brier": 0.210752,
+    "raw_brier": 0.221683,
+    "calibrated_brier": 0.215839,
     "calibration_decision": "ACCEPT",
     "status": "READY"
   },
   "basketball/market=h2h": {
-    "samples": 109,
-    "train_samples": 76,
+    "samples": 110,
+    "train_samples": 77,
     "test_samples": 33,
     "split": "chronological_70_30",
-    "raw_brier": 0.2139,
-    "calibrated_brier": 0.210752,
+    "raw_brier": 0.221683,
+    "calibrated_brier": 0.215839,
     "calibration_decision": "ACCEPT",
     "status": "READY"
   },
@@ -88,12 +88,12 @@
     "status": "BUILDING"
   },
   "basketball/tier=VALUE_1.61_2.50": {
-    "samples": 45,
-    "train_samples": 31,
+    "samples": 46,
+    "train_samples": 32,
     "test_samples": 14,
     "split": "chronological_70_30",
-    "raw_brier": 0.216022,
-    "calibrated_brier": 0.181606,
+    "raw_brier": 0.232837,
+    "calibrated_brier": 0.190396,
     "calibration_decision": "ACCEPT",
     "status": "READY"
   },
@@ -136,32 +136,32 @@
     "status": "BUILDING"
   },
   "hockey": {
-    "samples": 268,
-    "train_samples": 187,
+    "samples": 269,
+    "train_samples": 188,
     "test_samples": 81,
     "split": "chronological_70_30",
-    "raw_brier": 0.229264,
-    "calibrated_brier": 0.239342,
+    "raw_brier": 0.224069,
+    "calibrated_brier": 0.234288,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
   "hockey/market=h2h": {
-    "samples": 268,
-    "train_samples": 187,
+    "samples": 269,
+    "train_samples": 188,
     "test_samples": 81,
     "split": "chronological_70_30",
-    "raw_brier": 0.229264,
-    "calibrated_brier": 0.239342,
+    "raw_brier": 0.224069,
+    "calibrated_brier": 0.234288,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
   "hockey/tier=EXPERIMENTAL_2.51_PLUS": {
-    "samples": 200,
+    "samples": 201,
     "train_samples": 140,
-    "test_samples": 60,
+    "test_samples": 61,
     "split": "chronological_70_30",
-    "raw_brier": 0.222908,
-    "calibrated_brier": 0.238652,
+    "raw_brier": 0.220845,
+    "calibrated_brier": 0.236028,
     "calibration_decision": "REJECT",
     "status": "READY"
   },

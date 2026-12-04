@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:55:18+00:00",
+  "generated_at": "2026-12-04T06:38:09+00:00",
   "version": "v15",
   "total_rows": 1054,
   "training_ready_rows": 1054,
@@ -8,7 +8,7 @@
   "hit_rate": 0.269449715370019,
   "brier_score": 0.1947695580455807,
   "log_loss": 0.5785048130743202,
-  "average_clv_probability": 0.008054890656019147,
+  "average_clv_probability": 0.00807402309930445,
   "average_consensus_safety": 0.8414971537001907,
   "by_league": [
     {
@@ -19,7 +19,7 @@
       "hit_rate": 0.28289473684210525,
       "brier_score": 0.2049034151038551,
       "log_loss": 0.6003345581182117,
-      "average_clv_probability": 0.01538459579702429
+      "average_clv_probability": 0.015684269745134625
     },
     {
       "league": "Argentina Primera Division",
@@ -381,7 +381,7 @@
       "hit_rate": 0.2903225806451613,
       "brier_score": 0.17593120657057448,
       "log_loss": 0.5382013056984388,
-      "average_clv_probability": -0.034088849426482444
+      "average_clv_probability": -0.03464430569678494
     },
     {
       "bookmaker": "Tipico",
