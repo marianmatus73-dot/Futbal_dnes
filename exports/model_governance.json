@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T14:56:44.292226+00:00",
+  "generated_at": "2026-12-05T22:40:31.702886+00:00",
   "principle": "Odporúčania sa nikdy neaplikujú automaticky.",
   "sport_modes": [
     {
@@ -39,15 +39,15 @@
       "sport": "football",
       "mode": "LIVE",
       "metrics": {
-        "settled": 991,
-        "stake": 243.51,
-        "profit": 3.4905,
-        "yield_pct": 1.433,
-        "average_clv_pct": 3.649,
-        "clv_samples": 583,
-        "brier_score": 0.195147,
-        "calibration_error": 0.027281,
-        "probability_samples": 991,
+        "settled": 992,
+        "stake": 243.88,
+        "profit": 3.1205,
+        "yield_pct": 1.28,
+        "average_clv_pct": 3.619,
+        "clv_samples": 584,
+        "brier_score": 0.195039,
+        "calibration_error": 0.027552,
+        "probability_samples": 992,
         "max_drawdown": 23.1572
       }
     },
@@ -105,15 +105,15 @@
       "market": "1X2",
       "mode": "LIVE",
       "metrics": {
-        "settled": 991,
-        "stake": 243.51,
-        "profit": 3.4905,
-        "yield_pct": 1.433,
-        "average_clv_pct": 3.649,
-        "clv_samples": 583,
-        "brier_score": 0.195147,
-        "calibration_error": 0.027281,
-        "probability_samples": 991,
+        "settled": 992,
+        "stake": 243.88,
+        "profit": 3.1205,
+        "yield_pct": 1.28,
+        "average_clv_pct": 3.619,
+        "clv_samples": 584,
+        "brier_score": 0.195039,
+        "calibration_error": 0.027552,
+        "probability_samples": 992,
         "max_drawdown": 23.1572
       }
     },
@@ -323,16 +323,16 @@
       "league": "Turkish Super Lig",
       "mode": "SHADOW",
       "metrics": {
-        "settled": 29,
-        "stake": 8.8,
-        "profit": 2.4436,
-        "yield_pct": 27.768,
-        "average_clv_pct": 10.948,
-        "clv_samples": 24,
-        "brier_score": 0.223519,
-        "calibration_error": 0.059463,
-        "probability_samples": 29,
-        "max_drawdown": 1.1583
+        "settled": 30,
+        "stake": 9.17,
+        "profit": 2.0736,
+        "yield_pct": 22.613,
+        "average_clv_pct": 9.965,
+        "clv_samples": 25,
+        "brier_score": 0.218992,
+        "calibration_error": 0.065668,
+        "probability_samples": 30,
+        "max_drawdown": 1.5283
       }
     },
     {
@@ -713,7 +713,7 @@
       "segment": "football",
       "status": "READY",
       "auto_apply": false,
-      "samples": 991,
+      "samples": 992,
       "minimum_samples": 100,
       "recommendations": [
         "Ponechať prahy bez zmeny."
@@ -753,7 +753,7 @@
       "segment": "football/1X2",
       "status": "READY",
       "auto_apply": false,
-      "samples": 991,
+      "samples": 992,
       "minimum_samples": 50,
       "recommendations": [
         "Ponechať prahy bez zmeny."
@@ -844,22 +844,22 @@
     {
       "sport": "football",
       "champion": {
-        "settled": 991,
-        "stake": 243.51,
-        "profit": 3.4905,
-        "yield_pct": 1.433,
-        "average_clv_pct": 3.649,
-        "clv_samples": 583,
-        "brier_score": 0.195147,
-        "calibration_error": 0.027281,
-        "probability_samples": 991,
+        "settled": 992,
+        "stake": 243.88,
+        "profit": 3.1205,
+        "yield_pct": 1.28,
+        "average_clv_pct": 3.619,
+        "clv_samples": 584,
+        "brier_score": 0.195039,
+        "calibration_error": 0.027552,
+        "probability_samples": 992,
         "max_drawdown": 23.1572
       },
       "challenger": {
         "name": "MBE-Lab independent challenger",
         "data_source": "MBE-Lab",
         "mode": "SHADOW",
-        "evaluated_samples": 991,
+        "evaluated_samples": 992,
         "minimum_samples": 75,
         "comparison_rule": "rovnaký zápas, trh a časové okno; iba uzavreté výsledky"
       },
@@ -949,7 +949,7 @@
       "status": "GOOD",
       "odds_feed": true,
       "stable_event_ids": true,
-      "settlement_samples": 1003
+      "settlement_samples": 1004
     },
     {
       "sport": "tennis",
@@ -989,7 +989,7 @@
       "status": "GOOD",
       "odds_feed": true,
       "stable_event_ids": true,
-      "settlement_samples": 48
+      "settlement_samples": 51
     },
     {
       "sport": "nfl",

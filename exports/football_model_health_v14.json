@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T14:56:39+00:00",
+  "generated_at": "2026-12-05T22:40:26+00:00",
   "version": "v14.1",
-  "settled_samples": 1055,
-  "valid_probability_samples": 1055,
-  "open_samples": 4454,
+  "settled_samples": 1056,
+  "valid_probability_samples": 1056,
+  "open_samples": 4501,
   "wins": 285,
-  "losses": 770,
-  "hit_rate": 0.27014218009478674,
-  "threshold_accuracy": 0.7393364928909952,
-  "brier_score": 0.19499771942899194,
-  "log_loss": 0.578978781870014,
+  "losses": 771,
+  "hit_rate": 0.26988636363636365,
+  "threshold_accuracy": 0.7395833333333334,
+  "brier_score": 0.19490348836948135,
+  "log_loss": 0.5787805404819335,
   "average_clv": null,
   "meta_model_exists": true,
   "metrics_reliable": true,
@@ -27,9 +27,9 @@
     {
       "lower": 0.3,
       "upper": 0.4,
-      "samples": 476,
-      "mean_probability": 0.3287314621551085,
-      "actual_win_rate": 0.2647058823529412
+      "samples": 477,
+      "mean_probability": 0.3286901259884481,
+      "actual_win_rate": 0.2641509433962264
     },
     {
       "lower": 0.4,
@@ -67,7 +67,7 @@
       "actual_win_rate": 1.0
     }
   ],
-  "market_snapshots": 364,
-  "closing_snapshots": 76,
-  "events_with_closing_snapshot": 60
+  "market_snapshots": 328,
+  "closing_snapshots": 13,
+  "events_with_closing_snapshot": 10
 }

@@ -1,13 +1,13 @@
 {
-  "total_bets": 3061,
+  "total_bets": 3062,
   "wins": 1287,
-  "losses": 1774,
-  "winrate": 42.05,
-  "yield": 4.99,
-  "profit": 105.97,
-  "stake_sum": 2124.93,
-  "open_bets": 10,
-  "settled_bets": 3061,
+  "losses": 1775,
+  "winrate": 42.03,
+  "yield": 4.97,
+  "profit": 105.61,
+  "stake_sum": 2125.3,
+  "open_bets": 12,
+  "settled_bets": 3062,
   "by_sport": {
     "baseball": {
       "total": 1532,
@@ -27,15 +27,6 @@
       "stake_sum": 68.14,
       "yield": 8.5
     },
-    "football": {
-      "total": 991,
-      "wins": 271,
-      "losses": 720,
-      "winrate": 27.35,
-      "profit": 3.49,
-      "stake_sum": 243.51,
-      "yield": 1.43
-    },
     "tennis": {
       "total": 111,
       "wins": 27,
@@ -53,6 +44,15 @@
       "profit": 3.34,
       "stake_sum": 33.85,
       "yield": 9.87
+    },
+    "football": {
+      "total": 992,
+      "wins": 271,
+      "losses": 721,
+      "winrate": 27.32,
+      "profit": 3.12,
+      "stake_sum": 243.88,
+      "yield": 1.28
     },
     "mma": {
       "total": 20,
@@ -264,13 +264,13 @@
       "yield": -2.98
     },
     "Tipico": {
-      "total": 88,
+      "total": 89,
       "wins": 22,
-      "losses": 66,
-      "winrate": 25.0,
-      "profit": -2.81,
-      "stake_sum": 22.08,
-      "yield": -12.72
+      "losses": 67,
+      "winrate": 24.72,
+      "profit": -3.18,
+      "stake_sum": 22.45,
+      "yield": -14.16
     },
     "Unibet (NL)": {
       "total": 43,
@@ -401,13 +401,13 @@
       "yield": 23.41
     },
     "Turkish Super Lig": {
-      "total": 29,
+      "total": 30,
       "wins": 11,
-      "losses": 18,
-      "winrate": 37.93,
-      "profit": 2.44,
-      "stake_sum": 8.8,
-      "yield": 27.77
+      "losses": 19,
+      "winrate": 36.67,
+      "profit": 2.07,
+      "stake_sum": 9.17,
+      "yield": 22.61
     },
     "Segunda Division": {
       "total": 25,
@@ -815,5 +815,5 @@
       "yield": -81.89
     }
   },
-  "last_update": "2026-12-05T14:56:44.073145+00:00"
+  "last_update": "2026-12-05T22:40:31.489727+00:00"
 }
