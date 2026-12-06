@@ -1,13 +1,13 @@
 {
-  "total_bets": 3066,
+  "total_bets": 3067,
   "wins": 1289,
-  "losses": 1777,
-  "winrate": 42.04,
-  "yield": 4.97,
-  "profit": 105.79,
-  "stake_sum": 2128.31,
-  "open_bets": 9,
-  "settled_bets": 3066,
+  "losses": 1778,
+  "winrate": 42.03,
+  "yield": 4.95,
+  "profit": 105.46,
+  "stake_sum": 2128.64,
+  "open_bets": 11,
+  "settled_bets": 3067,
   "by_sport": {
     "baseball": {
       "total": 1532,
@@ -36,15 +36,6 @@
       "stake_sum": 29.76,
       "yield": 11.55
     },
-    "nfl": {
-      "total": 26,
-      "wins": 15,
-      "losses": 11,
-      "winrate": 57.69,
-      "profit": 3.34,
-      "stake_sum": 33.85,
-      "yield": 9.87
-    },
     "football": {
       "total": 992,
       "wins": 271,
@@ -53,6 +44,15 @@
       "profit": 3.12,
       "stake_sum": 243.88,
       "yield": 1.28
+    },
+    "nfl": {
+      "total": 27,
+      "wins": 15,
+      "losses": 12,
+      "winrate": 55.56,
+      "profit": 3.01,
+      "stake_sum": 34.18,
+      "yield": 8.81
     },
     "mma": {
       "total": 20,
@@ -75,13 +75,13 @@
   },
   "by_bookmaker": {
     "888sport": {
-      "total": 350,
+      "total": 351,
       "wins": 211,
-      "losses": 139,
-      "winrate": 60.29,
-      "profit": 58.13,
-      "stake_sum": 378.98,
-      "yield": 15.34
+      "losses": 140,
+      "winrate": 60.11,
+      "profit": 57.8,
+      "stake_sum": 379.31,
+      "yield": 15.24
     },
     "BetOnline.ag": {
       "total": 437,
@@ -337,15 +337,6 @@
       "stake_sum": 32.01,
       "yield": 13.85
     },
-    "americanfootball_nfl": {
-      "total": 26,
-      "wins": 15,
-      "losses": 11,
-      "winrate": 57.69,
-      "profit": 3.34,
-      "stake_sum": 33.85,
-      "yield": 9.87
-    },
     "basketball_ncaab": {
       "total": 17,
       "wins": 9,
@@ -363,6 +354,15 @@
       "profit": 3.12,
       "stake_sum": 33.28,
       "yield": 9.38
+    },
+    "americanfootball_nfl": {
+      "total": 27,
+      "wins": 15,
+      "losses": 12,
+      "winrate": 55.56,
+      "profit": 3.01,
+      "stake_sum": 34.18,
+      "yield": 8.81
     },
     "tennis_atp_shanghai_masters": {
       "total": 20,
@@ -815,5 +815,5 @@
       "yield": -81.89
     }
   },
-  "last_update": "2026-12-06T14:55:14.867488+00:00"
+  "last_update": "2026-12-06T22:40:09.832751+00:00"
 }

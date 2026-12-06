@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:55:15.068821+00:00",
+  "generated_at": "2026-12-06T22:40:10.016270+00:00",
   "principle": "Odporúčania sa nikdy neaplikujú automaticky.",
   "sport_modes": [
     {
@@ -71,15 +71,15 @@
       "sport": "nfl",
       "mode": "SHADOW",
       "metrics": {
-        "settled": 26,
-        "stake": 33.85,
-        "profit": 3.34,
-        "yield_pct": 9.867,
+        "settled": 27,
+        "stake": 34.18,
+        "profit": 3.01,
+        "yield_pct": 8.806,
         "average_clv_pct": null,
         "clv_samples": 0,
-        "brier_score": 0.231824,
-        "calibration_error": 0.098053,
-        "probability_samples": 26,
+        "brier_score": 0.226973,
+        "calibration_error": 0.08266,
+        "probability_samples": 27,
         "max_drawdown": 3.01
       }
     },
@@ -733,10 +733,10 @@
       "segment": "nfl",
       "status": "HOLD",
       "auto_apply": false,
-      "samples": 26,
+      "samples": 27,
       "minimum_samples": 100,
       "recommendations": [
-        "Zbierať dáta: 26/100 uzavretých tipov."
+        "Zbierať dáta: 27/100 uzavretých tipov."
       ]
     },
     {
@@ -894,22 +894,22 @@
     {
       "sport": "nfl",
       "champion": {
-        "settled": 26,
-        "stake": 33.85,
-        "profit": 3.34,
-        "yield_pct": 9.867,
+        "settled": 27,
+        "stake": 34.18,
+        "profit": 3.01,
+        "yield_pct": 8.806,
         "average_clv_pct": null,
         "clv_samples": 0,
-        "brier_score": 0.231824,
-        "calibration_error": 0.098053,
-        "probability_samples": 26,
+        "brier_score": 0.226973,
+        "calibration_error": 0.08266,
+        "probability_samples": 27,
         "max_drawdown": 3.01
       },
       "challenger": {
         "name": "MBE-Lab independent challenger",
         "data_source": "MBE-Lab",
         "mode": "SHADOW",
-        "evaluated_samples": 26,
+        "evaluated_samples": 27,
         "minimum_samples": 75,
         "comparison_rule": "rovnaký zápas, trh a časové okno; iba uzavreté výsledky"
       },
@@ -985,11 +985,11 @@
     },
     {
       "sport": "handball",
-      "score": 100,
-      "status": "GOOD",
-      "odds_feed": true,
+      "score": 65,
+      "status": "PARTIAL",
+      "odds_feed": false,
       "stable_event_ids": true,
-      "settlement_samples": 51
+      "settlement_samples": 56
     },
     {
       "sport": "nfl",
@@ -997,7 +997,7 @@
       "status": "GOOD",
       "odds_feed": true,
       "stable_event_ids": true,
-      "settlement_samples": 26
+      "settlement_samples": 27
     }
   ]
 }
