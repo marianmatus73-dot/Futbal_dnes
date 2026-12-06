@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:21:18.082535+00:00",
+  "generated_at": "2026-12-06T13:44:43.884017+00:00",
   "sport": "hockey",
   "open_rows": 4,
   "settlement_keys": [
@@ -16,16 +16,16 @@
       "sport_key": "icehockey_nhl",
       "open_rows": 1,
       "events_received": 34,
-      "completed_events": 25,
+      "completed_events": 28,
       "stale_score_recoveries": 0,
-      "usable_score_events": 25,
-      "matched_rows": 0,
-      "settled_rows": 0
+      "usable_score_events": 28,
+      "matched_rows": 1,
+      "settled_rows": 1
     },
     {
       "sport_key": "icehockey_ahl",
       "open_rows": 1,
-      "events_received": 12,
+      "events_received": 9,
       "completed_events": 0,
       "stale_score_recoveries": 0,
       "usable_score_events": 0,
@@ -73,5 +73,5 @@
       "settled_rows": 0
     }
   ],
-  "settled_rows": 0
+  "settled_rows": 1
 }
