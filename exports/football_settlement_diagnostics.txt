@@ -2,14 +2,16 @@ FOOTBALL SETTLEMENT DIAGNOSTICS
 ============================================================
 
 Open bets: 2
-Score events: 0
+Score events: 2
 
 === OPEN BETS ===
 soccer_argentina_primera_division | 2026-12-05T15:00:00Z | River Plate vs Independiente | pick=River Plate
 soccer_argentina_primera_division | 2026-12-06T00:00:00Z | Rosario Central vs Boca Juniors | pick=Under 2.5 gólu
 
 === SCORE EVENTS ===
+soccer_argentina_primera_division | 2026-12-06T22:00:00Z | River Plate vs Independiente | 6-1
+soccer_argentina_primera_division | 2026-12-07T01:00:00Z | Rosario Central vs Boca Juniors | 2-0
 
 === CLOSEST CANDIDATES ===
-soccer_argentina_primera_division | River Plate vs Independiente | no score candidates
-soccer_argentina_primera_division | Rosario Central vs Boca Juniors | no score candidates
+soccer_argentina_primera_division | River Plate vs Independiente -> River Plate vs Independiente | combined=1.000 min=1.000 | bet_time=2026-12-05T15:00:00Z score_time=2026-12-06T22:00:00Z
+soccer_argentina_primera_division | Rosario Central vs Boca Juniors -> Rosario Central vs Boca Juniors | combined=1.000 min=1.000 | bet_time=2026-12-06T00:00:00Z score_time=2026-12-07T01:00:00Z
