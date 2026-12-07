@@ -180,11 +180,10 @@ def export_mobile_tip_history(
                 append_grouped(grouped, sports)
                 append_grouped(results_grouped, results_sports)
 
-            # Handball deliberately learns in a shadow table until its sample
-            # and calibration gates are satisfied, so it does not have rows in
-            # sport_bets yet.  Export its single benchmark choice per match as
-            # an observation (zero stake) so the mobile app can still show the
-            # analysed fixtures and their verified results.
+            # Shadow sports deliberately learn in a separate table until their
+            # sample and calibration gates are satisfied, so they do not have
+            # rows in sport_bets yet. Export them as zero-stake observations so
+            # the mobile app can show analysed fixtures and verified results.
             shadow_table_exists = conn.execute(
                 "SELECT 1 FROM sqlite_master "
                 "WHERE type='table' AND name='sport_shadow_candidates'"
@@ -196,14 +195,14 @@ def export_mobile_tip_history(
                            bookmaker, probability, result, final_score,
                            start_time, created_at, settled_at
                     FROM sport_shadow_candidates
-                    WHERE LOWER(TRIM(COALESCE(sport, ''))) = 'handball'
+                    WHERE LOWER(TRIM(COALESCE(sport, ''))) IN ('handball', 'hockey')
                       AND TRIM(COALESCE(event, '')) <> ''
                     ORDER BY COALESCE(start_time, created_at, '') DESC, id DESC
                     """
                 ).fetchall()
 
-                current_handball: list[dict] = []
-                result_handball: list[dict] = []
+                current_shadow: dict[str, list[dict]] = {}
+                result_shadow: dict[str, list[dict]] = {}
                 for row in shadow_rows:
                     starts_at = _parse_datetime(row["start_time"])
                     if starts_at is None:
@@ -223,7 +222,7 @@ def export_mobile_tip_history(
                     probability = float(row["probability"] or 0)
                     odds = float(row["odds"] or 0)
                     item = {
-                        "sport": "handball",
+                        "sport": str(row["sport"] or "").strip().lower(),
                         "league": str(row["league"] or ""),
                         "match": str(row["event"] or ""),
                         "pick": str(row["selection"] or ""),
@@ -235,9 +234,7 @@ def export_mobile_tip_history(
                         "stake": 0.0,
                         "closing_odds": None,
                         "clv_pct": None,
-                        "settlement_source": (
-                            "handball_shadow_scores" if include_result else ""
-                        ),
+                        "settlement_source": "shadow_scores" if include_result else "",
                         "result": normalized_result,
                         "final_score": str(row["final_score"] or "").strip() or None,
                         "start_time": row["start_time"],
@@ -247,14 +244,20 @@ def export_mobile_tip_history(
                         "observation_only": True,
                     }
                     if include_today:
-                        current_handball.append(item)
+                        current_shadow.setdefault(item["sport"], []).append(item)
                     if include_result:
-                        result_handball.append(item)
+                        result_shadow.setdefault(item["sport"], []).append(item)
 
-                if current_handball:
-                    sports["handball"] = current_handball[:limit_per_sport]
-                if result_handball:
-                    results_sports["handball"] = result_handball[:limit_per_sport]
+                # Shadow sports are observation-only; expose a wider sample
+                # without turning any row into an official tip or bankroll event.
+                shadow_limit = max(
+                    limit_per_sport,
+                    int(os.getenv("SHADOW_DISPLAY_LIMIT", "20")),
+                )
+                for sport, items in current_shadow.items():
+                    sports[sport] = items[:shadow_limit]
+                for sport, items in result_shadow.items():
+                    results_sports[sport] = items[:shadow_limit]
 
     payload = {
         "schema_version": 1,
