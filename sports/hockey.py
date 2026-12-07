@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any
 
 from core.config import Settings
-from core.market import consensus_h2h, best_outlier_prices, dedupe_best_bets
+from core.market import consensus_h2h, best_outlier_prices, dedupe_best_bets, no_vig_probs
 from core.odds_api import fetch_odds
 from core.monte_carlo import simulate_single_bet
 from core.sport_quant import (
@@ -97,6 +97,48 @@ def make_hash(*parts: Any) -> str:
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:24]
 
 
+def _totals_candidates(bookmakers: list[dict], min_books: int) -> list[tuple[float, str, str, float, float]]:
+    """Return the best observation for each available hockey totals line."""
+    by_point: dict[float, dict[str, list[float]]] = {}
+    prices: dict[tuple[float, str], tuple[str, float]] = {}
+    for book in bookmakers:
+        book_name = str(book.get("title", "")).strip()
+        raw: dict[float, dict[str, float]] = {}
+        for market in book.get("markets", []):
+            if market.get("key") != "totals":
+                continue
+            for outcome in market.get("outcomes", []):
+                try:
+                    point = float(outcome.get("point"))
+                    price = float(outcome.get("price", 0) or 0)
+                except (TypeError, ValueError):
+                    continue
+                side = str(outcome.get("name", "")).title()
+                if side not in {"Over", "Under"} or price <= 1.01:
+                    continue
+                raw.setdefault(point, {})[side] = price
+                current = prices.get((point, side))
+                if current is None or price > current[1]:
+                    prices[(point, side)] = (book_name, price)
+        for point, point_prices in raw.items():
+            for side, probability in no_vig_probs(point_prices).items():
+                by_point.setdefault(point, {}).setdefault(side, []).append(probability)
+    candidates: list[tuple[float, str, str, float, float]] = []
+    for point, sides in by_point.items():
+        consensus = {
+            side: sum(values) / len(values)
+            for side, values in sides.items()
+            if len(values) >= min_books
+        }
+        if not consensus:
+            continue
+        side = max(consensus, key=consensus.get)
+        bookmaker, odds = prices.get((point, side), ("", 0.0))
+        if bookmaker and odds > 1.01:
+            candidates.append((point, side, bookmaker, odds, consensus[side]))
+    return sorted(candidates, key=lambda row: (row[4] * row[3], row[0]), reverse=True)
+
+
 class HockeyModule(SportModule):
     name = "hockey"
 
@@ -107,6 +149,48 @@ class HockeyModule(SportModule):
         conn = sqlite3.connect(self._db_path(settings))
         conn.execute("PRAGMA journal_mode=WAL")
         return conn
+
+    def _ensure_shadow_table(self, settings: Settings) -> None:
+        with self._connect(settings) as conn:
+            conn.execute("""
+                CREATE TABLE IF NOT EXISTS sport_shadow_candidates (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT, created_at TEXT NOT NULL,
+                    sport TEXT NOT NULL, league TEXT NOT NULL,
+                    external_event_id TEXT NOT NULL, event TEXT NOT NULL,
+                    home_team TEXT, away_team TEXT, market TEXT NOT NULL,
+                    selection TEXT NOT NULL, bookmaker TEXT, odds REAL NOT NULL,
+                    probability REAL NOT NULL, start_time TEXT, model_version TEXT NOT NULL,
+                    result TEXT NOT NULL DEFAULT 'OPEN', profit_units REAL,
+                    final_score TEXT, settled_at TEXT,
+                    UNIQUE(sport, external_event_id, market, model_version)
+                )
+            """)
+            conn.commit()
+
+    def _save_totals_shadow(self, settings: Settings, sport_key: str, event: dict, min_books: int) -> int:
+        external_id = str(event.get("id", "")).strip()
+        if not external_id:
+            return 0
+        home = str(event.get("home_team", "")).strip()
+        away = str(event.get("away_team", "")).strip()
+        rows = _totals_candidates(event.get("bookmakers", []), min_books)
+        limit = max(1, min(int(os.getenv("HOCKEY_TOTALS_SHADOW_LINES", "2")), 4))
+        with self._connect(settings) as conn:
+            before = conn.total_changes
+            for point, side, bookmaker, odds, probability in rows[:limit]:
+                conn.execute(
+                    """INSERT OR IGNORE INTO sport_shadow_candidates
+                    (created_at, sport, league, external_event_id, event, home_team,
+                     away_team, market, selection, bookmaker, odds, probability,
+                     start_time, model_version, result)
+                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'OPEN')""",
+                    (now_utc(), self.name, sport_key, external_id, f"{home} vs {away}",
+                     home, away, f"totals_{point:g}", f"{side} {point:g}", bookmaker,
+                     odds, probability, str(event.get("commence_time", "")),
+                     "hockey_totals_shadow_v1"),
+                )
+            conn.commit()
+            return conn.total_changes - before
 
     def _save_snapshot(self, settings: Settings, sport_key: str, event_name: str, home: str, away: str, bookmakers: list[dict]) -> int:
         if os.getenv("SNAPSHOT_ODDS", "1") != "1":
@@ -174,6 +258,7 @@ class HockeyModule(SportModule):
 
     async def scan(self, settings: Settings) -> SportResult:
         init_sport_db(settings)
+        self._ensure_shadow_table(settings)
 
         configured_keys = os.getenv(
             "HOCKEY_SPORT_KEYS",
@@ -203,7 +288,7 @@ class HockeyModule(SportModule):
         scanned_by_league: dict[str, int] = {}
 
         for sport_key in clean_sport_keys:
-            data = await fetch_odds(settings.odds_api_key, sport_key, markets="h2h")
+            data = await fetch_odds(settings.odds_api_key, sport_key, markets="h2h,totals")
             min_books = hockey_min_bookmakers(sport_key)
             scanned_by_league[sport_key] = len(data)
 
@@ -217,6 +302,7 @@ class HockeyModule(SportModule):
 
                 scanned_events += 1
                 snapshots_saved += self._save_snapshot(settings, sport_key, event_name, home, away, bookmakers)
+                self._save_totals_shadow(settings, sport_key, event, min_books)
 
                 consensus = consensus_h2h(bookmakers, min_books=min_books)
                 if not consensus:
@@ -317,6 +403,7 @@ class HockeyModule(SportModule):
                 f"Snapshots saved: {snapshots_saved}. "
                 f"Blocked: {blocked}. "
                 f"Stored candidates: {len(bets)}.\n"
+                "Totals: observation-only shadow feed (not staked).\n"
                 f"{analytics}"
             ),
         )

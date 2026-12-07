@@ -71,6 +71,28 @@ def _h2h_result(
     return None
 
 
+def _totals_result(
+    market: str,
+    selection: str,
+    home_score: int,
+    away_score: int,
+) -> str | None:
+    """Settle a shadow Over/Under line encoded as ``totals_<point>``."""
+    if not str(market).startswith("totals_"):
+        return None
+    try:
+        point = float(str(market).split("_", 1)[1])
+    except (TypeError, ValueError):
+        return None
+    total = home_score + away_score
+    choice = norm(selection)
+    if "over" in choice:
+        return "WON" if total > point else "LOST" if total < point else "VOID"
+    if "under" in choice:
+        return "WON" if total < point else "LOST" if total > point else "VOID"
+    return None
+
+
 def open_external_event_ids(settings: Settings, sport: str) -> set[str]:
     database = _db_path(settings)
     if not database.exists():
@@ -181,8 +203,11 @@ def settle_completed_events(
             ).fetchall()
             event_updates = 0
             for row_id, market, selection in rows:
-                result = _h2h_result(str(selection), home, away, home_score, away_score) \
-                    if str(market) == "h2h" else None
+                result = (
+                    _h2h_result(str(selection), home, away, home_score, away_score)
+                    if str(market) == "h2h"
+                    else _totals_result(str(market), str(selection), home_score, away_score)
+                )
                 if result is None:
                     continue
                 conn.execute(
@@ -207,8 +232,11 @@ def settle_completed_events(
                     (sport, event_id),
                 ).fetchall()
                 for candidate_id, market, selection, odds in candidates:
-                    result = _h2h_result(str(selection), home, away, home_score, away_score) \
-                        if str(market) == "h2h" else None
+                    result = (
+                        _h2h_result(str(selection), home, away, home_score, away_score)
+                        if str(market) == "h2h"
+                        else _totals_result(str(market), str(selection), home_score, away_score)
+                    )
                     if result is None:
                         continue
                     profit = float(odds) - 1.0 if result == "WON" else -1.0

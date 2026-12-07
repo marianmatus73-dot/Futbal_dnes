@@ -398,8 +398,16 @@ function Sports({ data, selected, onSelect }: { data: AppData; selected: Sport; 
       {tips.length ? tips.map((tip, index) => <TipItem key={`${tip.match}-${index}`} tip={tip} />) : <EmptyTips sport={selected} />}
       <Candidates tips={candidates} />
       <View style={styles.historyFilters}>{([['all','Všetky'],['open','Čakajú'],['won','Vyšli'],['lost','Nevyšli']] as const).map(([value,label]) => <Pressable key={value} onPress={() => setHistoryFilter(value)} style={[styles.sortChip, historyFilter === value && styles.sortChipActive]}><Text style={[styles.sortText, historyFilter === value && styles.sortTextActive]}>{label}</Text></Pressable>)}</View>
-      <RecentAnalyses tips={history.slice(0, 5)} />
-      <RecentAnalyses tips={recentResults.slice(0, 5)} title="Výsledky za posledných 7 dní" subtitle="Zobrazené sú iba uzavreté zápasy. VYŠIEL/NEVYŠIEL hodnotí pôvodný výber modelu; nevyhodnotené staré zápasy sú skryté." />
+      {(() => {
+        const historyLimit = selected === "handball" ? 20 : 5;
+        const sectionNote = selected === "handball"
+          ? "Rozšírený sledovací výber: zobrazuje sa viac zápasov, ale žiadny z nich nie je ostrý tip ani súčasť bankrollu."
+          : undefined;
+        return <>
+          <RecentAnalyses tips={history.slice(0, historyLimit)} subtitle={sectionNote} />
+          <RecentAnalyses tips={recentResults.slice(0, historyLimit)} title="Výsledky za posledných 7 dní" subtitle={sectionNote ?? "Zobrazené sú iba uzavreté zápasy. VYŠIEL/NEVYŠIEL hodnotí pôvodný výber modelu; nevyhodnotené staré zápasy sú skryté."} />
+        </>;
+      })()}
     </>
   );
 }
