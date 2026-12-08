@@ -1,13 +1,13 @@
 {
-  "total_bets": 3071,
-  "wins": 1292,
+  "total_bets": 3072,
+  "wins": 1293,
   "losses": 1779,
-  "winrate": 42.07,
-  "yield": 5.03,
-  "profit": 107.18,
-  "stake_sum": 2130.7,
-  "open_bets": 10,
-  "settled_bets": 3071,
+  "winrate": 42.09,
+  "yield": 5.06,
+  "profit": 107.82,
+  "stake_sum": 2131.02,
+  "open_bets": 11,
+  "settled_bets": 3072,
   "by_sport": {
     "baseball": {
       "total": 1532,
@@ -54,6 +54,15 @@
       "stake_sum": 35.57,
       "yield": 8.65
     },
+    "hockey": {
+      "total": 274,
+      "wins": 97,
+      "losses": 177,
+      "winrate": 35.4,
+      "profit": -1.18,
+      "stake_sum": 99.93,
+      "yield": -1.18
+    },
     "mma": {
       "total": 20,
       "wins": 5,
@@ -62,15 +71,6 @@
       "profit": -1.76,
       "stake_sum": 8.71,
       "yield": -20.22
-    },
-    "hockey": {
-      "total": 273,
-      "wins": 96,
-      "losses": 177,
-      "winrate": 35.16,
-      "profit": -1.82,
-      "stake_sum": 99.61,
-      "yield": -1.82
     }
   },
   "by_bookmaker": {
@@ -138,13 +138,13 @@
       "yield": 1.42
     },
     "Unibet (SE)": {
-      "total": 122,
-      "wins": 40,
+      "total": 123,
+      "wins": 41,
       "losses": 82,
-      "winrate": 32.79,
-      "profit": 3.26,
-      "stake_sum": 42.28,
-      "yield": 7.71
+      "winrate": 33.33,
+      "profit": 3.9,
+      "stake_sum": 42.6,
+      "yield": 9.16
     },
     "BetAnything": {
       "total": 9,
@@ -328,6 +328,15 @@
       "stake_sum": 15.17,
       "yield": 32.87
     },
+    "icehockey_nhl": {
+      "total": 237,
+      "wins": 91,
+      "losses": 146,
+      "winrate": 38.4,
+      "profit": 4.67,
+      "stake_sum": 87.42,
+      "yield": 5.34
+    },
     "MLS": {
       "total": 150,
       "wins": 44,
@@ -336,15 +345,6 @@
       "profit": 4.43,
       "stake_sum": 32.01,
       "yield": 13.85
-    },
-    "icehockey_nhl": {
-      "total": 236,
-      "wins": 90,
-      "losses": 146,
-      "winrate": 38.14,
-      "profit": 4.03,
-      "stake_sum": 87.1,
-      "yield": 4.63
     },
     "basketball_ncaab": {
       "total": 17,
@@ -815,5 +815,5 @@
       "yield": -81.89
     }
   },
-  "last_update": "2026-12-07T17:51:43.445635+00:00"
+  "last_update": "2026-12-08T17:27:45.550025+00:00"
 }
