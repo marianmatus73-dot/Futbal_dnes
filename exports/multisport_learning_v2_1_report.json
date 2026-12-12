@@ -1,6 +1,6 @@
 {
   "version": "V2.1",
-  "generated_at": "2026-12-11T22:41:04.317111+00:00",
+  "generated_at": "2026-12-12T21:18:58.366525+00:00",
   "sports": {
     "baseball": {
       "total_bets": 2288,
@@ -24,15 +24,15 @@
       "status": "READY"
     },
     "basketball": {
-      "total_bets": 120,
+      "total_bets": 122,
       "settled_bets": 118,
-      "open_bets": 2,
+      "open_bets": 4,
       "wins": 54,
       "losses": 64,
       "win_rate": 0.4576,
       "profit": 7.9668,
-      "stake_sum": 75.47,
-      "yield": 0.1056,
+      "stake_sum": 77.6,
+      "yield": 0.1027,
       "probability_samples": 0,
       "brier_score": null,
       "log_loss": null,
@@ -66,15 +66,15 @@
       "status": "READY"
     },
     "hockey": {
-      "total_bets": 442,
+      "total_bets": 445,
       "settled_bets": 277,
-      "open_bets": 165,
+      "open_bets": 168,
       "wins": 98,
       "losses": 179,
       "win_rate": 0.3538,
       "profit": -0.9173,
-      "stake_sum": 159.37,
-      "yield": -0.0058,
+      "stake_sum": 160.54,
+      "yield": -0.0057,
       "probability_samples": 0,
       "brier_score": null,
       "log_loss": null,
@@ -108,21 +108,21 @@
       "status": "READY"
     },
     "nfl": {
-      "total_bets": 35,
+      "total_bets": 37,
       "settled_bets": 34,
-      "open_bets": 1,
+      "open_bets": 3,
       "wins": 19,
       "losses": 15,
       "win_rate": 0.5588,
       "profit": 2.928,
-      "stake_sum": 40.24,
-      "yield": 0.0728,
+      "stake_sum": 43.56,
+      "yield": 0.0672,
       "probability_samples": 0,
       "brier_score": null,
       "log_loss": null,
       "average_confidence": null,
       "leagues": 1,
-      "bookmakers": 11,
+      "bookmakers": 12,
       "data_quality": 0.3567,
       "maturity": "EARLY",
       "ai_health": "BUILDING",
@@ -130,12 +130,12 @@
     }
   },
   "adaptive_weights": {
-    "baseball": 0.2501,
-    "basketball": 0.197,
-    "tennis": 0.1873,
-    "hockey": 0.2584,
+    "baseball": 0.2502,
+    "basketball": 0.1969,
+    "tennis": 0.1874,
+    "hockey": 0.2585,
     "handball": 0.017,
-    "nfl": 0.0902
+    "nfl": 0.0899
   },
   "sports_completed": 6,
   "sports_ready": 6,
