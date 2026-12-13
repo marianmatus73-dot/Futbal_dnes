@@ -1,6 +1,6 @@
 {
   "version": "v15",
-  "training_samples": 1061,
+  "training_samples": 1063,
   "features_used": [
     "consensus_safety",
     "raw_edge",
@@ -16,56 +16,56 @@
     {
       "feature": "Consensus safety",
       "column": "consensus_safety",
-      "samples": 1061,
+      "samples": 1063,
       "wins": 287,
-      "losses": 774,
-      "winrate": 0.2705,
-      "average_value": 0.8416
+      "losses": 776,
+      "winrate": 0.27,
+      "average_value": 0.8415
     },
     {
       "feature": "Raw edge",
       "column": "raw_edge",
-      "samples": 1061,
+      "samples": 1063,
       "wins": 287,
-      "losses": 774,
-      "winrate": 0.2705,
-      "average_value": 0.118
+      "losses": 776,
+      "winrate": 0.27,
+      "average_value": 0.1182
     },
     {
       "feature": "ELO separation",
       "column": "elo_difference",
-      "samples": 1061,
+      "samples": 1063,
       "wins": 287,
-      "losses": 774,
-      "winrate": 0.2705,
-      "average_value": -13.2351
+      "losses": 776,
+      "winrate": 0.27,
+      "average_value": -13.1855
     },
     {
       "feature": "Form separation",
       "column": "form_difference",
-      "samples": 1061,
+      "samples": 1063,
       "wins": 287,
-      "losses": 774,
-      "winrate": 0.2705,
+      "losses": 776,
+      "winrate": 0.27,
       "average_value": -0.0317
     },
     {
       "feature": "Competition importance",
       "column": "competition_importance",
-      "samples": 1061,
+      "samples": 1063,
       "wins": 287,
-      "losses": 774,
-      "winrate": 0.2705,
-      "average_value": 0.6968
+      "losses": 776,
+      "winrate": 0.27,
+      "average_value": 0.697
     },
     {
       "feature": "Context reliability",
       "column": "context_reliability",
-      "samples": 1061,
+      "samples": 1063,
       "wins": 287,
-      "losses": 774,
-      "winrate": 0.2705,
-      "average_value": 0.5225
+      "losses": 776,
+      "winrate": 0.27,
+      "average_value": 0.5226
     }
   ],
   "warning": null,
