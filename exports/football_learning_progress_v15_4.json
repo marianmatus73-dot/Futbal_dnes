@@ -1,6 +1,6 @@
 {
   "version": "v15.4",
-  "created_at": "2026-12-14T23:46:46+00:00",
+  "created_at": "2026-12-15T16:01:14+00:00",
   "settled_samples": 1063,
   "meta_ai_progress": 100,
   "weight_optimizer_progress": 100,
@@ -14,8 +14,8 @@
       "score": 20
     },
     "market": {
-      "available": false,
-      "score": 0
+      "available": true,
+      "score": 20
     },
     "xg": {
       "available": false,
@@ -26,8 +26,8 @@
       "score": 20
     }
   },
-  "data_quality_score": 60,
-  "learning_readiness": "EARLY",
+  "data_quality_score": 80,
+  "learning_readiness": "READY",
   "blockers": [
     "Missing xG history"
   ]

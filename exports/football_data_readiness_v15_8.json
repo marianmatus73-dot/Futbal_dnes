@@ -1,18 +1,17 @@
 {
   "version": "v15.8",
-  "created_at": "2026-12-14T23:46:46+00:00",
+  "created_at": "2026-12-15T16:01:14+00:00",
   "samples": 1063,
-  "quality_score": 60,
+  "quality_score": 80,
   "features": {
     "elo": true,
     "form": true,
-    "market": false,
+    "market": true,
     "closing_odds": true,
     "xg": false
   },
-  "meta_ai_ready": false,
+  "meta_ai_ready": true,
   "blockers": [
-    "Missing market",
     "Missing xg"
   ]
 }

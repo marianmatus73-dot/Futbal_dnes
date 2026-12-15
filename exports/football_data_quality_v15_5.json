@@ -1,11 +1,11 @@
 {
   "version": "v15.5",
-  "created_at": "2026-12-14T23:46:46+00:00",
-  "quality_score": 60,
+  "created_at": "2026-12-15T16:01:14+00:00",
+  "quality_score": 80,
   "features": {
     "elo": true,
     "form": true,
-    "market": false,
+    "market": true,
     "xg": false,
     "closing_odds": true
   },
@@ -13,6 +13,6 @@
     "Missing xG history"
   ],
   "settled_samples": 1063,
-  "meta_ai_training_ready": false,
-  "status": "BUILDING"
+  "meta_ai_training_ready": true,
+  "status": "READY"
 }
