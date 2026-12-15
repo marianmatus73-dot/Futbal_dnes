@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T14:34:29.385865+00:00",
+  "generated_at": "2026-12-15T12:52:09.703509+00:00",
   "sport": "hockey",
-  "open_rows": 9,
+  "open_rows": 7,
   "settlement_keys": [
     "icehockey_nhl",
     "icehockey_ahl",
@@ -15,18 +15,18 @@
   "keys": [
     {
       "sport_key": "icehockey_nhl",
-      "open_rows": 1,
-      "events_received": 26,
-      "completed_events": 21,
+      "open_rows": 0,
+      "events_received": 0,
+      "completed_events": 0,
       "stale_score_recoveries": 0,
-      "usable_score_events": 21,
-      "matched_rows": 1,
-      "settled_rows": 1
+      "usable_score_events": 0,
+      "matched_rows": 0,
+      "settled_rows": 0
     },
     {
       "sport_key": "icehockey_ahl",
       "open_rows": 0,
-      "events_received": 5,
+      "events_received": 0,
       "completed_events": 0,
       "stale_score_recoveries": 0,
       "usable_score_events": 0,
@@ -36,7 +36,7 @@
     {
       "sport_key": "icehockey_sweden_hockey_league",
       "open_rows": 0,
-      "events_received": 7,
+      "events_received": 0,
       "completed_events": 0,
       "stale_score_recoveries": 0,
       "usable_score_events": 0,
@@ -46,17 +46,17 @@
     {
       "sport_key": "icehockey_sweden_allsvenskan",
       "open_rows": 0,
-      "events_received": 14,
-      "completed_events": 8,
+      "events_received": 0,
+      "completed_events": 0,
       "stale_score_recoveries": 0,
-      "usable_score_events": 8,
+      "usable_score_events": 0,
       "matched_rows": 0,
       "settled_rows": 0
     },
     {
       "sport_key": "icehockey_liiga",
       "open_rows": 4,
-      "events_received": 6,
+      "events_received": 0,
       "completed_events": 0,
       "stale_score_recoveries": 0,
       "usable_score_events": 0,
@@ -65,7 +65,7 @@
     },
     {
       "sport_key": "icehockey_mestis",
-      "open_rows": 3,
+      "open_rows": 2,
       "events_received": 0,
       "completed_events": 0,
       "stale_score_recoveries": 0,
@@ -84,5 +84,5 @@
       "settled_rows": 0
     }
   ],
-  "settled_rows": 1
+  "settled_rows": 0
 }
