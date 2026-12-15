@@ -23,7 +23,7 @@ jobs:
               github.rest.actions.listWorkflowRuns,
               { owner, repo, workflow_id: 'android-apk.yml', per_page: 100 }
             )) {
-              runs.push(...response.data.workflow_runs);
+              runs.push(...response.data);
             }
             const remove = runs.filter(run =>
               run.status === 'completed' && !keep.has(run.run_number)
@@ -34,7 +34,7 @@ jobs:
               github.rest.actions.listArtifactsForRepo,
               { owner, repo, per_page: 100 }
             )) {
-              for (const artifact of response.data.artifacts) {
+              for (const artifact of response.data) {
                 if (!removeIds.has(artifact.workflow_run?.id) || artifact.expired) continue;
                 core.info(`Deleting APK artifact ${artifact.id}: ${artifact.name}`);
                 await github.rest.actions.deleteArtifact({
