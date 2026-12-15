@@ -1,0 +1,52 @@
+name: Cleanup old APK runs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete old APK artifacts and runs
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const keep = new Set([25, 26]);
+            const runs = [];
+            for await (const response of github.paginate.iterator(
+              github.rest.actions.listWorkflowRuns,
+              { owner, repo, workflow_id: 'android-apk.yml', per_page: 100 }
+            )) {
+              runs.push(...response.data.workflow_runs);
+            }
+            const remove = runs.filter(run =>
+              run.status === 'completed' && !keep.has(run.run_number)
+            );
+            const removeIds = new Set(remove.map(run => run.id));
+
+            for await (const response of github.paginate.iterator(
+              github.rest.actions.listArtifactsForRepo,
+              { owner, repo, per_page: 100 }
+            )) {
+              for (const artifact of response.data.artifacts) {
+                if (!removeIds.has(artifact.workflow_run?.id) || artifact.expired) continue;
+                core.info(`Deleting APK artifact ${artifact.id}: ${artifact.name}`);
+                await github.rest.actions.deleteArtifact({
+                  owner, repo, artifact_id: artifact.id
+                });
+              }
+            }
+
+            for (const run of remove) {
+              core.info(`Deleting APK workflow run ${run.id} (#${run.run_number})`);
+              await github.rest.actions.deleteWorkflowRun({
+                owner, repo, run_id: run.id
+              });
+            }
+            core.info(`Removed ${remove.length} old APK runs; kept #25 and #26.`);
