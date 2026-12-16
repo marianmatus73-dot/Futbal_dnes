@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T07:04:03.303896+00:00",
+  "generated_at": "2026-12-16T19:00:56.912999+00:00",
   "sport": "basketball",
-  "open_rows": 5,
+  "open_rows": 2,
   "settlement_keys": [
     "basketball_nba",
     "basketball_euroleague",
@@ -22,23 +22,23 @@
     },
     {
       "sport_key": "basketball_euroleague",
-      "open_rows": 0,
+      "open_rows": 1,
       "events_received": 20,
-      "completed_events": 7,
+      "completed_events": 8,
       "stale_score_recoveries": 0,
-      "usable_score_events": 7,
+      "usable_score_events": 8,
       "matched_rows": 0,
       "settled_rows": 0
     },
     {
       "sport_key": "basketball_ncaab",
-      "open_rows": 4,
-      "events_received": 118,
-      "completed_events": 74,
+      "open_rows": 0,
+      "events_received": 116,
+      "completed_events": 65,
       "stale_score_recoveries": 0,
-      "usable_score_events": 74,
-      "matched_rows": 4,
-      "settled_rows": 4
+      "usable_score_events": 65,
+      "matched_rows": 0,
+      "settled_rows": 0
     },
     {
       "sport_key": "basketball_wnba",
@@ -51,5 +51,5 @@
       "settled_rows": 0
     }
   ],
-  "settled_rows": 4
+  "settled_rows": 0
 }
