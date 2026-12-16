@@ -1,13 +1,13 @@
 {
-  "total_bets": 3099,
-  "wins": 1304,
+  "total_bets": 3104,
+  "wins": 1309,
   "losses": 1795,
-  "winrate": 42.08,
-  "yield": 5.11,
-  "profit": 109.92,
-  "stake_sum": 2149.47,
-  "open_bets": 31,
-  "settled_bets": 3099,
+  "winrate": 42.17,
+  "yield": 5.28,
+  "profit": 113.73,
+  "stake_sum": 2154.28,
+  "open_bets": 27,
+  "settled_bets": 3104,
   "by_sport": {
     "baseball": {
       "total": 1532,
@@ -19,13 +19,13 @@
       "yield": 5.77
     },
     "basketball": {
-      "total": 118,
-      "wins": 51,
+      "total": 120,
+      "wins": 53,
       "losses": 67,
-      "winrate": 43.22,
-      "profit": 5.95,
-      "stake_sum": 73.69,
-      "yield": 8.07
+      "winrate": 44.17,
+      "profit": 7.19,
+      "stake_sum": 77.3,
+      "yield": 9.3
     },
     "nfl": {
       "total": 37,
@@ -55,13 +55,13 @@
       "yield": 11.55
     },
     "hockey": {
-      "total": 282,
-      "wins": 100,
+      "total": 285,
+      "wins": 103,
       "losses": 182,
-      "winrate": 35.46,
-      "profit": -0.77,
-      "stake_sum": 102.86,
-      "yield": -0.75
+      "winrate": 36.14,
+      "profit": 1.8,
+      "stake_sum": 104.06,
+      "yield": 1.73
     },
     "mma": {
       "total": 20,
@@ -93,13 +93,13 @@
       "yield": 7.55
     },
     "LeoVegas (SE)": {
-      "total": 101,
-      "wins": 39,
+      "total": 103,
+      "wins": 41,
       "losses": 62,
-      "winrate": 38.61,
-      "profit": 11.3,
-      "stake_sum": 34.21,
-      "yield": 33.04
+      "winrate": 39.81,
+      "profit": 12.88,
+      "stake_sum": 34.92,
+      "yield": 36.89
     },
     "Betsson": {
       "total": 36,
@@ -111,13 +111,13 @@
       "yield": 45.88
     },
     "Betclic (FR)": {
-      "total": 45,
-      "wins": 26,
+      "total": 46,
+      "wins": 27,
       "losses": 19,
-      "winrate": 57.78,
-      "profit": 8.65,
-      "stake_sum": 33.83,
-      "yield": 25.56
+      "winrate": 58.7,
+      "profit": 9.64,
+      "stake_sum": 34.32,
+      "yield": 28.08
     },
     "Unibet (SE)": {
       "total": 124,
@@ -245,6 +245,15 @@
       "stake_sum": 29.97,
       "yield": -2.1
     },
+    "Pinnacle": {
+      "total": 134,
+      "wins": 46,
+      "losses": 88,
+      "winrate": 34.33,
+      "profit": -2.16,
+      "stake_sum": 84.03,
+      "yield": -2.57
+    },
     "Unibet (FR)": {
       "total": 104,
       "wins": 50,
@@ -253,15 +262,6 @@
       "profit": -2.75,
       "stake_sum": 92.47,
       "yield": -2.98
-    },
-    "Pinnacle": {
-      "total": 133,
-      "wins": 45,
-      "losses": 88,
-      "winrate": 33.83,
-      "profit": -2.95,
-      "stake_sum": 82.49,
-      "yield": -3.57
     },
     "Tipico": {
       "total": 90,
@@ -300,13 +300,13 @@
       "yield": -5.39
     },
     "MyBookie.ag": {
-      "total": 55,
-      "wins": 24,
+      "total": 56,
+      "wins": 25,
       "losses": 31,
-      "winrate": 43.64,
-      "profit": -10.92,
-      "stake_sum": 52.44,
-      "yield": -20.82
+      "winrate": 44.64,
+      "profit": -10.46,
+      "stake_sum": 54.51,
+      "yield": -19.19
     }
   },
   "by_league": {
@@ -320,13 +320,13 @@
       "yield": 5.77
     },
     "icehockey_nhl": {
-      "total": 245,
-      "wins": 94,
+      "total": 248,
+      "wins": 97,
       "losses": 151,
-      "winrate": 38.37,
-      "profit": 5.08,
-      "stake_sum": 90.35,
-      "yield": 5.62
+      "winrate": 39.11,
+      "profit": 7.65,
+      "stake_sum": 91.55,
+      "yield": 8.35
     },
     "Allsvenskan": {
       "total": 41,
@@ -346,6 +346,15 @@
       "stake_sum": 45.5,
       "yield": 10.58
     },
+    "basketball_ncaab": {
+      "total": 21,
+      "wins": 12,
+      "losses": 9,
+      "winrate": 57.14,
+      "profit": 4.76,
+      "stake_sum": 21.57,
+      "yield": 22.09
+    },
     "MLS": {
       "total": 150,
       "wins": 44,
@@ -354,15 +363,6 @@
       "profit": 4.43,
       "stake_sum": 32.01,
       "yield": 13.85
-    },
-    "basketball_ncaab": {
-      "total": 19,
-      "wins": 10,
-      "losses": 9,
-      "winrate": 52.63,
-      "profit": 3.52,
-      "stake_sum": 17.96,
-      "yield": 19.62
     },
     "tennis_atp_shanghai_masters": {
       "total": 20,
@@ -815,5 +815,5 @@
       "yield": -81.89
     }
   },
-  "last_update": "2026-12-16T01:49:24.444560+00:00"
+  "last_update": "2026-12-16T16:32:06.003388+00:00"
 }
