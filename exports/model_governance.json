@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T16:32:06.224278+00:00",
+  "generated_at": "2026-12-17T12:09:38.942086+00:00",
   "principle": "Odporúčania sa nikdy neaplikujú automaticky.",
   "sport_modes": [
     {
@@ -55,15 +55,15 @@
       "sport": "hockey",
       "mode": "LIVE",
       "metrics": {
-        "settled": 285,
-        "stake": 104.06,
-        "profit": 1.797,
-        "yield_pct": 1.727,
+        "settled": 286,
+        "stake": 104.41,
+        "profit": 1.447,
+        "yield_pct": 1.386,
         "average_clv_pct": null,
         "clv_samples": 0,
-        "brier_score": 0.227436,
-        "calibration_error": 0.015947,
-        "probability_samples": 285,
+        "brier_score": 0.22708,
+        "calibration_error": 0.01713,
+        "probability_samples": 286,
         "max_drawdown": 17.735
       }
     },
@@ -723,7 +723,7 @@
       "segment": "hockey",
       "status": "READY",
       "auto_apply": false,
-      "samples": 285,
+      "samples": 286,
       "minimum_samples": 100,
       "recommendations": [
         "Ponechať prahy bez zmeny."
@@ -869,22 +869,22 @@
     {
       "sport": "hockey",
       "champion": {
-        "settled": 285,
-        "stake": 104.06,
-        "profit": 1.797,
-        "yield_pct": 1.727,
+        "settled": 286,
+        "stake": 104.41,
+        "profit": 1.447,
+        "yield_pct": 1.386,
         "average_clv_pct": null,
         "clv_samples": 0,
-        "brier_score": 0.227436,
-        "calibration_error": 0.015947,
-        "probability_samples": 285,
+        "brier_score": 0.22708,
+        "calibration_error": 0.01713,
+        "probability_samples": 286,
         "max_drawdown": 17.735
       },
       "challenger": {
         "name": "MBE-Lab independent challenger",
         "data_source": "MBE-Lab",
         "mode": "SHADOW",
-        "evaluated_samples": 285,
+        "evaluated_samples": 286,
         "minimum_samples": 75,
         "comparison_rule": "rovnaký zápas, trh a časové okno; iba uzavreté výsledky"
       },
@@ -973,7 +973,7 @@
       "status": "GOOD",
       "odds_feed": true,
       "stable_event_ids": true,
-      "settlement_samples": 285
+      "settlement_samples": 286
     },
     {
       "sport": "baseball",
