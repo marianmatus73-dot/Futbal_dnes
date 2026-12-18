@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-18T11:51:35+00:00",
+  "generated_at": "2026-12-18T20:20:59+00:00",
   "version": "v15",
-  "total_rows": 1063,
-  "training_ready_rows": 1063,
-  "wins": 287,
+  "total_rows": 1064,
+  "training_ready_rows": 1064,
+  "wins": 288,
   "losses": 776,
-  "hit_rate": 0.2699905926622766,
-  "brier_score": 0.1949686994028824,
-  "log_loss": 0.5789200110265299,
-  "average_clv_probability": 0.00798209548862939,
-  "average_consensus_safety": 0.8415258701787404,
+  "hit_rate": 0.2706766917293233,
+  "brier_score": 0.19518349639943783,
+  "log_loss": 0.5793646811219001,
+  "average_clv_probability": 0.007860591275618566,
+  "average_consensus_safety": 0.8415714285714295,
   "by_league": [
     {
       "league": "MLS",
@@ -122,6 +122,16 @@
       "average_clv_probability": 0.014406620101155137
     },
     {
+      "league": "2. Bundesliga",
+      "samples": 31,
+      "wins": 8,
+      "losses": 23,
+      "hit_rate": 0.25806451612903225,
+      "brier_score": 0.192494934864369,
+      "log_loss": 0.5731213124267689,
+      "average_clv_probability": 0.005326710777549622
+    },
+    {
       "league": "Danish Superliga",
       "samples": 31,
       "wins": 7,
@@ -130,16 +140,6 @@
       "brier_score": 0.1670734615126397,
       "log_loss": 0.5195754832967373,
       "average_clv_probability": -0.006963935634885189
-    },
-    {
-      "league": "2. Bundesliga",
-      "samples": 30,
-      "wins": 7,
-      "losses": 23,
-      "hit_rate": 0.23333333333333334,
-      "brier_score": 0.18479434256858515,
-      "log_loss": 0.5571570564243173,
-      "average_clv_probability": 0.010665482133036383
     },
     {
       "league": "Premier League",
@@ -385,13 +385,13 @@
     },
     {
       "bookmaker": "Tipico",
-      "samples": 89,
-      "wins": 24,
+      "samples": 90,
+      "wins": 25,
       "losses": 65,
-      "hit_rate": 0.2696629213483146,
-      "brier_score": 0.19911894760879978,
-      "log_loss": 0.5878285617971001,
-      "average_clv_probability": 0.003442408911805814
+      "hit_rate": 0.2777777777777778,
+      "brier_score": 0.2016122115657896,
+      "log_loss": 0.5929865665826914,
+      "average_clv_probability": 0.0019245235553251715
     },
     {
       "bookmaker": "Matchbook",
@@ -597,12 +597,12 @@
   "by_confidence": [
     {
       "bucket": "missing",
-      "samples": 1063,
-      "wins": 287,
+      "samples": 1064,
+      "wins": 288,
       "losses": 776,
-      "hit_rate": 0.2699905926622766,
-      "brier_score": 0.1949686994028824,
-      "log_loss": 0.5789200110265299
+      "hit_rate": 0.2706766917293233,
+      "brier_score": 0.19518349639943783,
+      "log_loss": 0.5793646811219001
     }
   ],
   "by_consensus_safety": [
@@ -626,12 +626,12 @@
     },
     {
       "bucket": "0.85-0.94",
-      "samples": 588,
-      "wins": 163,
+      "samples": 589,
+      "wins": 164,
       "losses": 425,
-      "hit_rate": 0.27721088435374147,
-      "brier_score": 0.2014326485998156,
-      "log_loss": 0.5926334128156597
+      "hit_rate": 0.27843803056027167,
+      "brier_score": 0.2018096945338361,
+      "log_loss": 0.5934134053108798
     },
     {
       "bucket": "0.95+",
@@ -700,12 +700,12 @@
     },
     {
       "bucket": "<0.40",
-      "samples": 1036,
-      "wins": 270,
+      "samples": 1037,
+      "wins": 271,
       "losses": 766,
-      "hit_rate": 0.2606177606177606,
-      "brier_score": 0.19495742262022359,
-      "log_loss": 0.5790109555333038
+      "hit_rate": 0.26133076181292186,
+      "brier_score": 0.19517782308417503,
+      "log_loss": 0.5794671156460975
     }
   ],
   "metrics_reliable": true

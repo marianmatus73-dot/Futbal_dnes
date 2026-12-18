@@ -1,13 +1,13 @@
 {
-  "total_bets": 3110,
-  "wins": 1312,
+  "total_bets": 3111,
+  "wins": 1313,
   "losses": 1798,
-  "winrate": 42.19,
-  "yield": 5.31,
-  "profit": 114.67,
-  "stake_sum": 2160.28,
-  "open_bets": 28,
-  "settled_bets": 3110,
+  "winrate": 42.21,
+  "yield": 5.35,
+  "profit": 115.68,
+  "stake_sum": 2160.64,
+  "open_bets": 40,
+  "settled_bets": 3111,
   "by_sport": {
     "baseball": {
       "total": 1532,
@@ -37,13 +37,13 @@
       "yield": 11.0
     },
     "football": {
-      "total": 999,
-      "wins": 273,
+      "total": 1000,
+      "wins": 274,
       "losses": 726,
-      "winrate": 27.33,
-      "profit": 3.5,
-      "stake_sum": 246.54,
-      "yield": 1.42
+      "winrate": 27.4,
+      "profit": 4.51,
+      "stake_sum": 246.9,
+      "yield": 1.83
     },
     "tennis": {
       "total": 111,
@@ -254,6 +254,15 @@
       "stake_sum": 84.03,
       "yield": -2.57
     },
+    "Tipico": {
+      "total": 91,
+      "wins": 23,
+      "losses": 68,
+      "winrate": 25.27,
+      "profit": -2.56,
+      "stake_sum": 23.2,
+      "yield": -11.03
+    },
     "Unibet (FR)": {
       "total": 104,
       "wins": 50,
@@ -262,15 +271,6 @@
       "profit": -2.75,
       "stake_sum": 92.47,
       "yield": -2.98
-    },
-    "Tipico": {
-      "total": 90,
-      "wins": 22,
-      "losses": 68,
-      "winrate": 24.44,
-      "profit": -3.57,
-      "stake_sum": 22.84,
-      "yield": -15.62
     },
     "Unibet (NL)": {
       "total": 45,
@@ -661,6 +661,15 @@
       "stake_sum": 1.27,
       "yield": -43.31
     },
+    "2. Bundesliga": {
+      "total": 29,
+      "wins": 7,
+      "losses": 22,
+      "winrate": 24.14,
+      "profit": -0.86,
+      "stake_sum": 6.93,
+      "yield": -12.45
+    },
     "Serie A": {
       "total": 18,
       "wins": 4,
@@ -723,15 +732,6 @@
       "profit": -1.77,
       "stake_sum": 1.77,
       "yield": -100.0
-    },
-    "2. Bundesliga": {
-      "total": 28,
-      "wins": 6,
-      "losses": 22,
-      "winrate": 21.43,
-      "profit": -1.87,
-      "stake_sum": 6.57,
-      "yield": -28.47
     },
     "Argentina Primera Division": {
       "total": 86,
@@ -815,5 +815,5 @@
       "yield": -66.75
     }
   },
-  "last_update": "2026-12-18T11:51:40.318533+00:00"
+  "last_update": "2026-12-18T20:21:03.337309+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:23:54.822289+00:00",
+  "generated_at": "2026-12-18T20:21:03.444874+00:00",
   "overdue_hours": 8,
   "sports": [
     {
@@ -21,7 +21,7 @@
       "status": "WARNING",
       "settled": 121,
       "learning_eligible": 121,
-      "open": 1,
+      "open": 2,
       "overdue_open": 0,
       "unresolved_excluded": 0,
       "unknown_result": 0,
@@ -33,23 +33,23 @@
     {
       "sport": "football",
       "status": "WARNING",
-      "settled": 1011,
-      "learning_eligible": 999,
+      "settled": 1012,
+      "learning_eligible": 1000,
       "open": 2,
       "overdue_open": 0,
       "unresolved_excluded": 438,
       "unknown_result": 0,
       "settled_missing_profit": 0,
       "settled_missing_final_score": 0,
-      "closing_samples": 586,
-      "closing_coverage": 0.5796
+      "closing_samples": 587,
+      "closing_coverage": 0.58
     },
     {
       "sport": "hockey",
       "status": "BLOCKED",
       "settled": 289,
       "learning_eligible": 289,
-      "open": 5,
+      "open": 11,
       "overdue_open": 1,
       "unresolved_excluded": 165,
       "unknown_result": 0,
@@ -77,7 +77,7 @@
       "status": "WARNING",
       "settled": 38,
       "learning_eligible": 38,
-      "open": 20,
+      "open": 25,
       "overdue_open": 0,
       "unresolved_excluded": 0,
       "unknown_result": 0,

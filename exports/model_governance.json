@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T11:51:40.575441+00:00",
+  "generated_at": "2026-12-18T20:21:03.510969+00:00",
   "principle": "Odporúčania sa nikdy neaplikujú automaticky.",
   "sport_modes": [
     {
@@ -39,15 +39,15 @@
       "sport": "football",
       "mode": "LIVE",
       "metrics": {
-        "settled": 999,
-        "stake": 246.54,
-        "profit": 3.5005,
-        "yield_pct": 1.42,
-        "average_clv_pct": 3.619,
-        "clv_samples": 584,
-        "brier_score": 0.195128,
-        "calibration_error": 0.027398,
-        "probability_samples": 999,
+        "settled": 1000,
+        "stake": 246.9,
+        "profit": 4.5085,
+        "yield_pct": 1.826,
+        "average_clv_pct": 3.613,
+        "clv_samples": 585,
+        "brier_score": 0.195429,
+        "calibration_error": 0.026666,
+        "probability_samples": 1000,
         "max_drawdown": 23.1572
       }
     },
@@ -105,15 +105,15 @@
       "market": "1X2",
       "mode": "LIVE",
       "metrics": {
-        "settled": 999,
-        "stake": 246.54,
-        "profit": 3.5005,
-        "yield_pct": 1.42,
-        "average_clv_pct": 3.619,
-        "clv_samples": 584,
-        "brier_score": 0.195128,
-        "calibration_error": 0.027398,
-        "probability_samples": 999,
+        "settled": 1000,
+        "stake": 246.9,
+        "profit": 4.5085,
+        "yield_pct": 1.826,
+        "average_clv_pct": 3.613,
+        "clv_samples": 585,
+        "brier_score": 0.195429,
+        "calibration_error": 0.026666,
+        "probability_samples": 1000,
         "max_drawdown": 23.1572
       }
     },
@@ -339,15 +339,15 @@
       "league": "2. Bundesliga",
       "mode": "SHADOW",
       "metrics": {
-        "settled": 28,
-        "stake": 6.57,
-        "profit": -1.8705,
-        "yield_pct": -28.47,
-        "average_clv_pct": 9.314,
-        "clv_samples": 12,
-        "brier_score": 0.17987,
-        "calibration_error": 0.083875,
-        "probability_samples": 28,
+        "settled": 29,
+        "stake": 6.93,
+        "profit": -0.8625,
+        "yield_pct": -12.446,
+        "average_clv_pct": 8.597,
+        "clv_samples": 13,
+        "brier_score": 0.190778,
+        "calibration_error": 0.056692,
+        "probability_samples": 29,
         "max_drawdown": 2.454
       }
     },
@@ -713,7 +713,7 @@
       "segment": "football",
       "status": "READY",
       "auto_apply": false,
-      "samples": 999,
+      "samples": 1000,
       "minimum_samples": 100,
       "recommendations": [
         "Ponechať prahy bez zmeny."
@@ -753,7 +753,7 @@
       "segment": "football/1X2",
       "status": "READY",
       "auto_apply": false,
-      "samples": 999,
+      "samples": 1000,
       "minimum_samples": 50,
       "recommendations": [
         "Ponechať prahy bez zmeny."
@@ -844,22 +844,22 @@
     {
       "sport": "football",
       "champion": {
-        "settled": 999,
-        "stake": 246.54,
-        "profit": 3.5005,
-        "yield_pct": 1.42,
-        "average_clv_pct": 3.619,
-        "clv_samples": 584,
-        "brier_score": 0.195128,
-        "calibration_error": 0.027398,
-        "probability_samples": 999,
+        "settled": 1000,
+        "stake": 246.9,
+        "profit": 4.5085,
+        "yield_pct": 1.826,
+        "average_clv_pct": 3.613,
+        "clv_samples": 585,
+        "brier_score": 0.195429,
+        "calibration_error": 0.026666,
+        "probability_samples": 1000,
         "max_drawdown": 23.1572
       },
       "challenger": {
         "name": "MBE-Lab independent challenger",
         "data_source": "MBE-Lab",
         "mode": "SHADOW",
-        "evaluated_samples": 999,
+        "evaluated_samples": 1000,
         "minimum_samples": 75,
         "comparison_rule": "rovnaký zápas, trh a časové okno; iba uzavreté výsledky"
       },
@@ -949,7 +949,7 @@
       "status": "GOOD",
       "odds_feed": true,
       "stable_event_ids": true,
-      "settlement_samples": 1011
+      "settlement_samples": 1012
     },
     {
       "sport": "tennis",
