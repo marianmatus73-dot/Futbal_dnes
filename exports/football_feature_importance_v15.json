@@ -1,6 +1,6 @@
 {
   "version": "v15",
-  "training_samples": 1064,
+  "training_samples": 1065,
   "features_used": [
     "consensus_safety",
     "raw_edge",
@@ -16,55 +16,55 @@
     {
       "feature": "Consensus safety",
       "column": "consensus_safety",
-      "samples": 1064,
+      "samples": 1065,
       "wins": 288,
-      "losses": 776,
-      "winrate": 0.2707,
+      "losses": 777,
+      "winrate": 0.2704,
       "average_value": 0.8416
     },
     {
       "feature": "Raw edge",
       "column": "raw_edge",
-      "samples": 1064,
+      "samples": 1065,
       "wins": 288,
-      "losses": 776,
-      "winrate": 0.2707,
+      "losses": 777,
+      "winrate": 0.2704,
       "average_value": 0.1182
     },
     {
       "feature": "ELO separation",
       "column": "elo_difference",
-      "samples": 1064,
+      "samples": 1065,
       "wins": 288,
-      "losses": 776,
-      "winrate": 0.2707,
-      "average_value": -13.1151
+      "losses": 777,
+      "winrate": 0.2704,
+      "average_value": -13.1858
     },
     {
       "feature": "Form separation",
       "column": "form_difference",
-      "samples": 1064,
+      "samples": 1065,
       "wins": 288,
-      "losses": 776,
-      "winrate": 0.2707,
-      "average_value": -0.0313
+      "losses": 777,
+      "winrate": 0.2704,
+      "average_value": -0.0322
     },
     {
       "feature": "Competition importance",
       "column": "competition_importance",
-      "samples": 1064,
+      "samples": 1065,
       "wins": 288,
-      "losses": 776,
-      "winrate": 0.2707,
+      "losses": 777,
+      "winrate": 0.2704,
       "average_value": 0.6971
     },
     {
       "feature": "Context reliability",
       "column": "context_reliability",
-      "samples": 1064,
+      "samples": 1065,
       "wins": 288,
-      "losses": 776,
-      "winrate": 0.2707,
+      "losses": 777,
+      "winrate": 0.2704,
       "average_value": 0.5226
     }
   ],
