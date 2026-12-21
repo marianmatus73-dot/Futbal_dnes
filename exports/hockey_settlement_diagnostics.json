@@ -1,15 +1,14 @@
 {
-  "generated_at": "2026-12-21T05:56:58.135812+00:00",
+  "generated_at": "2026-12-21T15:51:08.890701+00:00",
   "sport": "hockey",
-  "open_rows": 10,
+  "open_rows": 9,
   "settlement_keys": [
     "icehockey_nhl",
     "icehockey_ahl",
     "icehockey_sweden_hockey_league",
     "icehockey_sweden_allsvenskan",
     "icehockey_liiga",
-    "icehockey_mestis",
-    "icehockey_pwhl"
+    "icehockey_mestis"
   ],
   "ignored_non_provider_leagues": [],
   "keys": [
@@ -36,7 +35,7 @@
     {
       "sport_key": "icehockey_sweden_hockey_league",
       "open_rows": 0,
-      "events_received": 7,
+      "events_received": 13,
       "completed_events": 7,
       "stale_score_recoveries": 0,
       "usable_score_events": 7,
@@ -67,16 +66,6 @@
       "sport_key": "icehockey_mestis",
       "open_rows": 2,
       "events_received": 0,
-      "completed_events": 0,
-      "stale_score_recoveries": 0,
-      "usable_score_events": 0,
-      "matched_rows": 0,
-      "settled_rows": 0
-    },
-    {
-      "sport_key": "icehockey_pwhl",
-      "open_rows": 1,
-      "events_received": 4,
       "completed_events": 0,
       "stale_score_recoveries": 0,
       "usable_score_events": 0,
