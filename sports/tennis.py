@@ -122,7 +122,7 @@ class TennisModule(SportModule):
 
         for sport_key in clean_sport_keys:
             try:
-                data = await fetch_odds(settings.odds_api_key, sport_key, markets="h2h")
+                data = await fetch_odds(settings.odds_api_key, sport_key, markets="h2h,spreads,totals")
                 if not data: continue
 
                 for event in data:
