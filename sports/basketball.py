@@ -272,7 +272,7 @@ class BasketballModule(SportModule):
             data = await fetch_odds(
                 settings.odds_api_key,
                 sport_key,
-                markets="h2h",
+                markets="h2h,spreads,totals",
             )
 
             if not data:
