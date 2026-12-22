@@ -254,21 +254,27 @@ jobs:
             echo "No changes"
           else
             git commit -m "Multisport update [skip ci]"
-            # Retry transient server failures without rerunning the engine.
+            # Push generated exports with a conflict-safe retry. Runs can overlap
+            # while the engine is producing reports; rebasing generated files causes
+            # large, unnecessary conflicts. If the branch moved, keep this run's
+            # freshly generated exports on top of the newest remote commit.
             for attempt in 1 2 3 4; do
-              # Stop on conflicts; never force-push or discard history.
-              git pull --rebase origin "${GITHUB_REF_NAME}"
               if git push origin HEAD:"${GITHUB_REF_NAME}"; then
                 break
-              else
-                push_status=$?
-                if [ "$attempt" -eq 4 ]; then
-                  echo "::error::Push failed after 4 attempts. Reports are available in workflow artifacts."
-                  exit "$push_status"
-                fi
-                echo "::warning::Push attempt $attempt failed; retrying shortly."
-                sleep "$((attempt * 5))"
               fi
+              if [ "$attempt" -eq 4 ]; then
+                echo "::error::Push failed after 4 attempts. Reports are available in workflow artifacts."
+                exit 1
+              fi
+              git fetch origin "${GITHUB_REF_NAME}"
+              git reset --soft "origin/${GITHUB_REF_NAME}"
+              if git diff --staged --quiet; then
+                echo "Remote already contains these exports."
+                break
+              fi
+              git commit -m "Multisport update [skip ci]"
+              echo "::warning::Push attempt $attempt raced with another run; retrying."
+              sleep "$((attempt * 5))"
             done
           fi
 
