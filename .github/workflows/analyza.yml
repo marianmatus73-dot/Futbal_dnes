@@ -126,7 +126,7 @@ jobs:
           HANDBALL_API_MIN_INTERVAL_SECONDS: "6.2"
           SPORT_CONTEXT_MAX_AGE_HOURS: "24"
 
-          MIN_EDGE: "0.06"
+          # Let the sport-specific risk policy decide after the model scan.\n          # The old 6% global gate hid valid lower-edge candidates before\n          # football low-odds and other sport policies could evaluate them.\n          MIN_EDGE: "0.04"
           MAX_EDGE: "0.18"
           MIN_PROB: "0.20"
           MAX_ODDS: "4.50"
