@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T06:52:27.649476+00:00",
+  "generated_at": "2026-12-22T15:59:18.788092+00:00",
   "sport": "hockey",
-  "open_rows": 9,
+  "open_rows": 10,
   "settlement_keys": [
     "icehockey_nhl",
     "icehockey_ahl",
@@ -14,13 +14,13 @@
   "keys": [
     {
       "sport_key": "icehockey_nhl",
-      "open_rows": 1,
+      "open_rows": 2,
       "events_received": 34,
       "completed_events": 23,
       "stale_score_recoveries": 0,
       "usable_score_events": 23,
-      "matched_rows": 1,
-      "settled_rows": 1
+      "matched_rows": 0,
+      "settled_rows": 0
     },
     {
       "sport_key": "icehockey_ahl",
@@ -35,10 +35,10 @@
     {
       "sport_key": "icehockey_sweden_hockey_league",
       "open_rows": 0,
-      "events_received": 13,
-      "completed_events": 7,
+      "events_received": 9,
+      "completed_events": 3,
       "stale_score_recoveries": 0,
-      "usable_score_events": 7,
+      "usable_score_events": 3,
       "matched_rows": 0,
       "settled_rows": 0
     },
@@ -73,5 +73,5 @@
       "settled_rows": 0
     }
   ],
-  "settled_rows": 1
+  "settled_rows": 0
 }
