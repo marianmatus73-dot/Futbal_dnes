@@ -191,7 +191,7 @@ def export_mobile_tip_history(
             if shadow_table_exists:
                 shadow_rows = conn.execute(
                     """
-                    SELECT id, league, event, selection, market, odds,
+                    SELECT id, sport, league, event, selection, market, odds,
                            bookmaker, probability, result, final_score,
                            start_time, created_at, settled_at
                     FROM sport_shadow_candidates
