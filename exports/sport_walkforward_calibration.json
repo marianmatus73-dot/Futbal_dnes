@@ -136,22 +136,22 @@
     "status": "BUILDING"
   },
   "hockey": {
-    "samples": 295,
-    "train_samples": 206,
+    "samples": 296,
+    "train_samples": 207,
     "test_samples": 89,
     "split": "chronological_70_30",
-    "raw_brier": 0.242479,
-    "calibrated_brier": 0.256611,
+    "raw_brier": 0.244715,
+    "calibrated_brier": 0.260287,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
   "hockey/market=h2h": {
-    "samples": 295,
-    "train_samples": 206,
+    "samples": 296,
+    "train_samples": 207,
     "test_samples": 89,
     "split": "chronological_70_30",
-    "raw_brier": 0.242479,
-    "calibrated_brier": 0.256611,
+    "raw_brier": 0.244715,
+    "calibrated_brier": 0.260287,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
@@ -166,12 +166,12 @@
     "status": "READY"
   },
   "hockey/tier=VALUE_1.61_2.50": {
-    "samples": 73,
+    "samples": 74,
     "train_samples": 51,
-    "test_samples": 22,
+    "test_samples": 23,
     "split": "chronological_70_30",
-    "raw_brier": 0.244266,
-    "calibrated_brier": 0.256991,
+    "raw_brier": 0.247589,
+    "calibrated_brier": 0.26424,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
@@ -192,27 +192,27 @@
     "status": "BUILDING"
   },
   "nfl": {
-    "samples": 52,
-    "train_samples": 36,
+    "samples": 53,
+    "train_samples": 37,
     "test_samples": 16,
     "split": "chronological_70_30",
-    "raw_brier": 0.249536,
-    "calibrated_brier": 0.242171,
+    "raw_brier": 0.27549,
+    "calibrated_brier": 0.251407,
     "calibration_decision": "ACCEPT",
     "status": "READY"
   },
   "nfl/market=h2h": {
-    "samples": 52,
-    "train_samples": 36,
+    "samples": 53,
+    "train_samples": 37,
     "test_samples": 16,
     "split": "chronological_70_30",
-    "raw_brier": 0.249536,
-    "calibrated_brier": 0.242171,
+    "raw_brier": 0.27549,
+    "calibrated_brier": 0.251407,
     "calibration_decision": "ACCEPT",
     "status": "READY"
   },
   "nfl/tier=BELOW_MINIMUM_<1.20": {
-    "samples": 4,
+    "samples": 5,
     "status": "BUILDING"
   },
   "nfl/tier=EXPERIMENTAL_2.51_PLUS": {
