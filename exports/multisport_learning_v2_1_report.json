@@ -1,6 +1,6 @@
 {
   "version": "V2.1",
-  "generated_at": "2026-12-22T13:32:25.546256+00:00",
+  "generated_at": "2026-12-22T21:14:15.660397+00:00",
   "sports": {
     "baseball": {
       "total_bets": 2288,
@@ -24,15 +24,15 @@
       "status": "READY"
     },
     "basketball": {
-      "total_bets": 131,
+      "total_bets": 133,
       "settled_bets": 130,
-      "open_bets": 1,
+      "open_bets": 3,
       "wins": 60,
       "losses": 70,
       "win_rate": 0.4615,
       "profit": 9.1096,
-      "stake_sum": 85.6,
-      "yield": 0.1064,
+      "stake_sum": 87.66,
+      "yield": 0.1039,
       "probability_samples": 0,
       "brier_score": null,
       "log_loss": null,
@@ -108,21 +108,21 @@
       "status": "READY"
     },
     "nfl": {
-      "total_bets": 81,
+      "total_bets": 85,
       "settled_bets": 60,
-      "open_bets": 21,
+      "open_bets": 25,
       "wins": 35,
       "losses": 25,
       "win_rate": 0.5833,
       "profit": 1.2213,
-      "stake_sum": 98.66,
-      "yield": 0.0124,
+      "stake_sum": 105.17,
+      "yield": 0.0116,
       "probability_samples": 0,
       "brier_score": null,
       "log_loss": null,
       "average_confidence": null,
       "leagues": 1,
-      "bookmakers": 16,
+      "bookmakers": 17,
       "data_quality": 0.4,
       "maturity": "DEVELOPING",
       "ai_health": "BUILDING",
@@ -131,11 +131,11 @@
   },
   "adaptive_weights": {
     "baseball": 0.2421,
-    "basketball": 0.2019,
+    "basketball": 0.2018,
     "tennis": 0.1813,
-    "hockey": 0.2507,
+    "hockey": 0.2508,
     "handball": 0.0164,
-    "nfl": 0.1076
+    "nfl": 0.1075
   },
   "sports_completed": 6,
   "sports_ready": 6,
