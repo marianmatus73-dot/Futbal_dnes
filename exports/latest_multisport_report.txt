@@ -2,22 +2,9 @@
 === TOP TIPS OF THE DAY ===
 
 
-=== PRO TIPPER VALUE BETS ===
-
-#1 NFL | americanfootball_nfl
-Match: Indianapolis Colts vs Cincinnati Bengals
-Pick: Cincinnati Bengals
-Odds: 1.34
-Bookmaker: Matchbook
-Model probability: 78.7%
-Market probability: 74.6%
-Raw edge: 8.5%
-Consensus edge: 4.1%
-Confidence: 84/100
-Risk: medium
-Stake: 0.41u
-Stake amount: 30.00
-Reason: Raw edge 8.5% | Score 84.0 | Consensus: elo, xg, form, market
+=== PRO TIPPER ===
+Dnes nebol nájdený žiadny dostatočne kvalitný value bet.
+NO BET je tiež profi rozhodnutie.
 
 
 === CANDIDATES REJECTED BY PRO FILTER ===
@@ -25,7 +12,7 @@ Reason: Raw edge 8.5% | Score 84.0 | Consensus: elo, xg, form, market
 
 
 === HIGH CONFIDENCE TIPS ===
-Tips with confidence >= 80: 1
+No tips with confidence >= 80.
 
 
 === ORIGINAL MODULE REPORT ===
@@ -34,7 +21,7 @@ MULTISPORT BETTING ENGINE REPORT
 ==========================================
 
 [FOOTBALL] scan
-Football v14 Candidate Optimized: league registry/xG/dynamic ELO/form/Dixon-Coles/football meta/fallback model. Settled: 0. CLV updated: 0. Events scanned: 298. Snapshots saved: 930. Candidate rows: 13305 -> 894. Blocked: 846. Stored candidates: 48. Risk pool: 48.
+Football v14 Candidate Optimized: league registry/xG/dynamic ELO/form/Dixon-Coles/football meta/fallback model. Settled: 0. CLV updated: 0. Events scanned: 303. Snapshots saved: 1239. Candidate rows: 13720 -> 909. Blocked: 856. Stored candidates: 53. Risk pool: 53.
 FOOTBALL ANALYTICS
 Settled: 0 | W-L: 0-0 | Winrate: 0.0% | P/L: 0.00 | Yield: 0.0% | Avg CLV: 0.00%
 No bets found.
@@ -44,13 +31,13 @@ Tennis: No active events. Settled: 0.
 No bets found.
 
 [BASKETBALL] scan
-Basketball v12: meta-model/fallback/CLV/ELO market model. Settled: 0. CLV updated: 0. Events scanned: 34. Snapshots saved: 1278. Blocked: 1278. Stored candidates: 0.
+Basketball v12: meta-model/fallback/CLV/ELO market model. Settled: 0. CLV updated: 0. Events scanned: 31. Snapshots saved: 1099. Blocked: 1098. Stored candidates: 0.
 BASKETBALL ANALYTICS
 Settled: 0 | W-L: 0-0 | Winrate: 0.0% | P/L: 0.00 | Yield: 0.0% | Avg CLV: 0.00%
 No bets found.
 
 [HOCKEY] scan
-Hockey v12: meta-model/fallback/CLV/ELO/Poisson model. Settled: 0. CLV updated: 0. Events scanned: 27. Active leagues: 4. Events by league: {'icehockey_nhl': 11, 'icehockey_sweden_hockey_league': 6, 'icehockey_liiga': 8, 'icehockey_pwhl': 2}. Snapshots saved: 779. Blocked: 778. Stored candidates: 1.
+Hockey v12: meta-model/fallback/CLV/ELO/Poisson model. Settled: 0. CLV updated: 0. Events scanned: 40. Active leagues: 6. Events by league: {'icehockey_nhl': 11, 'icehockey_ahl': 6, 'icehockey_sweden_hockey_league': 6, 'icehockey_sweden_allsvenskan': 7, 'icehockey_liiga': 8, 'icehockey_pwhl': 2}. Snapshots saved: 1196. Blocked: 1191. Stored candidates: 2.
 Totals: observation-only shadow feed (not staked).
 HOCKEY ANALYTICS
 Settled: 0 | W-L: 0-0 | Winrate: 0.0% | P/L: 0.00 | Yield: 0.0% | Avg CLV: 0.00%
@@ -63,40 +50,40 @@ Settled: 0 | W-L: 0-0 | Winrate: 0.0% | P/L: 0.00 | Yield: 0.0% | Avg CLV: 0.00%
 No bets found.
 
 [HANDBALL] shadow
-Handball Engine 2.0 SHADOW: no publishable tips. Events scanned: 4. Snapshots saved: 128. Learning observations saved: 12. New benchmark candidates: 0. Settled observations: 0 (0 won, 0 lost).
+Handball Engine 2.0 SHADOW: no publishable tips. Events scanned: 0. Snapshots saved: 0. Learning observations saved: 0. New benchmark candidates: 0. Settled observations: 60 (20 won, 40 lost).
 No bets found.
 
 [NFL] scan
-NFL v12: meta-model/fallback/CLV/ELO market model. Settled: 0. CLV updated: 0. Events scanned: 32. Snapshots saved: 874. Blocked: 603. Stored candidates: 30.
+NFL v12: meta-model/fallback/CLV/ELO market model. Settled: 0. CLV updated: 0. Events scanned: 32. Snapshots saved: 878. Blocked: 597. Stored candidates: 30.
 NFLverse: refreshed; rows: 7548; apply: 0.
 NFL ANALYTICS
 Settled: 0 | W-L: 0-0 | Winrate: 0.0% | P/L: 0.00 | Yield: 0.0% | Avg CLV: 0.00%
-01. 2026-12-26T21:30:00Z | americanfootball_nfl | Indianapolis Colts vs Cincinnati Bengals | Cincinnati Bengals @ 1.34 | P 82.4% | Edge 8.5% | Stake 2.63 | Matchbook
+No bets found.
 
-Total bets: 1
+Total bets: 0
 
 
 === ENGINE SUMMARY ===
-- football: OK (121.80s)
-- tennis: OK (0.25s)
-- basketball: OK (33.22s)
-- hockey: OK (34.86s)
-- baseball: OK (3.24s)
-- handball: OK (308.13s)
-- nfl: OK (27.83s)
+- football: OK (122.20s)
+- tennis: OK (1.77s)
+- basketball: OK (9.10s)
+- hockey: OK (34.95s)
+- baseball: OK (3.21s)
+- handball: OK (306.50s)
+- nfl: OK (24.65s)
 
 
 === BLOCKED DECISIONS SUMMARY ===
-- football: totals xG evidence insufficient = 64
+- football: totals xG evidence insufficient = 66
 - football: totals edge gate; final=0.5198; reliability=0.000 = 32
-- football: totals edge gate; final=0.4802; reliability=0.000 = 28
+- football: totals edge gate; final=0.4802; reliability=0.000 = 27
 - football: totals edge gate; final=0.5148; reliability=0.000 = 17
 - football: totals edge gate; final=0.5251; reliability=0.000 = 17
 - football: totals edge gate; final=0.5192; reliability=0.000 = 16
 - football: totals edge gate; final=0.5224; reliability=0.000 = 15
 - football: totals edge gate; final=0.4749; reliability=0.000 = 14
 - football: totals edge gate; final=0.4776; reliability=0.000 = 14
-- football: totals edge gate; final=0.4852; reliability=0.000 = 14
+- football: totals edge gate; final=0.4852; reliability=0.000 = 13
 
 === BANKROLL SUMMARY ===
 Bankroll: 1000.00
@@ -112,14 +99,14 @@ Yield: 5.03%
 Profit: 110.22
 Stake sum: 2190.39
 
-Open bets: 40
+Open bets: 38
 Settled bets: 3140
 
 Result distribution:
 - LOST: 1815
-- UNRESOLVED: 1388
+- UNRESOLVED: 1391
 - WON: 1325
-- OPEN: 40
+- OPEN: 38
 - VOID: 12
 
 By sport:
@@ -163,8 +150,8 @@ Top leagues:
 - mma: settled=20 | yield=-20.22% | profit=-1.76 | CLV=n/a (0) | Brier=0.1758 | max DD=3.16
 - nfl: settled=53 | yield=3.97% | profit=2.88 | CLV=n/a (0) | Brier=0.2379 | max DD=4.63
 - tennis: settled=111 | yield=11.55% | profit=3.44 | CLV=n/a (0) | Brier=0.1708 | max DD=3.20
-- handball SHADOW: settled events=79/150 | open events=4 | canonical samples=249 | duplicates excluded=1821 | market Brier=0.1123 | maturity=DEVELOPING | publishing=LOCKED
-  benchmark market_favourite_v1: settled=79 | open=4 | yield=5.23% | Brier=0.153535
+- handball SHADOW: settled events=83/150 | open events=0 | canonical samples=249 | duplicates excluded=1821 | market Brier=0.1083 | maturity=DEVELOPING | publishing=LOCKED
+  benchmark market_favourite_v1: settled=83 | open=0 | yield=6.16% | Brier=0.148869
 
 === TIME-SPLIT CALIBRATION ===
 Segments: 35 | ready=21 | building=14 | calibration accepted=12 | rejected=9
@@ -174,20 +161,20 @@ Calibration is evaluated chronologically and is never accepted when it worsens B
 - baseball: WARNING | settled=1532 | open=0 | overdue=0 | unresolved excluded=752 | unknown=0 | missing score=914 | missing profit=0 | closing=0.0%
 - basketball: WARNING | settled=125 | open=1 | overdue=0 | unresolved excluded=0 | unknown=0 | missing score=25 | missing profit=0 | closing=0.0%
 - football: WARNING | settled=1013 | open=4 | overdue=0 | unresolved excluded=438 | unknown=0 | missing score=0 | missing profit=0 | closing=58.1%
-- hockey: BLOCKED | settled=298 | open=5 | overdue=4 | unresolved excluded=170 | unknown=0 | missing score=0 | missing profit=0 | closing=0.0%
+- hockey: BLOCKED | settled=298 | open=3 | overdue=1 | unresolved excluded=173 | unknown=0 | missing score=0 | missing profit=0 | closing=0.0%
 - mma: WARNING | settled=20 | open=0 | overdue=0 | unresolved excluded=8 | unknown=0 | missing score=19 | missing profit=0 | closing=0.0%
 - nfl: WARNING | settled=53 | open=30 | overdue=0 | unresolved excluded=0 | unknown=0 | missing score=0 | missing profit=0 | closing=0.0%
 - tennis: WARNING | settled=111 | open=0 | overdue=0 | unresolved excluded=20 | unknown=0 | missing score=0 | missing profit=0 | closing=0.0%
 
 === OPERATIONAL HEALTH ===
-Funnel: candidates=52 | accepted=1 | rejected=51
-- football: READY | settled=1013/100 | snapshots24h=930 | mode=LIVE
+Funnel: candidates=58 | accepted=0 | rejected=58
+- football: READY | settled=1013/100 | snapshots24h=1239 | mode=LIVE
 - tennis: IDLE | settled=111/75 | snapshots24h=0 | mode=LIVE
-- basketball: READY | settled=125/75 | snapshots24h=1278 | mode=LIVE
-- hockey: ATTENTION | settled=298/75 | snapshots24h=779 | mode=LIVE
+- basketball: READY | settled=125/75 | snapshots24h=1099 | mode=LIVE
+- hockey: ATTENTION | settled=298/75 | snapshots24h=1196 | mode=LIVE
 - baseball: IDLE | settled=1532/100 | snapshots24h=0 | mode=LIVE
-- handball: READY | settled=79/50 | snapshots24h=128 | mode=SHADOW
-- nfl: READY | settled=53/50 | snapshots24h=874 | mode=LIVE
+- handball: IDLE | settled=83/50 | snapshots24h=0 | mode=SHADOW
+- nfl: READY | settled=53/50 | snapshots24h=878 | mode=LIVE
 
 === MODEL GOVERNANCE ===
 Football markets: 1X2=LIVE, DOUBLE_CHANCE=SHADOW, OVER_UNDER=SHADOW, BTTS=SHADOW
@@ -200,7 +187,7 @@ Training samples: 1065
 Meta AI status: UNLOCKED
 Weight tuning: True
 Top feature: Consensus safety
-Explainability records: 894
+Explainability records: 909
 
 === FOOTBALL LEARNING PROGRESS V15.3 ===
 Settled samples: 1065
@@ -219,7 +206,7 @@ Status: READY
 - tennis: samples=111 | winrate=0.2432 | yield=0.0619 | profit=3.4379 | maturity=DEVELOPING | health=BUILDING | weight=0.181
 - hockey: samples=298 | winrate=0.3591 | yield=0.0056 | profit=0.9632 | maturity=READY | health=GOOD | weight=0.2505
 - handball: samples=0 | winrate=None | yield=None | profit=0.0 | maturity=EMPTY | health=EMPTY | weight=0.0164
-- nfl: samples=60 | winrate=0.5833 | yield=0.0104 | profit=1.2213 | maturity=DEVELOPING | health=BUILDING | weight=0.1073
+- nfl: samples=60 | winrate=0.5833 | yield=0.0103 | profit=1.2213 | maturity=DEVELOPING | health=BUILDING | weight=0.1073
 
 
 === V16.16 LEAGUE PROFILE ===
@@ -239,7 +226,7 @@ Feedback source: sqlite:sport_bets+runtime:module_outputs
 Previous result: WIN
 Previous profit: 0.6900
 Runtime health: 100.0%
-Average module latency: 75622 ms
+Average module latency: 71769 ms
 
 
 === V16 PRODUCTION DASHBOARD ===
