@@ -2,9 +2,23 @@
 === TOP TIPS OF THE DAY ===
 
 
-=== PRO TIPPER ===
-Dnes nebol nájdený žiadny dostatočne kvalitný value bet.
-NO BET je tiež profi rozhodnutie.
+=== PRO TIPPER VALUE BETS ===
+
+#1 FOOTBALL | Bundesliga
+Match: 1. FC Köln vs Borussia Dortmund
+Pick: 1. FC Köln
+Odds: 3.85
+Bookmaker: Unibet (NL)
+Model probability: 29.6%
+Market probability: 26.0%
+Raw edge: 11.8%
+Consensus edge: 3.6%
+Confidence: 75/100
+Risk: medium
+Stake: 0.25u
+Stake amount: 12.25
+Reason: Raw edge 11.8% | Score 75.0 | Consensus: elo, xg, form, market
+Release: EARLY
 
 
 === CANDIDATES REJECTED BY PRO FILTER ===
@@ -21,23 +35,23 @@ MULTISPORT BETTING ENGINE REPORT
 ==========================================
 
 [FOOTBALL] scan
-Football v14 Candidate Optimized: league registry/xG/dynamic ELO/form/Dixon-Coles/football meta/fallback model. Settled: 0. CLV updated: 0. Events scanned: 320. Snapshots saved: 1416. Candidate rows: 14300 -> 960. Blocked: 910. Stored candidates: 50. Risk pool: 50.
+Football v14 Candidate Optimized: league registry/xG/dynamic ELO/form/Dixon-Coles/football meta/fallback model. Settled: 0. CLV updated: 0. Events scanned: 341. Snapshots saved: 1497. Candidate rows: 14731 -> 1014. Blocked: 965. Stored candidates: 52. Risk pool: 52.
 FOOTBALL ANALYTICS
 Settled: 0 | W-L: 0-0 | Winrate: 0.0% | P/L: 0.00 | Yield: 0.0% | Avg CLV: 0.00%
-No bets found.
+01. 2027-01-12T19:30:00Z | Bundesliga | 1. FC Köln vs Borussia Dortmund | 1. FC Köln @ 3.85 | P 29.6% | Edge 11.8% | Stake 0.38 | Unibet (NL) | EARLY
 
 [TENNIS] scan
 Tennis: No active events. Settled: 0.
 No bets found.
 
 [BASKETBALL] scan
-Basketball v12: meta-model/fallback/CLV/ELO market model. Settled: 0. CLV updated: 0. Events scanned: 20. Snapshots saved: 602. Blocked: 603. Stored candidates: 0.
+Basketball v12: meta-model/fallback/CLV/ELO market model. Settled: 0. CLV updated: 0. Events scanned: 19. Snapshots saved: 544. Blocked: 545. Stored candidates: 0.
 BASKETBALL ANALYTICS
 Settled: 0 | W-L: 0-0 | Winrate: 0.0% | P/L: 0.00 | Yield: 0.0% | Avg CLV: 0.00%
 No bets found.
 
 [HOCKEY] scan
-Hockey v12: meta-model/fallback/CLV/ELO/Poisson model. Settled: 0. CLV updated: 0. Events scanned: 49. Active leagues: 6. Events by league: {'icehockey_nhl': 11, 'icehockey_ahl': 13, 'icehockey_sweden_hockey_league': 6, 'icehockey_sweden_allsvenskan': 7, 'icehockey_liiga': 8, 'icehockey_mestis': 4}. Snapshots saved: 1606. Blocked: 1602. Stored candidates: 2.
+Hockey v12: meta-model/fallback/CLV/ELO/Poisson model. Settled: 0. CLV updated: 0. Events scanned: 54. Active leagues: 7. Events by league: {'icehockey_nhl': 11, 'icehockey_ahl': 13, 'icehockey_sweden_hockey_league': 6, 'icehockey_sweden_allsvenskan': 7, 'icehockey_liiga': 8, 'icehockey_mestis': 4, 'icehockey_pwhl': 5}. Snapshots saved: 1661. Blocked: 1654. Stored candidates: 2.
 Totals: observation-only shadow feed (not staked).
 HOCKEY ANALYTICS
 Settled: 0 | W-L: 0-0 | Winrate: 0.0% | P/L: 0.00 | Yield: 0.0% | Avg CLV: 0.00%
@@ -54,35 +68,35 @@ Handball Engine 2.0 SHADOW: no publishable tips. Events scanned: 0. Snapshots sa
 No bets found.
 
 [NFL] scan
-NFL v12: meta-model/fallback/CLV/ELO market model. Settled: 0. CLV updated: 0. Events scanned: 31. Snapshots saved: 867. Blocked: 579. Stored candidates: 29.
+NFL v12: meta-model/fallback/CLV/ELO market model. Settled: 0. CLV updated: 0. Events scanned: 29. Snapshots saved: 858. Blocked: 685. Stored candidates: 24.
 NFLverse: refreshed; rows: 7548; apply: 0.
 NFL ANALYTICS
 Settled: 0 | W-L: 0-0 | Winrate: 0.0% | P/L: 0.00 | Yield: 0.0% | Avg CLV: 0.00%
 No bets found.
 
-Total bets: 0
+Total bets: 1
 
 
 === ENGINE SUMMARY ===
-- football: OK (172.16s)
-- tennis: OK (4.02s)
-- basketball: OK (38.54s)
-- hockey: OK (53.00s)
-- baseball: OK (4.40s)
-- handball: OK (267.89s)
-- nfl: OK (33.77s)
+- football: OK (168.85s)
+- tennis: OK (0.25s)
+- basketball: OK (35.46s)
+- hockey: OK (48.36s)
+- baseball: OK (4.80s)
+- handball: OK (268.64s)
+- nfl: OK (30.11s)
 
 
 === BLOCKED DECISIONS SUMMARY ===
-- football: totals xG evidence insufficient = 66
-- football: totals edge gate; final=0.5198; reliability=0.000 = 32
-- football: totals edge gate; final=0.4802; reliability=0.000 = 26
+- football: totals xG evidence insufficient = 70
+- football: totals edge gate; final=0.5198; reliability=0.000 = 42
+- football: totals edge gate; final=0.4802; reliability=0.000 = 35
 - football: totals edge gate; final=0.5162; reliability=0.000 = 23
-- football: totals edge gate; final=0.4838; reliability=0.000 = 22
+- football: totals edge gate; final=0.4838; reliability=0.000 = 21
 - football: totals edge gate; final=0.5148; reliability=0.000 = 17
 - football: totals edge gate; final=0.5251; reliability=0.000 = 17
-- football: totals edge gate; final=0.4749; reliability=0.000 = 16
 - football: totals edge gate; final=0.5192; reliability=0.000 = 16
+- football: totals edge gate; final=0.4749; reliability=0.000 = 15
 - football: totals edge gate; final=0.5224; reliability=0.000 = 15
 
 === BANKROLL SUMMARY ===
@@ -99,14 +113,14 @@ Yield: 5.02%
 Profit: 109.99
 Stake sum: 2190.62
 
-Open bets: 38
+Open bets: 39
 Settled bets: 3141
 
 Result distribution:
 - LOST: 1816
 - UNRESOLVED: 1392
 - WON: 1325
-- OPEN: 38
+- OPEN: 39
 - VOID: 12
 
 By sport:
@@ -160,21 +174,21 @@ Calibration is evaluated chronologically and is never accepted when it worsens B
 === SETTLEMENT INTEGRITY ===
 - baseball: WARNING | settled=1532 | open=0 | overdue=0 | unresolved excluded=752 | unknown=0 | missing score=914 | missing profit=0 | closing=0.0%
 - basketball: WARNING | settled=125 | open=1 | overdue=0 | unresolved excluded=0 | unknown=0 | missing score=25 | missing profit=0 | closing=0.0%
-- football: WARNING | settled=1013 | open=4 | overdue=0 | unresolved excluded=438 | unknown=0 | missing score=0 | missing profit=0 | closing=58.1%
+- football: WARNING | settled=1013 | open=5 | overdue=0 | unresolved excluded=438 | unknown=0 | missing score=0 | missing profit=0 | closing=58.1%
 - hockey: BLOCKED | settled=298 | open=4 | overdue=1 | unresolved excluded=174 | unknown=0 | missing score=0 | missing profit=0 | closing=0.0%
 - mma: WARNING | settled=20 | open=0 | overdue=0 | unresolved excluded=8 | unknown=0 | missing score=19 | missing profit=0 | closing=0.0%
 - nfl: WARNING | settled=54 | open=29 | overdue=0 | unresolved excluded=0 | unknown=0 | missing score=0 | missing profit=0 | closing=0.0%
 - tennis: WARNING | settled=111 | open=0 | overdue=0 | unresolved excluded=20 | unknown=0 | missing score=0 | missing profit=0 | closing=0.0%
 
 === OPERATIONAL HEALTH ===
-Funnel: candidates=55 | accepted=0 | rejected=55
-- football: READY | settled=1013/100 | snapshots24h=1416 | mode=LIVE
+Funnel: candidates=57 | accepted=1 | rejected=56
+- football: READY | settled=1013/100 | snapshots24h=1497 | mode=LIVE
 - tennis: IDLE | settled=111/75 | snapshots24h=0 | mode=LIVE
-- basketball: READY | settled=125/75 | snapshots24h=602 | mode=LIVE
-- hockey: ATTENTION | settled=298/75 | snapshots24h=1606 | mode=LIVE
+- basketball: READY | settled=125/75 | snapshots24h=544 | mode=LIVE
+- hockey: ATTENTION | settled=298/75 | snapshots24h=1661 | mode=LIVE
 - baseball: IDLE | settled=1532/100 | snapshots24h=0 | mode=LIVE
 - handball: IDLE | settled=83/50 | snapshots24h=0 | mode=SHADOW
-- nfl: READY | settled=54/50 | snapshots24h=867 | mode=LIVE
+- nfl: READY | settled=54/50 | snapshots24h=858 | mode=LIVE
 
 === MODEL GOVERNANCE ===
 Football markets: 1X2=LIVE, DOUBLE_CHANCE=SHADOW, OVER_UNDER=SHADOW, BTTS=SHADOW
@@ -187,7 +201,7 @@ Training samples: 1065
 Meta AI status: UNLOCKED
 Weight tuning: True
 Top feature: Consensus safety
-Explainability records: 960
+Explainability records: 1014
 
 === FOOTBALL LEARNING PROGRESS V15.3 ===
 Settled samples: 1065
@@ -226,7 +240,7 @@ Feedback source: sqlite:sport_bets+runtime:module_outputs
 Previous result: WIN
 Previous profit: 0.3300
 Runtime health: 100.0%
-Average module latency: 81969 ms
+Average module latency: 79495 ms
 
 
 === V16 PRODUCTION DASHBOARD ===
