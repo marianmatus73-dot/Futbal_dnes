@@ -1,13 +1,13 @@
 {
-  "total_bets": 3145,
-  "wins": 1326,
-  "losses": 1819,
-  "winrate": 42.16,
-  "yield": 4.99,
-  "profit": 109.49,
-  "stake_sum": 2193.06,
-  "open_bets": 36,
-  "settled_bets": 3145,
+  "total_bets": 3148,
+  "wins": 1327,
+  "losses": 1821,
+  "winrate": 42.15,
+  "yield": 5.01,
+  "profit": 109.95,
+  "stake_sum": 2194.24,
+  "open_bets": 35,
+  "settled_bets": 3148,
   "by_sport": {
     "baseball": {
       "total": 1532,
@@ -28,13 +28,13 @@
       "yield": 6.8
     },
     "football": {
-      "total": 1001,
-      "wins": 274,
-      "losses": 727,
-      "winrate": 27.37,
-      "profit": 4.14,
-      "stake_sum": 247.27,
-      "yield": 1.67
+      "total": 1004,
+      "wins": 275,
+      "losses": 729,
+      "winrate": 27.39,
+      "profit": 4.6,
+      "stake_sum": 248.45,
+      "yield": 1.85
     },
     "tennis": {
       "total": 111,
@@ -236,6 +236,15 @@
       "stake_sum": 8.17,
       "yield": -3.81
     },
+    "Pinnacle": {
+      "total": 137,
+      "wins": 48,
+      "losses": 89,
+      "winrate": 35.04,
+      "profit": -0.33,
+      "stake_sum": 85.26,
+      "yield": -0.38
+    },
     "Marathon Bet": {
       "total": 78,
       "wins": 26,
@@ -245,24 +254,6 @@
       "stake_sum": 29.97,
       "yield": -2.1
     },
-    "Pinnacle": {
-      "total": 136,
-      "wins": 47,
-      "losses": 89,
-      "winrate": 34.56,
-      "profit": -1.54,
-      "stake_sum": 84.83,
-      "yield": -1.81
-    },
-    "Tipico": {
-      "total": 91,
-      "wins": 23,
-      "losses": 68,
-      "winrate": 25.27,
-      "profit": -2.56,
-      "stake_sum": 23.2,
-      "yield": -11.03
-    },
     "Unibet (FR)": {
       "total": 104,
       "wins": 50,
@@ -271,6 +262,15 @@
       "profit": -2.75,
       "stake_sum": 92.47,
       "yield": -2.98
+    },
+    "Tipico": {
+      "total": 93,
+      "wins": 23,
+      "losses": 70,
+      "winrate": 24.73,
+      "profit": -3.31,
+      "stake_sum": 23.95,
+      "yield": -13.82
     },
     "Unibet (NL)": {
       "total": 47,
@@ -562,6 +562,15 @@
       "stake_sum": 7.67,
       "yield": 9.28
     },
+    "League Two": {
+      "total": 40,
+      "wins": 13,
+      "losses": 27,
+      "winrate": 32.5,
+      "profit": 0.31,
+      "stake_sum": 11.3,
+      "yield": 2.71
+    },
     "icehockey_sweden_allsvenskan": {
       "total": 15,
       "wins": 5,
@@ -679,15 +688,6 @@
       "stake_sum": 4.37,
       "yield": -20.72
     },
-    "League Two": {
-      "total": 39,
-      "wins": 12,
-      "losses": 27,
-      "winrate": 30.77,
-      "profit": -0.91,
-      "stake_sum": 10.87,
-      "yield": -8.34
-    },
     "Ligue 2": {
       "total": 21,
       "wins": 5,
@@ -705,15 +705,6 @@
       "profit": -1.58,
       "stake_sum": 6.53,
       "yield": -24.18
-    },
-    "League One": {
-      "total": 34,
-      "wins": 7,
-      "losses": 27,
-      "winrate": 20.59,
-      "profit": -1.62,
-      "stake_sum": 9.83,
-      "yield": -16.46
     },
     "mma_mixed_martial_arts": {
       "total": 20,
@@ -742,6 +733,15 @@
       "stake_sum": 20.62,
       "yield": -9.12
     },
+    "League One": {
+      "total": 35,
+      "wins": 7,
+      "losses": 28,
+      "winrate": 20.0,
+      "profit": -2.01,
+      "stake_sum": 10.22,
+      "yield": -19.65
+    },
     "tennis_atp_china_open": {
       "total": 9,
       "wins": 1,
@@ -761,13 +761,13 @@
       "yield": -45.37
     },
     "Premier League": {
-      "total": 25,
+      "total": 26,
       "wins": 4,
-      "losses": 21,
-      "winrate": 16.0,
-      "profit": -2.57,
-      "stake_sum": 5.83,
-      "yield": -44.03
+      "losses": 22,
+      "winrate": 15.38,
+      "profit": -2.93,
+      "stake_sum": 6.19,
+      "yield": -47.29
     },
     "Ligue 1": {
       "total": 23,
@@ -815,5 +815,5 @@
       "yield": -66.75
     }
   },
-  "last_update": "2026-12-26T12:06:04.103122+00:00"
+  "last_update": "2026-12-26T19:53:19.558535+00:00"
 }

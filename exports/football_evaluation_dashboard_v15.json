@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-26T12:05:59+00:00",
+  "generated_at": "2026-12-26T19:53:15+00:00",
   "version": "v15",
-  "total_rows": 1065,
-  "training_ready_rows": 1065,
-  "wins": 288,
-  "losses": 777,
-  "hit_rate": 0.2704225352112676,
-  "brier_score": 0.19511254450814233,
-  "log_loss": 0.5792192074239022,
-  "average_clv_probability": 0.007806026344992877,
-  "average_consensus_safety": 0.8416000000000009,
+  "total_rows": 1068,
+  "training_ready_rows": 1068,
+  "wins": 289,
+  "losses": 779,
+  "hit_rate": 0.2705992509363296,
+  "brier_score": 0.19519476983840905,
+  "log_loss": 0.5793943009967545,
+  "average_clv_probability": 0.007778197816010818,
+  "average_consensus_safety": 0.8417275280898885,
   "by_league": [
     {
       "league": "MLS",
@@ -63,13 +63,13 @@
     },
     {
       "league": "League Two",
-      "samples": 42,
-      "wins": 13,
+      "samples": 43,
+      "wins": 14,
       "losses": 29,
-      "hit_rate": 0.30952380952380953,
-      "brier_score": 0.22501688684628637,
-      "log_loss": 0.6432011752405564,
-      "average_clv_probability": 0.012485539845212557
+      "hit_rate": 0.32558139534883723,
+      "brier_score": 0.23111568276684769,
+      "log_loss": 0.6560912228286706,
+      "average_clv_probability": 0.012577964403647382
     },
     {
       "league": "Allsvenskan",
@@ -103,13 +103,13 @@
     },
     {
       "league": "League One",
-      "samples": 37,
+      "samples": 38,
       "wins": 7,
-      "losses": 30,
-      "hit_rate": 0.1891891891891892,
-      "brier_score": 0.15621006223844727,
-      "log_loss": 0.49543652846824515,
-      "average_clv_probability": 0.011971903959345345
+      "losses": 31,
+      "hit_rate": 0.18421052631578946,
+      "brier_score": 0.15465453371883253,
+      "log_loss": 0.4922249841598178,
+      "average_clv_probability": 0.012281956299980626
     },
     {
       "league": "Turkish Super Lig",
@@ -143,13 +143,13 @@
     },
     {
       "league": "Premier League",
-      "samples": 29,
+      "samples": 30,
       "wins": 5,
-      "losses": 24,
-      "hit_rate": 0.1724137931034483,
-      "brier_score": 0.1662312496159627,
-      "log_loss": 0.5193415373097466,
-      "average_clv_probability": 0.03940096674119603
+      "losses": 25,
+      "hit_rate": 0.16666666666666666,
+      "brier_score": 0.16364984783962339,
+      "log_loss": 0.513823035792774,
+      "average_clv_probability": 0.036666654355509226
     },
     {
       "league": "J-League",
@@ -375,13 +375,13 @@
     },
     {
       "bookmaker": "Pinnacle",
-      "samples": 96,
-      "wins": 27,
-      "losses": 69,
-      "hit_rate": 0.28125,
-      "brier_score": 0.17372682308538503,
-      "log_loss": 0.5336397816822834,
-      "average_clv_probability": -0.03450444258345379
+      "samples": 98,
+      "wins": 28,
+      "losses": 70,
+      "hit_rate": 0.2857142857142857,
+      "brier_score": 0.17614428679714772,
+      "log_loss": 0.5387784704875171,
+      "average_clv_probability": -0.032639880611330156
     },
     {
       "bookmaker": "Tipico",
@@ -504,6 +504,16 @@
       "average_clv_probability": 0.018772053142410327
     },
     {
+      "bookmaker": "MyBookie.ag",
+      "samples": 5,
+      "wins": 1,
+      "losses": 4,
+      "hit_rate": 0.2,
+      "brier_score": 0.1674141379152519,
+      "log_loss": 0.5199737224540711,
+      "average_clv_probability": -0.0012513128485682646
+    },
+    {
       "bookmaker": "PMU (FR)",
       "samples": 5,
       "wins": 2,
@@ -512,16 +522,6 @@
       "brier_score": 0.27888567438622824,
       "log_loss": 0.7556955379318453,
       "average_clv_probability": 0.037405163191356325
-    },
-    {
-      "bookmaker": "MyBookie.ag",
-      "samples": 4,
-      "wins": 1,
-      "losses": 3,
-      "hit_rate": 0.25,
-      "brier_score": 0.18707037331261908,
-      "log_loss": 0.5615205301174467,
-      "average_clv_probability": 0.006358647760954905
     },
     {
       "bookmaker": "Suprabets",
@@ -597,12 +597,12 @@
   "by_confidence": [
     {
       "bucket": "missing",
-      "samples": 1065,
-      "wins": 288,
-      "losses": 777,
-      "hit_rate": 0.2704225352112676,
-      "brier_score": 0.19511254450814233,
-      "log_loss": 0.5792192074239022
+      "samples": 1068,
+      "wins": 289,
+      "losses": 779,
+      "hit_rate": 0.2705992509363296,
+      "brier_score": 0.19519476983840905,
+      "log_loss": 0.5793943009967545
     }
   ],
   "by_consensus_safety": [
@@ -617,21 +617,21 @@
     },
     {
       "bucket": "0.70-0.84",
-      "samples": 240,
+      "samples": 241,
       "wins": 49,
-      "losses": 191,
-      "hit_rate": 0.20416666666666666,
-      "brier_score": 0.17010959344532234,
-      "log_loss": 0.5263762153622572
+      "losses": 192,
+      "hit_rate": 0.2033195020746888,
+      "brier_score": 0.16977216441163132,
+      "log_loss": 0.525660075430466
     },
     {
       "bucket": "0.85-0.94",
-      "samples": 590,
-      "wins": 164,
-      "losses": 426,
-      "hit_rate": 0.27796610169491526,
-      "brier_score": 0.20167038951288,
-      "log_loss": 0.5931270015607839
+      "samples": 592,
+      "wins": 165,
+      "losses": 427,
+      "hit_rate": 0.27871621621621623,
+      "brier_score": 0.2019761738218289,
+      "log_loss": 0.5937766925458446
     },
     {
       "bucket": "0.95+",
@@ -700,12 +700,12 @@
     },
     {
       "bucket": "<0.40",
-      "samples": 1038,
-      "wins": 271,
-      "losses": 767,
-      "hit_rate": 0.2610789980732177,
-      "brier_score": 0.1951050310890744,
-      "log_loss": 0.5793177592656622
+      "samples": 1041,
+      "wins": 272,
+      "losses": 769,
+      "hit_rate": 0.2612872238232469,
+      "brier_score": 0.19518941071729926,
+      "log_loss": 0.5794971101593038
     }
   ],
   "metrics_reliable": true

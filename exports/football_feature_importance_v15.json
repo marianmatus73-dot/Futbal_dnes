@@ -1,6 +1,6 @@
 {
   "version": "v15",
-  "training_samples": 1065,
+  "training_samples": 1068,
   "features_used": [
     "consensus_safety",
     "raw_edge",
@@ -16,56 +16,56 @@
     {
       "feature": "Consensus safety",
       "column": "consensus_safety",
-      "samples": 1065,
-      "wins": 288,
-      "losses": 777,
-      "winrate": 0.2704,
-      "average_value": 0.8416
+      "samples": 1068,
+      "wins": 289,
+      "losses": 779,
+      "winrate": 0.2706,
+      "average_value": 0.8417
     },
     {
       "feature": "Raw edge",
       "column": "raw_edge",
-      "samples": 1065,
-      "wins": 288,
-      "losses": 777,
-      "winrate": 0.2704,
-      "average_value": 0.1182
+      "samples": 1068,
+      "wins": 289,
+      "losses": 779,
+      "winrate": 0.2706,
+      "average_value": 0.1183
     },
     {
       "feature": "ELO separation",
       "column": "elo_difference",
-      "samples": 1065,
-      "wins": 288,
-      "losses": 777,
-      "winrate": 0.2704,
-      "average_value": -13.1858
+      "samples": 1068,
+      "wins": 289,
+      "losses": 779,
+      "winrate": 0.2706,
+      "average_value": -13.5418
     },
     {
       "feature": "Form separation",
       "column": "form_difference",
-      "samples": 1065,
-      "wins": 288,
-      "losses": 777,
-      "winrate": 0.2704,
-      "average_value": -0.0322
+      "samples": 1068,
+      "wins": 289,
+      "losses": 779,
+      "winrate": 0.2706,
+      "average_value": -0.0336
     },
     {
       "feature": "Competition importance",
       "column": "competition_importance",
-      "samples": 1065,
-      "wins": 288,
-      "losses": 777,
-      "winrate": 0.2704,
-      "average_value": 0.6971
+      "samples": 1068,
+      "wins": 289,
+      "losses": 779,
+      "winrate": 0.2706,
+      "average_value": 0.6972
     },
     {
       "feature": "Context reliability",
       "column": "context_reliability",
-      "samples": 1065,
-      "wins": 288,
-      "losses": 777,
-      "winrate": 0.2704,
-      "average_value": 0.5226
+      "samples": 1068,
+      "wins": 289,
+      "losses": 779,
+      "winrate": 0.2706,
+      "average_value": 0.5227
     }
   ],
   "warning": null,
