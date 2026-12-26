@@ -54,32 +54,32 @@
     "status": "READY"
   },
   "basketball": {
-    "samples": 125,
-    "train_samples": 87,
+    "samples": 126,
+    "train_samples": 88,
     "test_samples": 38,
     "split": "chronological_70_30",
-    "raw_brier": 0.209111,
-    "calibrated_brier": 0.208827,
+    "raw_brier": 0.201926,
+    "calibrated_brier": 0.200427,
     "calibration_decision": "ACCEPT",
     "status": "READY"
   },
   "basketball/market=h2h": {
-    "samples": 125,
-    "train_samples": 87,
+    "samples": 126,
+    "train_samples": 88,
     "test_samples": 38,
     "split": "chronological_70_30",
-    "raw_brier": 0.209111,
-    "calibrated_brier": 0.208827,
+    "raw_brier": 0.201926,
+    "calibrated_brier": 0.200427,
     "calibration_decision": "ACCEPT",
     "status": "READY"
   },
   "basketball/tier=EXPERIMENTAL_2.51_PLUS": {
-    "samples": 61,
-    "train_samples": 42,
+    "samples": 62,
+    "train_samples": 43,
     "test_samples": 19,
     "split": "chronological_70_30",
-    "raw_brier": 0.229439,
-    "calibrated_brier": 0.239243,
+    "raw_brier": 0.229285,
+    "calibrated_brier": 0.235544,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
@@ -192,22 +192,22 @@
     "status": "BUILDING"
   },
   "nfl": {
-    "samples": 54,
-    "train_samples": 37,
-    "test_samples": 17,
+    "samples": 57,
+    "train_samples": 39,
+    "test_samples": 18,
     "split": "chronological_70_30",
-    "raw_brier": 0.264846,
-    "calibrated_brier": 0.247148,
+    "raw_brier": 0.271693,
+    "calibrated_brier": 0.251287,
     "calibration_decision": "ACCEPT",
     "status": "READY"
   },
   "nfl/market=h2h": {
-    "samples": 54,
-    "train_samples": 37,
-    "test_samples": 17,
+    "samples": 57,
+    "train_samples": 39,
+    "test_samples": 18,
     "split": "chronological_70_30",
-    "raw_brier": 0.264846,
-    "calibrated_brier": 0.247148,
+    "raw_brier": 0.271693,
+    "calibrated_brier": 0.251287,
     "calibration_decision": "ACCEPT",
     "status": "READY"
   },
@@ -216,15 +216,15 @@
     "status": "BUILDING"
   },
   "nfl/tier=EXPERIMENTAL_2.51_PLUS": {
-    "samples": 15,
-    "status": "BUILDING"
-  },
-  "nfl/tier=SAFE_1.20_1.60": {
     "samples": 16,
     "status": "BUILDING"
   },
+  "nfl/tier=SAFE_1.20_1.60": {
+    "samples": 17,
+    "status": "BUILDING"
+  },
   "nfl/tier=VALUE_1.61_2.50": {
-    "samples": 18,
+    "samples": 19,
     "status": "BUILDING"
   },
   "tennis": {
