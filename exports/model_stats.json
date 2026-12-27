@@ -1,13 +1,13 @@
 {
-  "total_bets": 3148,
-  "wins": 1327,
-  "losses": 1821,
-  "winrate": 42.15,
-  "yield": 5.01,
-  "profit": 109.95,
-  "stake_sum": 2194.24,
-  "open_bets": 35,
-  "settled_bets": 3148,
+  "total_bets": 3152,
+  "wins": 1330,
+  "losses": 1822,
+  "winrate": 42.2,
+  "yield": 5.07,
+  "profit": 111.44,
+  "stake_sum": 2198.16,
+  "open_bets": 31,
+  "settled_bets": 3152,
   "by_sport": {
     "baseball": {
       "total": 1532,
@@ -36,6 +36,15 @@
       "stake_sum": 248.45,
       "yield": 1.85
     },
+    "nfl": {
+      "total": 59,
+      "wins": 34,
+      "losses": 25,
+      "winrate": 57.63,
+      "profit": 3.64,
+      "stake_sum": 77.85,
+      "yield": 4.68
+    },
     "tennis": {
       "total": 111,
       "wins": 27,
@@ -45,23 +54,14 @@
       "stake_sum": 29.76,
       "yield": 11.55
     },
-    "nfl": {
-      "total": 57,
-      "wins": 32,
-      "losses": 25,
-      "winrate": 56.14,
-      "profit": 2.48,
-      "stake_sum": 74.88,
-      "yield": 3.31
-    },
     "hockey": {
-      "total": 298,
-      "wins": 107,
-      "losses": 191,
-      "winrate": 35.91,
-      "profit": 0.96,
-      "stake_sum": 109.37,
-      "yield": 0.88
+      "total": 300,
+      "wins": 108,
+      "losses": 192,
+      "winrate": 36.0,
+      "profit": 1.29,
+      "stake_sum": 110.32,
+      "yield": 1.17
     },
     "mma": {
       "total": 20,
@@ -102,22 +102,22 @@
       "yield": 45.88
     },
     "Betclic (FR)": {
-      "total": 46,
-      "wins": 27,
+      "total": 47,
+      "wins": 28,
       "losses": 19,
-      "winrate": 58.7,
-      "profit": 9.64,
-      "stake_sum": 34.32,
-      "yield": 28.08
+      "winrate": 59.57,
+      "profit": 10.24,
+      "stake_sum": 37.05,
+      "yield": 27.63
     },
     "LeoVegas (SE)": {
-      "total": 111,
+      "total": 112,
       "wins": 42,
-      "losses": 69,
-      "winrate": 37.84,
-      "profit": 7.93,
-      "stake_sum": 41.82,
-      "yield": 18.95
+      "losses": 70,
+      "winrate": 37.5,
+      "profit": 7.61,
+      "stake_sum": 42.14,
+      "yield": 18.05
     },
     "Coolbet": {
       "total": 105,
@@ -164,23 +164,23 @@
       "stake_sum": 7.41,
       "yield": 44.83
     },
-    "GTbets": {
-      "total": 161,
-      "wins": 72,
-      "losses": 89,
-      "winrate": 44.72,
-      "profit": 2.34,
-      "stake_sum": 148.4,
-      "yield": 1.58
-    },
     "1xBet": {
-      "total": 490,
-      "wins": 189,
+      "total": 491,
+      "wins": 190,
       "losses": 301,
-      "winrate": 38.57,
-      "profit": 2.28,
-      "stake_sum": 287.64,
-      "yield": 0.79
+      "winrate": 38.7,
+      "profit": 2.92,
+      "stake_sum": 288.27,
+      "yield": 1.01
+    },
+    "GTbets": {
+      "total": 162,
+      "wins": 73,
+      "losses": 89,
+      "winrate": 45.06,
+      "profit": 2.91,
+      "stake_sum": 148.64,
+      "yield": 1.96
     },
     "Winamax (FR)": {
       "total": 16,
@@ -320,13 +320,13 @@
       "yield": 5.77
     },
     "icehockey_nhl": {
-      "total": 260,
-      "wins": 100,
-      "losses": 160,
-      "winrate": 38.46,
-      "profit": 6.14,
-      "stake_sum": 96.17,
-      "yield": 6.38
+      "total": 262,
+      "wins": 101,
+      "losses": 161,
+      "winrate": 38.55,
+      "profit": 6.46,
+      "stake_sum": 97.12,
+      "yield": 6.65
     },
     "Allsvenskan": {
       "total": 41,
@@ -355,6 +355,15 @@
       "stake_sum": 24.25,
       "yield": 15.41
     },
+    "americanfootball_nfl": {
+      "total": 59,
+      "wins": 34,
+      "losses": 25,
+      "winrate": 57.63,
+      "profit": 3.64,
+      "stake_sum": 77.85,
+      "yield": 4.68
+    },
     "tennis_atp_shanghai_masters": {
       "total": 20,
       "wins": 6,
@@ -381,15 +390,6 @@
       "profit": 2.53,
       "stake_sum": 10.8,
       "yield": 23.41
-    },
-    "americanfootball_nfl": {
-      "total": 57,
-      "wins": 32,
-      "losses": 25,
-      "winrate": 56.14,
-      "profit": 2.48,
-      "stake_sum": 74.88,
-      "yield": 3.31
     },
     "basketball_euroleague": {
       "total": 53,
@@ -815,5 +815,5 @@
       "yield": -66.75
     }
   },
-  "last_update": "2026-12-26T19:53:19.558535+00:00"
+  "last_update": "2026-12-27T12:20:33.496129+00:00"
 }
