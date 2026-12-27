@@ -1,14 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T12:20:33.687863+00:00",
+  "generated_at": "2026-12-27T20:20:45.382356+00:00",
   "funnel": {
-    "candidates": 61,
-    "accepted": 0,
-    "rejected": 61,
+    "candidates": 54,
+    "accepted": 1,
+    "rejected": 53,
     "rejection_reasons": {
-      "football: high odds evidence below minimum": 21,
-      "football: conservative edge below sport minimum": 37,
-      "nfl: conservative edge below sport minimum": 3
+      "football: high odds evidence below minimum": 19,
+      "football: conservative edge below sport minimum": 31,
+      "hockey: confidence below sport minimum": 1,
+      "nfl: odds outside sport limits": 2
     }
   },
   "football_without_paid_xg": {
@@ -24,8 +25,8 @@
       "status": "READY",
       "message": "Dáta prichádzajú a model má dostatočnú vzorku",
       "publishing_mode": "LIVE",
-      "snapshots_24h": 1344,
-      "latest_snapshot_at": "2026-12-27T12:15:25.621471+00:00",
+      "snapshots_24h": 1293,
+      "latest_snapshot_at": "2026-12-27T20:16:16.006327+00:00",
       "open_bets": 2,
       "settled_bets": 1016,
       "minimum_settled": 100,
@@ -33,7 +34,7 @@
       "overdue_open": 0,
       "unresolved_excluded": 438,
       "settlement_recovery_required": false,
-      "snapshot_age_minutes": 5,
+      "snapshot_age_minutes": 4,
       "freshness": "FRESH",
       "yield_pct": 1.85,
       "top_bookmakers": [
@@ -212,8 +213,8 @@
       "status": "READY",
       "message": "Dáta prichádzajú a model má dostatočnú vzorku",
       "publishing_mode": "LIVE",
-      "snapshots_24h": 1019,
-      "latest_snapshot_at": "2026-12-27T12:14:21.684041+00:00",
+      "snapshots_24h": 1076,
+      "latest_snapshot_at": "2026-12-27T20:15:26.061569+00:00",
       "open_bets": 0,
       "settled_bets": 126,
       "minimum_settled": 75,
@@ -221,7 +222,7 @@
       "overdue_open": 0,
       "unresolved_excluded": 0,
       "settlement_recovery_required": false,
-      "snapshot_age_minutes": 6,
+      "snapshot_age_minutes": 5,
       "freshness": "FRESH",
       "yield_pct": 6.8,
       "top_bookmakers": [
@@ -306,16 +307,16 @@
       "status": "ATTENTION",
       "message": "5 zápasov čaká na výsledok dlhšie než 12 hodín",
       "publishing_mode": "LIVE",
-      "snapshots_24h": 1513,
-      "latest_snapshot_at": "2026-12-27T12:14:57.987503+00:00",
-      "open_bets": 5,
+      "snapshots_24h": 1677,
+      "latest_snapshot_at": "2026-12-27T20:15:47.730661+00:00",
+      "open_bets": 6,
       "settled_bets": 300,
       "minimum_settled": 75,
       "missing_event_id": 0,
       "overdue_open": 5,
       "unresolved_excluded": 174,
       "settlement_recovery_required": true,
-      "snapshot_age_minutes": 5,
+      "snapshot_age_minutes": 4,
       "freshness": "FRESH",
       "yield_pct": 1.17,
       "top_bookmakers": [
@@ -522,8 +523,8 @@
       "status": "READY",
       "message": "Dáta prichádzajú a model má dostatočnú vzorku",
       "publishing_mode": "LIVE",
-      "snapshots_24h": 782,
-      "latest_snapshot_at": "2026-12-27T12:14:45.729187+00:00",
+      "snapshots_24h": 293,
+      "latest_snapshot_at": "2026-12-27T20:15:33.895149+00:00",
       "open_bets": 24,
       "settled_bets": 59,
       "minimum_settled": 50,
@@ -615,7 +616,7 @@
   "bankroll_safety": {
     "drawdown_paused": false,
     "daily_loss_paused": false,
-    "daily_exposure": 0.0,
+    "daily_exposure": 2.56,
     "max_daily_loss_pct": 3.0,
     "max_league_exposure_pct": 3.0,
     "correlated_event_limit": 1
