@@ -1,13 +1,13 @@
 {
-  "total_bets": 3152,
-  "wins": 1330,
-  "losses": 1822,
+  "total_bets": 3161,
+  "wins": 1334,
+  "losses": 1827,
   "winrate": 42.2,
-  "yield": 5.07,
-  "profit": 111.44,
-  "stake_sum": 2198.16,
-  "open_bets": 32,
-  "settled_bets": 3152,
+  "yield": 5.03,
+  "profit": 110.92,
+  "stake_sum": 2205.24,
+  "open_bets": 22,
+  "settled_bets": 3161,
   "by_sport": {
     "baseball": {
       "total": 1532,
@@ -36,15 +36,6 @@
       "stake_sum": 248.45,
       "yield": 1.85
     },
-    "nfl": {
-      "total": 59,
-      "wins": 34,
-      "losses": 25,
-      "winrate": 57.63,
-      "profit": 3.64,
-      "stake_sum": 77.85,
-      "yield": 4.68
-    },
     "tennis": {
       "total": 111,
       "wins": 27,
@@ -53,6 +44,15 @@
       "profit": 3.44,
       "stake_sum": 29.76,
       "yield": 11.55
+    },
+    "nfl": {
+      "total": 68,
+      "wins": 38,
+      "losses": 30,
+      "winrate": 55.88,
+      "profit": 3.12,
+      "stake_sum": 84.93,
+      "yield": 3.68
     },
     "hockey": {
       "total": 300,
@@ -75,13 +75,13 @@
   },
   "by_bookmaker": {
     "888sport": {
-      "total": 354,
+      "total": 356,
       "wins": 211,
-      "losses": 143,
-      "winrate": 59.6,
-      "profit": 56.95,
-      "stake_sum": 380.16,
-      "yield": 14.98
+      "losses": 145,
+      "winrate": 59.27,
+      "profit": 56.24,
+      "stake_sum": 380.87,
+      "yield": 14.77
     },
     "BetOnline.ag": {
       "total": 438,
@@ -119,6 +119,15 @@
       "stake_sum": 42.14,
       "yield": 18.05
     },
+    "Matchbook": {
+      "total": 207,
+      "wins": 84,
+      "losses": 123,
+      "winrate": 40.58,
+      "profit": 5.4,
+      "stake_sum": 127.09,
+      "yield": 4.25
+    },
     "Coolbet": {
       "total": 105,
       "wins": 32,
@@ -127,15 +136,6 @@
       "profit": 4.96,
       "stake_sum": 42.72,
       "yield": 11.61
-    },
-    "Matchbook": {
-      "total": 206,
-      "wins": 83,
-      "losses": 123,
-      "winrate": 40.29,
-      "profit": 4.64,
-      "stake_sum": 125.58,
-      "yield": 3.7
     },
     "Unibet (SE)": {
       "total": 127,
@@ -146,6 +146,15 @@
       "stake_sum": 45.1,
       "yield": 8.83
     },
+    "BetAnything": {
+      "total": 12,
+      "wins": 7,
+      "losses": 5,
+      "winrate": 58.33,
+      "profit": 3.92,
+      "stake_sum": 8.27,
+      "yield": 47.34
+    },
     "William Hill": {
       "total": 23,
       "wins": 11,
@@ -154,15 +163,6 @@
       "profit": 3.51,
       "stake_sum": 17.72,
       "yield": 19.82
-    },
-    "BetAnything": {
-      "total": 11,
-      "wins": 6,
-      "losses": 5,
-      "winrate": 54.55,
-      "profit": 3.32,
-      "stake_sum": 7.41,
-      "yield": 44.83
     },
     "1xBet": {
       "total": 491,
@@ -174,13 +174,13 @@
       "yield": 1.01
     },
     "GTbets": {
-      "total": 162,
-      "wins": 73,
-      "losses": 89,
-      "winrate": 45.06,
-      "profit": 2.91,
-      "stake_sum": 148.64,
-      "yield": 1.96
+      "total": 165,
+      "wins": 74,
+      "losses": 91,
+      "winrate": 44.85,
+      "profit": 1.77,
+      "stake_sum": 151.13,
+      "yield": 1.17
     },
     "Winamax (FR)": {
       "total": 16,
@@ -246,13 +246,13 @@
       "yield": -0.38
     },
     "Marathon Bet": {
-      "total": 78,
+      "total": 79,
       "wins": 26,
-      "losses": 52,
-      "winrate": 33.33,
-      "profit": -0.63,
-      "stake_sum": 29.97,
-      "yield": -2.1
+      "losses": 53,
+      "winrate": 32.91,
+      "profit": -1.22,
+      "stake_sum": 30.56,
+      "yield": -3.99
     },
     "Unibet (FR)": {
       "total": 104,
@@ -273,13 +273,13 @@
       "yield": -13.82
     },
     "Unibet (NL)": {
-      "total": 47,
-      "wins": 10,
+      "total": 48,
+      "wins": 11,
       "losses": 37,
-      "winrate": 21.28,
-      "profit": -4.61,
-      "stake_sum": 18.0,
-      "yield": -25.63
+      "winrate": 22.92,
+      "profit": -4.04,
+      "stake_sum": 18.92,
+      "yield": -21.37
     },
     "Nordic Bet": {
       "total": 31,
@@ -356,13 +356,13 @@
       "yield": 15.41
     },
     "americanfootball_nfl": {
-      "total": 59,
-      "wins": 34,
-      "losses": 25,
-      "winrate": 57.63,
-      "profit": 3.64,
-      "stake_sum": 77.85,
-      "yield": 4.68
+      "total": 68,
+      "wins": 38,
+      "losses": 30,
+      "winrate": 55.88,
+      "profit": 3.12,
+      "stake_sum": 84.93,
+      "yield": 3.68
     },
     "tennis_atp_shanghai_masters": {
       "total": 20,
@@ -815,5 +815,5 @@
       "yield": -66.75
     }
   },
-  "last_update": "2026-12-27T20:20:45.246248+00:00"
+  "last_update": "2026-12-28T15:02:57.990361+00:00"
 }

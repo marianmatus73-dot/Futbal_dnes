@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T20:20:45.435564+00:00",
+  "generated_at": "2026-12-28T15:02:58.201894+00:00",
   "principle": "Odporúčania sa nikdy neaplikujú automaticky.",
   "sport_modes": [
     {
@@ -71,15 +71,15 @@
       "sport": "nfl",
       "mode": "SHADOW",
       "metrics": {
-        "settled": 59,
-        "stake": 77.85,
-        "profit": 3.6417,
-        "yield_pct": 4.678,
+        "settled": 68,
+        "stake": 84.93,
+        "profit": 3.1225,
+        "yield_pct": 3.677,
         "average_clv_pct": null,
         "clv_samples": 0,
-        "brier_score": 0.230084,
-        "calibration_error": 0.090996,
-        "probability_samples": 59,
+        "brier_score": 0.225793,
+        "calibration_error": 0.063253,
+        "probability_samples": 68,
         "max_drawdown": 4.6324
       }
     },
@@ -733,10 +733,10 @@
       "segment": "nfl",
       "status": "HOLD",
       "auto_apply": false,
-      "samples": 59,
+      "samples": 68,
       "minimum_samples": 100,
       "recommendations": [
-        "Zbierať dáta: 59/100 uzavretých tipov."
+        "Zbierať dáta: 68/100 uzavretých tipov."
       ]
     },
     {
@@ -894,22 +894,22 @@
     {
       "sport": "nfl",
       "champion": {
-        "settled": 59,
-        "stake": 77.85,
-        "profit": 3.6417,
-        "yield_pct": 4.678,
+        "settled": 68,
+        "stake": 84.93,
+        "profit": 3.1225,
+        "yield_pct": 3.677,
         "average_clv_pct": null,
         "clv_samples": 0,
-        "brier_score": 0.230084,
-        "calibration_error": 0.090996,
-        "probability_samples": 59,
+        "brier_score": 0.225793,
+        "calibration_error": 0.063253,
+        "probability_samples": 68,
         "max_drawdown": 4.6324
       },
       "challenger": {
         "name": "MBE-Lab independent challenger",
         "data_source": "MBE-Lab",
         "mode": "SHADOW",
-        "evaluated_samples": 59,
+        "evaluated_samples": 68,
         "minimum_samples": 75,
         "comparison_rule": "rovnaký zápas, trh a časové okno; iba uzavreté výsledky"
       },
@@ -997,7 +997,7 @@
       "status": "GOOD",
       "odds_feed": true,
       "stable_event_ids": true,
-      "settlement_samples": 59
+      "settlement_samples": 68
     }
   ]
 }

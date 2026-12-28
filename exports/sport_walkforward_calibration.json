@@ -192,23 +192,23 @@
     "status": "BUILDING"
   },
   "nfl": {
-    "samples": 59,
-    "train_samples": 41,
-    "test_samples": 18,
+    "samples": 68,
+    "train_samples": 47,
+    "test_samples": 21,
     "split": "chronological_70_30",
-    "raw_brier": 0.28546,
-    "calibrated_brier": 0.258591,
-    "calibration_decision": "ACCEPT",
+    "raw_brier": 0.216195,
+    "calibrated_brier": 0.265593,
+    "calibration_decision": "REJECT",
     "status": "READY"
   },
   "nfl/market=h2h": {
-    "samples": 59,
-    "train_samples": 41,
-    "test_samples": 18,
+    "samples": 68,
+    "train_samples": 47,
+    "test_samples": 21,
     "split": "chronological_70_30",
-    "raw_brier": 0.28546,
-    "calibrated_brier": 0.258591,
-    "calibration_decision": "ACCEPT",
+    "raw_brier": 0.216195,
+    "calibrated_brier": 0.265593,
+    "calibration_decision": "REJECT",
     "status": "READY"
   },
   "nfl/tier=BELOW_MINIMUM_<1.20": {
@@ -216,15 +216,15 @@
     "status": "BUILDING"
   },
   "nfl/tier=EXPERIMENTAL_2.51_PLUS": {
-    "samples": 17,
-    "status": "BUILDING"
-  },
-  "nfl/tier=SAFE_1.20_1.60": {
     "samples": 18,
     "status": "BUILDING"
   },
-  "nfl/tier=VALUE_1.61_2.50": {
+  "nfl/tier=SAFE_1.20_1.60": {
     "samples": 19,
+    "status": "BUILDING"
+  },
+  "nfl/tier=VALUE_1.61_2.50": {
+    "samples": 26,
     "status": "BUILDING"
   },
   "tennis": {
