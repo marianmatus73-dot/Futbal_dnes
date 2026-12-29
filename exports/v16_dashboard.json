@@ -3,39 +3,39 @@
     "cycles": 1,
     "ready_cycles": 1,
     "error_cycles": 0,
-    "average_loop_score": 0.981,
+    "average_loop_score": 0.992,
     "average_runtime_health": 1.0,
     "latest": {
-      "created_at": "2026-12-28T15:02:53.734853+00:00",
+      "created_at": "2026-12-29T00:29:57.601687+00:00",
       "cycle_id": 1,
       "status": "READY",
       "stages_completed": 17,
       "loop_state": "AUTONOMOUS_ACTIVE",
-      "loop_score": 0.981,
+      "loop_score": 0.992,
       "decision": "EXECUTE_NOW",
-      "monitor_score": 0.952,
+      "monitor_score": 0.979,
       "errors_count": 0,
-      "previous_result": "LOSS",
-      "previous_profit": -0.34,
+      "previous_result": "WIN",
+      "previous_profit": 0.55,
       "runtime_health": 1.0,
-      "latency_ms": 58158
+      "latency_ms": 100993
     }
   },
   "cycles": [
     {
-      "created_at": "2026-12-28T15:02:53.734853+00:00",
+      "created_at": "2026-12-29T00:29:57.601687+00:00",
       "cycle_id": 1,
       "status": "READY",
       "stages_completed": 17,
       "loop_state": "AUTONOMOUS_ACTIVE",
-      "loop_score": 0.981,
+      "loop_score": 0.992,
       "decision": "EXECUTE_NOW",
-      "monitor_score": 0.952,
+      "monitor_score": 0.979,
       "errors_count": 0,
-      "previous_result": "LOSS",
-      "previous_profit": -0.34,
+      "previous_result": "WIN",
+      "previous_profit": 0.55,
       "runtime_health": 1.0,
-      "latency_ms": 58158
+      "latency_ms": 100993
     }
   ]
 }
