@@ -54,24 +54,28 @@
     "status": "READY"
   },
   "basketball": {
-    "samples": 126,
+    "samples": 127,
     "train_samples": 88,
-    "test_samples": 38,
+    "test_samples": 39,
     "split": "chronological_70_30",
-    "raw_brier": 0.201926,
-    "calibrated_brier": 0.200427,
+    "raw_brier": 0.219514,
+    "calibrated_brier": 0.201698,
     "calibration_decision": "ACCEPT",
     "status": "READY"
   },
   "basketball/market=h2h": {
-    "samples": 126,
+    "samples": 127,
     "train_samples": 88,
-    "test_samples": 38,
+    "test_samples": 39,
     "split": "chronological_70_30",
-    "raw_brier": 0.201926,
-    "calibrated_brier": 0.200427,
+    "raw_brier": 0.219514,
+    "calibrated_brier": 0.201698,
     "calibration_decision": "ACCEPT",
     "status": "READY"
+  },
+  "basketball/tier=BELOW_MINIMUM_<1.20": {
+    "samples": 1,
+    "status": "BUILDING"
   },
   "basketball/tier=EXPERIMENTAL_2.51_PLUS": {
     "samples": 62,
@@ -136,42 +140,42 @@
     "status": "BUILDING"
   },
   "hockey": {
-    "samples": 301,
-    "train_samples": 210,
-    "test_samples": 91,
+    "samples": 304,
+    "train_samples": 212,
+    "test_samples": 92,
     "split": "chronological_70_30",
-    "raw_brier": 0.246011,
-    "calibrated_brier": 0.262282,
+    "raw_brier": 0.248201,
+    "calibrated_brier": 0.268554,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
   "hockey/market=h2h": {
-    "samples": 301,
-    "train_samples": 210,
-    "test_samples": 91,
+    "samples": 304,
+    "train_samples": 212,
+    "test_samples": 92,
     "split": "chronological_70_30",
-    "raw_brier": 0.246011,
-    "calibrated_brier": 0.262282,
+    "raw_brier": 0.248201,
+    "calibrated_brier": 0.268554,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
   "hockey/tier=EXPERIMENTAL_2.51_PLUS": {
-    "samples": 225,
-    "train_samples": 157,
-    "test_samples": 68,
+    "samples": 227,
+    "train_samples": 158,
+    "test_samples": 69,
     "split": "chronological_70_30",
-    "raw_brier": 0.241959,
-    "calibrated_brier": 0.259708,
+    "raw_brier": 0.243444,
+    "calibrated_brier": 0.264087,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
   "hockey/tier=VALUE_1.61_2.50": {
-    "samples": 76,
+    "samples": 77,
     "train_samples": 53,
-    "test_samples": 23,
+    "test_samples": 24,
     "split": "chronological_70_30",
-    "raw_brier": 0.245599,
-    "calibrated_brier": 0.273284,
+    "raw_brier": 0.2443,
+    "calibrated_brier": 0.272314,
     "calibration_decision": "REJECT",
     "status": "READY"
   },

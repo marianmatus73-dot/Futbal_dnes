@@ -1,13 +1,13 @@
 {
-  "total_bets": 3163,
-  "wins": 1335,
-  "losses": 1828,
-  "winrate": 42.21,
-  "yield": 5.03,
-  "profit": 111.13,
-  "stake_sum": 2207.32,
-  "open_bets": 27,
-  "settled_bets": 3163,
+  "total_bets": 3167,
+  "wins": 1337,
+  "losses": 1830,
+  "winrate": 42.22,
+  "yield": 4.9,
+  "profit": 108.36,
+  "stake_sum": 2212.35,
+  "open_bets": 23,
+  "settled_bets": 3167,
   "by_sport": {
     "baseball": {
       "total": 1532,
@@ -17,15 +17,6 @@
       "profit": 94.75,
       "stake_sum": 1642.41,
       "yield": 5.77
-    },
-    "basketball": {
-      "total": 126,
-      "wins": 54,
-      "losses": 72,
-      "winrate": 42.86,
-      "profit": 5.48,
-      "stake_sum": 80.66,
-      "yield": 6.8
     },
     "football": {
       "total": 1004,
@@ -55,13 +46,22 @@
       "yield": 11.55
     },
     "hockey": {
-      "total": 301,
-      "wins": 108,
-      "losses": 193,
-      "winrate": 35.88,
-      "profit": 0.94,
-      "stake_sum": 110.67,
-      "yield": 0.85
+      "total": 304,
+      "wins": 110,
+      "losses": 194,
+      "winrate": 36.18,
+      "profit": 1.91,
+      "stake_sum": 111.96,
+      "yield": 1.71
+    },
+    "basketball": {
+      "total": 127,
+      "wins": 54,
+      "losses": 73,
+      "winrate": 42.52,
+      "profit": 1.74,
+      "stake_sum": 84.4,
+      "yield": 2.06
     },
     "mma": {
       "total": 20,
@@ -137,14 +137,14 @@
       "stake_sum": 42.72,
       "yield": 11.61
     },
-    "Unibet (SE)": {
-      "total": 129,
-      "wins": 44,
-      "losses": 85,
-      "winrate": 34.11,
-      "profit": 4.19,
-      "stake_sum": 47.18,
-      "yield": 8.87
+    "1xBet": {
+      "total": 493,
+      "wins": 192,
+      "losses": 301,
+      "winrate": 38.95,
+      "profit": 4.21,
+      "stake_sum": 289.25,
+      "yield": 1.45
     },
     "BetAnything": {
       "total": 12,
@@ -155,6 +155,15 @@
       "stake_sum": 8.27,
       "yield": 47.34
     },
+    "Unibet (SE)": {
+      "total": 130,
+      "wins": 44,
+      "losses": 86,
+      "winrate": 33.85,
+      "profit": 3.88,
+      "stake_sum": 47.49,
+      "yield": 8.16
+    },
     "William Hill": {
       "total": 23,
       "wins": 11,
@@ -163,15 +172,6 @@
       "profit": 3.51,
       "stake_sum": 17.72,
       "yield": 19.82
-    },
-    "1xBet": {
-      "total": 491,
-      "wins": 190,
-      "losses": 301,
-      "winrate": 38.7,
-      "profit": 2.92,
-      "stake_sum": 288.27,
-      "yield": 1.01
     },
     "GTbets": {
       "total": 165,
@@ -300,13 +300,13 @@
       "yield": -19.19
     },
     "Betfair": {
-      "total": 387,
+      "total": 388,
       "wins": 122,
-      "losses": 265,
-      "winrate": 31.52,
-      "profit": -10.92,
-      "stake_sum": 175.43,
-      "yield": -6.23
+      "losses": 266,
+      "winrate": 31.44,
+      "profit": -14.66,
+      "stake_sum": 179.17,
+      "yield": -8.18
     }
   },
   "by_league": {
@@ -320,13 +320,13 @@
       "yield": 5.77
     },
     "icehockey_nhl": {
-      "total": 263,
-      "wins": 101,
-      "losses": 162,
-      "winrate": 38.4,
-      "profit": 6.11,
-      "stake_sum": 97.47,
-      "yield": 6.27
+      "total": 266,
+      "wins": 103,
+      "losses": 163,
+      "winrate": 38.72,
+      "profit": 7.08,
+      "stake_sum": 98.76,
+      "yield": 7.17
     },
     "Allsvenskan": {
       "total": 41,
@@ -345,15 +345,6 @@
       "profit": 4.43,
       "stake_sum": 32.01,
       "yield": 13.85
-    },
-    "basketball_ncaab": {
-      "total": 25,
-      "wins": 13,
-      "losses": 12,
-      "winrate": 52.0,
-      "profit": 3.74,
-      "stake_sum": 24.25,
-      "yield": 15.41
     },
     "americanfootball_nfl": {
       "total": 69,
@@ -616,6 +607,15 @@
       "stake_sum": 0.98,
       "yield": 0.61
     },
+    "basketball_ncaab": {
+      "total": 26,
+      "wins": 13,
+      "losses": 13,
+      "winrate": 50.0,
+      "profit": -0.0,
+      "stake_sum": 27.99,
+      "yield": -0.01
+    },
     "Serie B": {
       "total": 18,
       "wins": 4,
@@ -815,5 +815,5 @@
       "yield": -66.75
     }
   },
-  "last_update": "2026-12-29T22:05:36.235871+00:00"
+  "last_update": "2026-12-30T13:23:07.541210+00:00"
 }
