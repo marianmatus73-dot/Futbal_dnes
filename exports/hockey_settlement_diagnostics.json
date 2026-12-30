@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T02:50:03.660947+00:00",
+  "generated_at": "2026-12-30T12:02:09.843430+00:00",
   "sport": "hockey",
-  "open_rows": 8,
+  "open_rows": 7,
   "settlement_keys": [
     "icehockey_nhl",
     "icehockey_ahl",
@@ -15,18 +15,18 @@
   "keys": [
     {
       "sport_key": "icehockey_nhl",
-      "open_rows": 3,
-      "events_received": 33,
-      "completed_events": 20,
+      "open_rows": 2,
+      "events_received": 30,
+      "completed_events": 25,
       "stale_score_recoveries": 0,
-      "usable_score_events": 20,
-      "matched_rows": 1,
-      "settled_rows": 1
+      "usable_score_events": 25,
+      "matched_rows": 2,
+      "settled_rows": 2
     },
     {
       "sport_key": "icehockey_ahl",
       "open_rows": 1,
-      "events_received": 10,
+      "events_received": 14,
       "completed_events": 0,
       "stale_score_recoveries": 0,
       "usable_score_events": 0,
@@ -56,7 +56,7 @@
     {
       "sport_key": "icehockey_liiga",
       "open_rows": 2,
-      "events_received": 5,
+      "events_received": 6,
       "completed_events": 0,
       "stale_score_recoveries": 0,
       "usable_score_events": 0,
@@ -76,7 +76,7 @@
     {
       "sport_key": "icehockey_pwhl",
       "open_rows": 2,
-      "events_received": 2,
+      "events_received": 1,
       "completed_events": 0,
       "stale_score_recoveries": 0,
       "usable_score_events": 0,
@@ -84,5 +84,5 @@
       "settled_rows": 0
     }
   ],
-  "settled_rows": 1
+  "settled_rows": 2
 }
