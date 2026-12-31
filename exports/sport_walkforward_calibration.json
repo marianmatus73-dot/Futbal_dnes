@@ -54,22 +54,22 @@
     "status": "READY"
   },
   "basketball": {
-    "samples": 127,
-    "train_samples": 88,
+    "samples": 128,
+    "train_samples": 89,
     "test_samples": 39,
     "split": "chronological_70_30",
-    "raw_brier": 0.219514,
-    "calibrated_brier": 0.201698,
+    "raw_brier": 0.210459,
+    "calibrated_brier": 0.195531,
     "calibration_decision": "ACCEPT",
     "status": "READY"
   },
   "basketball/market=h2h": {
-    "samples": 127,
-    "train_samples": 88,
+    "samples": 128,
+    "train_samples": 89,
     "test_samples": 39,
     "split": "chronological_70_30",
-    "raw_brier": 0.219514,
-    "calibrated_brier": 0.201698,
+    "raw_brier": 0.210459,
+    "calibrated_brier": 0.195531,
     "calibration_decision": "ACCEPT",
     "status": "READY"
   },
@@ -88,7 +88,7 @@
     "status": "READY"
   },
   "basketball/tier=SAFE_1.20_1.60": {
-    "samples": 15,
+    "samples": 16,
     "status": "BUILDING"
   },
   "basketball/tier=VALUE_1.61_2.50": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T21:49:29.395183+00:00",
+  "generated_at": "2026-12-31T13:38:37.425071+00:00",
   "principle": "Odporúčania sa nikdy neaplikujú automaticky.",
   "sport_modes": [
     {
@@ -23,15 +23,15 @@
       "sport": "basketball",
       "mode": "LIVE",
       "metrics": {
-        "settled": 127,
-        "stake": 84.4,
-        "profit": 1.7426,
-        "yield_pct": 2.065,
+        "settled": 128,
+        "stake": 86.42,
+        "profit": 2.389,
+        "yield_pct": 2.764,
         "average_clv_pct": null,
         "clv_samples": 0,
-        "brier_score": 0.219535,
-        "calibration_error": 0.109974,
-        "probability_samples": 127,
+        "brier_score": 0.218065,
+        "calibration_error": 0.110498,
+        "probability_samples": 128,
         "max_drawdown": 6.5341
       }
     },
@@ -703,7 +703,7 @@
       "segment": "basketball",
       "status": "READY",
       "auto_apply": false,
-      "samples": 127,
+      "samples": 128,
       "minimum_samples": 100,
       "recommendations": [
         "Prekalibrovať pravdepodobnosti na časovo oddelenej vzorke."
@@ -819,22 +819,22 @@
     {
       "sport": "basketball",
       "champion": {
-        "settled": 127,
-        "stake": 84.4,
-        "profit": 1.7426,
-        "yield_pct": 2.065,
+        "settled": 128,
+        "stake": 86.42,
+        "profit": 2.389,
+        "yield_pct": 2.764,
         "average_clv_pct": null,
         "clv_samples": 0,
-        "brier_score": 0.219535,
-        "calibration_error": 0.109974,
-        "probability_samples": 127,
+        "brier_score": 0.218065,
+        "calibration_error": 0.110498,
+        "probability_samples": 128,
         "max_drawdown": 6.5341
       },
       "challenger": {
         "name": "MBE-Lab independent challenger",
         "data_source": "MBE-Lab",
         "mode": "SHADOW",
-        "evaluated_samples": 127,
+        "evaluated_samples": 128,
         "minimum_samples": 75,
         "comparison_rule": "rovnaký zápas, trh a časové okno; iba uzavreté výsledky"
       },
@@ -965,7 +965,7 @@
       "status": "GOOD",
       "odds_feed": true,
       "stable_event_ids": true,
-      "settlement_samples": 127
+      "settlement_samples": 128
     },
     {
       "sport": "hockey",

@@ -1,13 +1,13 @@
 {
-  "total_bets": 3167,
-  "wins": 1337,
+  "total_bets": 3168,
+  "wins": 1338,
   "losses": 1830,
-  "winrate": 42.22,
-  "yield": 4.9,
-  "profit": 108.36,
-  "stake_sum": 2212.35,
-  "open_bets": 24,
-  "settled_bets": 3167,
+  "winrate": 42.23,
+  "yield": 4.92,
+  "profit": 109.01,
+  "stake_sum": 2214.37,
+  "open_bets": 22,
+  "settled_bets": 3168,
   "by_sport": {
     "baseball": {
       "total": 1532,
@@ -45,6 +45,15 @@
       "stake_sum": 29.76,
       "yield": 11.55
     },
+    "basketball": {
+      "total": 128,
+      "wins": 55,
+      "losses": 73,
+      "winrate": 42.97,
+      "profit": 2.39,
+      "stake_sum": 86.42,
+      "yield": 2.76
+    },
     "hockey": {
       "total": 304,
       "wins": 110,
@@ -53,15 +62,6 @@
       "profit": 1.91,
       "stake_sum": 111.96,
       "yield": 1.71
-    },
-    "basketball": {
-      "total": 127,
-      "wins": 54,
-      "losses": 73,
-      "winrate": 42.52,
-      "profit": 1.74,
-      "stake_sum": 84.4,
-      "yield": 2.06
     },
     "mma": {
       "total": 20,
@@ -282,13 +282,13 @@
       "yield": -21.37
     },
     "Nordic Bet": {
-      "total": 31,
-      "wins": 6,
+      "total": 32,
+      "wins": 7,
       "losses": 25,
-      "winrate": 19.35,
-      "profit": -7.4,
-      "stake_sum": 14.23,
-      "yield": -51.97
+      "winrate": 21.88,
+      "profit": -6.75,
+      "stake_sum": 16.25,
+      "yield": -41.53
     },
     "MyBookie.ag": {
       "total": 56,
@@ -355,6 +355,15 @@
       "stake_sum": 86.66,
       "yield": 4.24
     },
+    "basketball_euroleague": {
+      "total": 54,
+      "wins": 26,
+      "losses": 28,
+      "winrate": 48.15,
+      "profit": 3.02,
+      "stake_sum": 36.05,
+      "yield": 8.38
+    },
     "tennis_atp_shanghai_masters": {
       "total": 20,
       "wins": 6,
@@ -381,15 +390,6 @@
       "profit": 2.53,
       "stake_sum": 10.8,
       "yield": 23.41
-    },
-    "basketball_euroleague": {
-      "total": 53,
-      "wins": 25,
-      "losses": 28,
-      "winrate": 47.17,
-      "profit": 2.37,
-      "stake_sum": 34.03,
-      "yield": 6.97
     },
     "Turkish Super Lig": {
       "total": 30,
@@ -815,5 +815,5 @@
       "yield": -66.75
     }
   },
-  "last_update": "2026-12-30T21:49:29.182017+00:00"
+  "last_update": "2026-12-31T13:38:37.254606+00:00"
 }
