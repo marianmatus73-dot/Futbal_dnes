@@ -8,16 +8,32 @@
 Match: Cleveland Browns vs Indianapolis Colts
 Pick: Cleveland Browns
 Odds: 1.38
-Bookmaker: Betfair
-Model probability: 76.7%
+Bookmaker: BetAnything
+Model probability: 76.6%
 Market probability: 72.5%
-Raw edge: 9.7%
-Consensus edge: 4.2%
+Raw edge: 9.9%
+Consensus edge: 4.1%
 Confidence: 82/100
 Risk: medium
-Stake: 0.38u
+Stake: 0.37u
 Stake amount: 30.00
-Reason: Raw edge 9.7% | Score 82.0 | Consensus: elo, xg, form, market
+Reason: Raw edge 9.9% | Score 82.0 | Consensus: elo, xg, form, market
+
+#2 FOOTBALL | League Two
+Match: Bristol Rovers vs Rochdale
+Pick: Rochdale
+Odds: 3.95
+Bookmaker: 1xBet
+Model probability: 28.9%
+Market probability: 25.3%
+Raw edge: 12.1%
+Consensus edge: 3.6%
+Confidence: 75/100
+Risk: medium
+Stake: 0.25u
+Stake amount: 12.01
+Reason: Raw edge 12.1% | Score 75.0 | Consensus: elo, xg, form, market
+Release: EARLY
 
 
 === CANDIDATES REJECTED BY PRO FILTER ===
@@ -34,23 +50,23 @@ MULTISPORT BETTING ENGINE REPORT
 ==========================================
 
 [FOOTBALL] scan
-Football v14 Candidate Optimized: league registry/xG/dynamic ELO/form/Dixon-Coles/football meta/fallback model. Settled: 0. CLV updated: 4. Events scanned: 301. Snapshots saved: 1503. Candidate rows: 15175 -> 897. Blocked: 841. Stored candidates: 58. Risk pool: 58.
+Football v14 Candidate Optimized: league registry/xG/dynamic ELO/form/Dixon-Coles/football meta/fallback model. Settled: 9. CLV updated: 0. Events scanned: 278. Snapshots saved: 1293. Candidate rows: 13601 -> 830. Blocked: 786. Stored candidates: 45. Risk pool: 45.
 FOOTBALL ANALYTICS
 Settled: 0 | W-L: 0-0 | Winrate: 0.0% | P/L: 0.00 | Yield: 0.0% | Avg CLV: 0.00%
-No bets found.
+01. 2027-01-09T15:00:00Z | League Two | Bristol Rovers vs Rochdale | Rochdale @ 3.95 | P 28.9% | Edge 12.1% | Stake 0.37 | 1xBet | EARLY
 
 [TENNIS] scan
 Tennis: No active events. Settled: 0.
 No bets found.
 
 [BASKETBALL] scan
-Basketball v12: meta-model/fallback/CLV/ELO market model. Settled: 0. CLV updated: 0. Events scanned: 19. Snapshots saved: 594. Blocked: 595. Stored candidates: 0.
+Basketball v12: meta-model/fallback/CLV/ELO market model. Settled: 0. CLV updated: 0. Events scanned: 74. Snapshots saved: 905. Blocked: 923. Stored candidates: 0.
 BASKETBALL ANALYTICS
 Settled: 0 | W-L: 0-0 | Winrate: 0.0% | P/L: 0.00 | Yield: 0.0% | Avg CLV: 0.00%
 No bets found.
 
 [HOCKEY] scan
-Hockey v12: meta-model/fallback/CLV/ELO/Poisson model. Settled: 0. CLV updated: 0. Events scanned: 41. Active leagues: 6. Events by league: {'icehockey_nhl': 5, 'icehockey_ahl': 17, 'icehockey_sweden_hockey_league': 7, 'icehockey_sweden_allsvenskan': 2, 'icehockey_liiga': 8, 'icehockey_mestis': 2}. Snapshots saved: 1435. Blocked: 1432. Stored candidates: 3.
+Hockey v12: meta-model/fallback/CLV/ELO/Poisson model. Settled: 0. CLV updated: 0. Events scanned: 56. Active leagues: 7. Events by league: {'icehockey_nhl': 19, 'icehockey_ahl': 17, 'icehockey_sweden_hockey_league': 7, 'icehockey_sweden_allsvenskan': 2, 'icehockey_liiga': 8, 'icehockey_mestis': 2, 'icehockey_pwhl': 1}. Snapshots saved: 2076. Blocked: 2072. Stored candidates: 2.
 Totals: observation-only shadow feed (not staked).
 HOCKEY ANALYTICS
 Settled: 0 | W-L: 0-0 | Winrate: 0.0% | P/L: 0.00 | Yield: 0.0% | Avg CLV: 0.00%
@@ -67,36 +83,36 @@ Handball Engine 2.0 SHADOW: no publishable tips. Events scanned: 0. Snapshots sa
 No bets found.
 
 [NFL] scan
-NFL v12: meta-model/fallback/CLV/ELO market model. Settled: 0. CLV updated: 0. Events scanned: 15. Snapshots saved: 626. Blocked: 391. Stored candidates: 14.
+NFL v12: meta-model/fallback/CLV/ELO market model. Settled: 0. CLV updated: 0. Events scanned: 15. Snapshots saved: 626. Blocked: 360. Stored candidates: 14.
 NFLverse: refreshed; rows: 7548; apply: 0.
 NFL ANALYTICS
 Settled: 0 | W-L: 0-0 | Winrate: 0.0% | P/L: 0.00 | Yield: 0.0% | Avg CLV: 0.00%
-01. 2027-01-03T18:01:00Z | americanfootball_nfl | Cleveland Browns vs Indianapolis Colts | Cleveland Browns @ 1.38 | P 80.9% | Edge 9.7% | Stake 2.63 | Betfair
+01. 2027-01-03T18:01:00Z | americanfootball_nfl | Cleveland Browns vs Indianapolis Colts | Cleveland Browns @ 1.38 | P 81.1% | Edge 9.9% | Stake 2.68 | BetAnything
 
-Total bets: 1
+Total bets: 2
 
 
 === ENGINE SUMMARY ===
-- football: OK (126.88s)
-- tennis: OK (0.31s)
-- basketball: OK (7.46s)
-- hockey: OK (28.29s)
-- baseball: OK (10.18s)
-- handball: OK (254.89s)
-- nfl: OK (20.61s)
+- football: OK (116.82s)
+- tennis: OK (0.18s)
+- basketball: OK (7.86s)
+- hockey: OK (33.96s)
+- baseball: OK (5.10s)
+- handball: OK (253.52s)
+- nfl: OK (16.06s)
 
 
 === BLOCKED DECISIONS SUMMARY ===
-- football: totals xG evidence insufficient = 66
-- football: totals edge gate; final=0.4802; reliability=0.000 = 22
-- football: totals edge gate; final=0.5198; reliability=0.000 = 21
-- nfl: edge below minimum; probability_source=META_MODEL; probability_reason=meta_probability=0.9900; nflverse=form_margin=-12.50/8.38; rest=7/9; adjustment=+0.0390 = 21
-- nfl: edge below minimum; probability_source=META_MODEL; probability_reason=meta_probability=0.9900; nflverse=form_margin=9.88/-7.62; rest=7/10; adjustment=+0.0290 = 18
-- football: totals edge gate; final=0.4743; reliability=0.000 = 16
-- football: totals edge gate; final=0.5257; reliability=0.000 = 16
+- football: totals xG evidence insufficient = 60
+- nfl: edge below minimum; probability_source=META_MODEL; probability_reason=meta_probability=0.9900; nflverse=form_margin=9.88/-7.62; rest=7/10; adjustment=+0.0290 = 21
+- basketball: no market consensus = 19
+- nfl: edge below minimum; probability_source=META_MODEL; probability_reason=meta_probability=0.9900; nflverse=form_margin=-12.50/8.38; rest=7/9; adjustment=+0.0390 = 19
 - football: totals edge gate; final=0.5192; reliability=0.000 = 15
-- football: totals edge gate; final=0.4776; reliability=0.000 = 14
 - football: totals edge gate; final=0.5224; reliability=0.000 = 14
+- football: totals edge gate; final=0.5257; reliability=0.000 = 14
+- football: totals edge gate; final=0.4743; reliability=0.000 = 13
+- football: totals edge gate; final=0.4785; reliability=0.000 = 13
+- football: totals edge gate; final=0.5198; reliability=0.000 = 13
 
 === BANKROLL SUMMARY ===
 Bankroll: 1000.00
@@ -112,14 +128,14 @@ Yield: 5.00%
 Profit: 110.88
 Stake sum: 2217.61
 
-Open bets: 21
+Open bets: 22
 Settled bets: 3172
 
 Result distribution:
 - LOST: 1831
 - UNRESOLVED: 1398
 - WON: 1341
-- OPEN: 21
+- OPEN: 22
 - VOID: 12
 
 By sport:
@@ -173,18 +189,18 @@ Calibration is evaluated chronologically and is never accepted when it worsens B
 === SETTLEMENT INTEGRITY ===
 - baseball: WARNING | settled=1532 | open=0 | overdue=0 | unresolved excluded=752 | unknown=0 | missing score=914 | missing profit=0 | closing=0.0%
 - basketball: WARNING | settled=128 | open=0 | overdue=0 | unresolved excluded=0 | unknown=0 | missing score=25 | missing profit=0 | closing=0.0%
-- football: WARNING | settled=1016 | open=3 | overdue=0 | unresolved excluded=438 | unknown=0 | missing score=0 | missing profit=0 | closing=58.2%
+- football: WARNING | settled=1016 | open=4 | overdue=0 | unresolved excluded=438 | unknown=0 | missing score=0 | missing profit=0 | closing=58.2%
 - hockey: WARNING | settled=307 | open=3 | overdue=0 | unresolved excluded=180 | unknown=0 | missing score=0 | missing profit=0 | closing=0.0%
 - mma: WARNING | settled=20 | open=0 | overdue=0 | unresolved excluded=8 | unknown=0 | missing score=19 | missing profit=0 | closing=0.0%
 - nfl: WARNING | settled=70 | open=15 | overdue=0 | unresolved excluded=0 | unknown=0 | missing score=0 | missing profit=0 | closing=0.0%
 - tennis: WARNING | settled=111 | open=0 | overdue=0 | unresolved excluded=20 | unknown=0 | missing score=0 | missing profit=0 | closing=0.0%
 
 === OPERATIONAL HEALTH ===
-Funnel: candidates=64 | accepted=1 | rejected=63
-- football: READY | settled=1016/100 | snapshots24h=1503 | mode=LIVE
+Funnel: candidates=50 | accepted=2 | rejected=48
+- football: READY | settled=1016/100 | snapshots24h=1293 | mode=LIVE
 - tennis: IDLE | settled=111/75 | snapshots24h=0 | mode=LIVE
-- basketball: READY | settled=128/75 | snapshots24h=594 | mode=LIVE
-- hockey: READY | settled=307/75 | snapshots24h=1435 | mode=LIVE
+- basketball: READY | settled=128/75 | snapshots24h=905 | mode=LIVE
+- hockey: READY | settled=307/75 | snapshots24h=2076 | mode=LIVE
 - baseball: IDLE | settled=1532/100 | snapshots24h=0 | mode=LIVE
 - handball: IDLE | settled=83/50 | snapshots24h=0 | mode=SHADOW
 - nfl: READY | settled=70/50 | snapshots24h=626 | mode=LIVE
@@ -200,7 +216,7 @@ Training samples: 1068
 Meta AI status: UNLOCKED
 Weight tuning: True
 Top feature: Consensus safety
-Explainability records: 897
+Explainability records: 830
 
 === FOOTBALL LEARNING PROGRESS V15.3 ===
 Settled samples: 1068
@@ -219,7 +235,7 @@ Status: READY
 - tennis: samples=111 | winrate=0.2432 | yield=0.0619 | profit=3.4379 | maturity=DEVELOPING | health=BUILDING | weight=0.176
 - hockey: samples=307 | winrate=0.3648 | yield=0.018 | profit=3.2197 | maturity=READY | health=GOOD | weight=0.2443
 - handball: samples=0 | winrate=None | yield=None | profit=0.0 | maturity=EMPTY | health=EMPTY | weight=0.0159
-- nfl: samples=88 | winrate=0.6023 | yield=0.025 | profit=3.4031 | maturity=DEVELOPING | health=BUILDING | weight=0.1305
+- nfl: samples=88 | winrate=0.6023 | yield=0.0249 | profit=3.4031 | maturity=DEVELOPING | health=BUILDING | weight=0.1305
 
 
 === V16.16 LEAGUE PROFILE ===
@@ -237,9 +253,9 @@ Errors: 0
 Status: READY
 Feedback source: sqlite:sport_bets+runtime:module_outputs
 Previous result: WIN
-Previous profit: 0.3200
+Previous profit: 0.5700
 Runtime health: 100.0%
-Average module latency: 64091 ms
+Average module latency: 61929 ms
 
 
 === V16 PRODUCTION DASHBOARD ===
