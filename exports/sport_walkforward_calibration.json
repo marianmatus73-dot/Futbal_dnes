@@ -140,42 +140,42 @@
     "status": "BUILDING"
   },
   "hockey": {
-    "samples": 305,
-    "train_samples": 213,
-    "test_samples": 92,
+    "samples": 307,
+    "train_samples": 214,
+    "test_samples": 93,
     "split": "chronological_70_30",
-    "raw_brier": 0.24457,
-    "calibrated_brier": 0.261267,
+    "raw_brier": 0.242677,
+    "calibrated_brier": 0.25997,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
   "hockey/market=h2h": {
-    "samples": 305,
-    "train_samples": 213,
-    "test_samples": 92,
+    "samples": 307,
+    "train_samples": 214,
+    "test_samples": 93,
     "split": "chronological_70_30",
-    "raw_brier": 0.24457,
-    "calibrated_brier": 0.261267,
+    "raw_brier": 0.242677,
+    "calibrated_brier": 0.25997,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
   "hockey/tier=EXPERIMENTAL_2.51_PLUS": {
-    "samples": 228,
-    "train_samples": 159,
+    "samples": 229,
+    "train_samples": 160,
     "test_samples": 69,
     "split": "chronological_70_30",
-    "raw_brier": 0.239853,
-    "calibrated_brier": 0.263589,
+    "raw_brier": 0.243424,
+    "calibrated_brier": 0.265961,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
   "hockey/tier=VALUE_1.61_2.50": {
-    "samples": 77,
-    "train_samples": 53,
+    "samples": 78,
+    "train_samples": 54,
     "test_samples": 24,
     "split": "chronological_70_30",
-    "raw_brier": 0.2443,
-    "calibrated_brier": 0.272314,
+    "raw_brier": 0.241857,
+    "calibrated_brier": 0.269199,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
@@ -196,22 +196,22 @@
     "status": "BUILDING"
   },
   "nfl": {
-    "samples": 69,
-    "train_samples": 48,
+    "samples": 70,
+    "train_samples": 49,
     "test_samples": 21,
     "split": "chronological_70_30",
-    "raw_brier": 0.200135,
-    "calibrated_brier": 0.255864,
+    "raw_brier": 0.196556,
+    "calibrated_brier": 0.244316,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
   "nfl/market=h2h": {
-    "samples": 69,
-    "train_samples": 48,
+    "samples": 70,
+    "train_samples": 49,
     "test_samples": 21,
     "split": "chronological_70_30",
-    "raw_brier": 0.200135,
-    "calibrated_brier": 0.255864,
+    "raw_brier": 0.196556,
+    "calibrated_brier": 0.244316,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
@@ -224,7 +224,7 @@
     "status": "BUILDING"
   },
   "nfl/tier=SAFE_1.20_1.60": {
-    "samples": 20,
+    "samples": 21,
     "status": "BUILDING"
   },
   "nfl/tier=VALUE_1.61_2.50": {
