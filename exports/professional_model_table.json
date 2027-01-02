@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:52:13.531110+00:00",
+  "generated_at": "2027-01-02T20:31:37.710861+00:00",
   "sports": {
     "baseball": {
       "all_time": {
@@ -2758,16 +2758,16 @@
           "max_drawdown": 0.0
         },
         "90": {
-          "settled": 59,
-          "stake": 19.54,
-          "profit": 3.1542,
-          "yield_pct": 16.142,
+          "settled": 57,
+          "stake": 17.39,
+          "profit": 5.3042,
+          "yield_pct": 30.501,
           "average_clv_pct": null,
           "clv_samples": 0,
-          "brier_score": 0.185375,
-          "calibration_error": 0.109052,
-          "probability_samples": 59,
-          "max_drawdown": 2.79
+          "brier_score": 0.179549,
+          "calibration_error": 0.098511,
+          "probability_samples": 57,
+          "max_drawdown": 2.7
         },
         "365": {
           "settled": 111,
@@ -3292,21 +3292,21 @@
         "yield_pct": 6.157,
         "brier_score": 0.148869
       },
-      "generated_at": "2027-01-02T12:52:13.705286+00:00"
+      "generated_at": "2027-01-02T20:31:37.777515+00:00"
     }
   },
   "experiments": {
     "multisport_low_odds_watch": {
       "all_time": {
-        "settled": 1792,
-        "stake": 1792.0,
-        "profit": -23.0,
-        "yield_pct": -1.283,
-        "average_clv_pct": -4.148,
-        "clv_samples": 543,
-        "brier_score": 0.223372,
-        "calibration_error": 0.098808,
-        "probability_samples": 1792,
+        "settled": 1810,
+        "stake": 1810.0,
+        "profit": -21.98,
+        "yield_pct": -1.214,
+        "average_clv_pct": -4.076,
+        "clv_samples": 549,
+        "brier_score": 0.223332,
+        "calibration_error": 0.099042,
+        "probability_samples": 1810,
         "max_drawdown": 54.1
       },
       "by_sport": {
@@ -3323,15 +3323,15 @@
           "max_drawdown": 0.0
         },
         "football": {
-          "settled": 1766,
-          "stake": 1766.0,
-          "profit": -25.38,
-          "yield_pct": -1.437,
-          "average_clv_pct": -4.148,
-          "clv_samples": 543,
-          "brier_score": 0.224317,
-          "calibration_error": 0.099459,
-          "probability_samples": 1766,
+          "settled": 1784,
+          "stake": 1784.0,
+          "profit": -24.36,
+          "yield_pct": -1.365,
+          "average_clv_pct": -4.076,
+          "clv_samples": 549,
+          "brier_score": 0.224267,
+          "calibration_error": 0.099689,
+          "probability_samples": 1784,
           "max_drawdown": 55.29
         },
         "nfl": {
@@ -3349,39 +3349,39 @@
       },
       "by_market": {
         "double_chance": {
-          "settled": 89,
-          "stake": 89.0,
-          "profit": -2.21,
-          "yield_pct": -2.483,
+          "settled": 91,
+          "stake": 91.0,
+          "profit": -2.95,
+          "yield_pct": -3.242,
           "average_clv_pct": null,
           "clv_samples": 0,
-          "brier_score": 0.187078,
-          "calibration_error": 0.0264,
-          "probability_samples": 89,
+          "brier_score": 0.189596,
+          "calibration_error": 0.020824,
+          "probability_samples": 91,
           "max_drawdown": 7.92
         },
         "h2h": {
-          "settled": 710,
-          "stake": 710.0,
-          "profit": 22.02,
-          "yield_pct": 3.101,
-          "average_clv_pct": -4.148,
-          "clv_samples": 543,
-          "brier_score": 0.198287,
-          "calibration_error": 0.064988,
-          "probability_samples": 710,
+          "settled": 717,
+          "stake": 717.0,
+          "profit": 21.73,
+          "yield_pct": 3.031,
+          "average_clv_pct": -4.076,
+          "clv_samples": 549,
+          "brier_score": 0.197971,
+          "calibration_error": 0.064648,
+          "probability_samples": 717,
           "max_drawdown": 17.05
         },
         "totals_2.5": {
-          "settled": 993,
-          "stake": 993.0,
-          "profit": -42.81,
-          "yield_pct": -4.311,
+          "settled": 1002,
+          "stake": 1002.0,
+          "profit": -40.76,
+          "yield_pct": -4.068,
           "average_clv_pct": null,
           "clv_samples": 0,
-          "brier_score": 0.24456,
-          "calibration_error": 0.12948,
-          "probability_samples": 993,
+          "brier_score": 0.244544,
+          "calibration_error": 0.130757,
+          "probability_samples": 1002,
           "max_drawdown": 48.48
         }
       },
@@ -3389,52 +3389,52 @@
     },
     "football_low_odds_watch": {
       "all_time": {
-        "settled": 1766,
-        "stake": 1766.0,
-        "profit": -25.38,
-        "yield_pct": -1.437,
-        "average_clv_pct": -4.148,
-        "clv_samples": 543,
-        "brier_score": 0.224317,
-        "calibration_error": 0.099459,
-        "probability_samples": 1766,
+        "settled": 1784,
+        "stake": 1784.0,
+        "profit": -24.36,
+        "yield_pct": -1.365,
+        "average_clv_pct": -4.076,
+        "clv_samples": 549,
+        "brier_score": 0.224267,
+        "calibration_error": 0.099689,
+        "probability_samples": 1784,
         "max_drawdown": 55.29
       },
       "by_market": {
         "double_chance": {
-          "settled": 89,
-          "stake": 89.0,
-          "profit": -2.21,
-          "yield_pct": -2.483,
+          "settled": 91,
+          "stake": 91.0,
+          "profit": -2.95,
+          "yield_pct": -3.242,
           "average_clv_pct": null,
           "clv_samples": 0,
-          "brier_score": 0.187078,
-          "calibration_error": 0.0264,
-          "probability_samples": 89,
+          "brier_score": 0.189596,
+          "calibration_error": 0.020824,
+          "probability_samples": 91,
           "max_drawdown": 7.92
         },
         "h2h": {
-          "settled": 684,
-          "stake": 684.0,
-          "profit": 19.64,
-          "yield_pct": 2.871,
-          "average_clv_pct": -4.148,
-          "clv_samples": 543,
-          "brier_score": 0.199774,
-          "calibration_error": 0.065381,
-          "probability_samples": 684,
+          "settled": 691,
+          "stake": 691.0,
+          "profit": 19.35,
+          "yield_pct": 2.8,
+          "average_clv_pct": -4.076,
+          "clv_samples": 549,
+          "brier_score": 0.19943,
+          "calibration_error": 0.065024,
+          "probability_samples": 691,
           "max_drawdown": 18.29
         },
         "totals_2.5": {
-          "settled": 993,
-          "stake": 993.0,
-          "profit": -42.81,
-          "yield_pct": -4.311,
+          "settled": 1002,
+          "stake": 1002.0,
+          "profit": -40.76,
+          "yield_pct": -4.068,
           "average_clv_pct": null,
           "clv_samples": 0,
-          "brier_score": 0.24456,
-          "calibration_error": 0.12948,
-          "probability_samples": 993,
+          "brier_score": 0.244544,
+          "calibration_error": 0.130757,
+          "probability_samples": 1002,
           "max_drawdown": 48.48
         }
       },
