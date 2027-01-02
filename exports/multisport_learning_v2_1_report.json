@@ -1,6 +1,6 @@
 {
   "version": "V2.1",
-  "generated_at": "2027-01-01T21:58:33.812672+00:00",
+  "generated_at": "2027-01-02T12:52:09.340422+00:00",
   "sports": {
     "baseball": {
       "total_bets": 2288,
@@ -66,15 +66,15 @@
       "status": "READY"
     },
     "hockey": {
-      "total_bets": 490,
-      "settled_bets": 307,
-      "open_bets": 183,
+      "total_bets": 492,
+      "settled_bets": 308,
+      "open_bets": 184,
       "wins": 112,
-      "losses": 195,
-      "win_rate": 0.3648,
-      "profit": 3.2197,
-      "stake_sum": 178.83,
-      "yield": 0.018,
+      "losses": 196,
+      "win_rate": 0.3636,
+      "profit": 2.6997,
+      "stake_sum": 179.61,
+      "yield": 0.015,
       "probability_samples": 0,
       "brier_score": null,
       "log_loss": null,
@@ -130,10 +130,10 @@
     }
   },
   "adaptive_weights": {
-    "baseball": 0.2349,
+    "baseball": 0.235,
     "basketball": 0.1984,
     "tennis": 0.176,
-    "hockey": 0.2443,
+    "hockey": 0.2441,
     "handball": 0.0159,
     "nfl": 0.1305
   },

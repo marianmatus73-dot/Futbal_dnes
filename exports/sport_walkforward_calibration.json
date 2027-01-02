@@ -140,22 +140,22 @@
     "status": "BUILDING"
   },
   "hockey": {
-    "samples": 307,
-    "train_samples": 214,
+    "samples": 308,
+    "train_samples": 215,
     "test_samples": 93,
     "split": "chronological_70_30",
-    "raw_brier": 0.242677,
-    "calibrated_brier": 0.25997,
+    "raw_brier": 0.240856,
+    "calibrated_brier": 0.254293,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
   "hockey/market=h2h": {
-    "samples": 307,
-    "train_samples": 214,
+    "samples": 308,
+    "train_samples": 215,
     "test_samples": 93,
     "split": "chronological_70_30",
-    "raw_brier": 0.242677,
-    "calibrated_brier": 0.25997,
+    "raw_brier": 0.240856,
+    "calibrated_brier": 0.254293,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
@@ -170,12 +170,12 @@
     "status": "READY"
   },
   "hockey/tier=VALUE_1.61_2.50": {
-    "samples": 78,
-    "train_samples": 54,
+    "samples": 79,
+    "train_samples": 55,
     "test_samples": 24,
     "split": "chronological_70_30",
-    "raw_brier": 0.241857,
-    "calibrated_brier": 0.269199,
+    "raw_brier": 0.241735,
+    "calibrated_brier": 0.270776,
     "calibration_decision": "REJECT",
     "status": "READY"
   },
